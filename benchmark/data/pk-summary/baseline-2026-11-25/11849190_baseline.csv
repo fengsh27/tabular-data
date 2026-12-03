@@ -1,0 +1,12 @@
+,Drug name,Analyte,Specimen,Population,Pregnancy stage,Subject N,Parameter type,Value,Unit,Summary statistics,Variation type,Variation value,Interval type,Lower limit,High limit,P value
+0,Venlafaxine,Venlafaxine,breast milk,maternal,lactation,6,tmax,2.25,h,Median,,,25th and 75th percentiles,1.75,2.28,
+1,Venlafaxine,Venlafaxine,breast milk,maternal,lactation,6,Cmax,1161,µg l−1,mean,,,95% CI,588,1734,
+2,Venlafaxine,Venlafaxine,breast milk,maternal,lactation,6,Caverage,638,µg l−1,mean,,,95% CI,322,954,
+3,Venlafaxine,Venlafaxine,breast milk/blood,maternal,lactation,6,M/PAUC,2.5,,mean,,,95% CI,2,3,
+4,Venlafaxine,O-Desmethylvenlafixine,breast milk,maternal,lactation,6,tmax,2.96,h,Median,,,25th and 75th percentiles,2.25,4.2,
+5,Venlafaxine,O-Desmethylvenlafixine,breast milk,maternal,lactation,6,Cmax,796,µg l−1,mean,,,95% CI,362,1230,
+6,Venlafaxine,O-Desmethylvenlafixine,breast milk,maternal,lactation,6,Caverage,608,µg l−1,mean,,,95% CI,358,858,
+7,Venlafaxine,O-Desmethylvenlafixine,breast milk/blood,maternal,lactation,6,M/PAUC,2.74,,mean,,,95% CI,2.36,3.12,
+8,Venlafaxine,Venlafaxine,breast milk,pediatric,,6,Infant dose as percentage of maternal dose,3.2,%,Mean,,,95% CI,1.7,4.7,
+9,Venlafaxine,O-Desmethylvenlafaxine,breast milk,pediatric,,6,Infant dose as percentage of maternal dose,3.2,%,Mean,,,95% CI,1.9,4.9,
+10,Venlafaxine,Venlafaxine/ O-Desmethylvenlafaxine,breast milk,pediatric,,6,Total dose V equivalents,6.4,%,Mean,,,95% CI,5.5,7.3,
