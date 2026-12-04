@@ -239,6 +239,27 @@ for _schema, _pmids in PKPE_PMIDS_BY_SCHEMA.items():
     # the same schema on every pk-pe paper, for papers the route step would not have picked
     DATASETS[f"pkpe_{_schema}_qwen38_all"] = {**DATASETS[f"pkpe_{_schema}_qwen38"], "pmids": list(PKPE_ALL_PMIDS)}
 
+# The 19 papers added on 2026-11-25 (data/pk-*-2026-11-25/). Curation-only datasets:
+# the ground truth (benchmark/data/<cell>/ground-truth-2026-11-25/, adjudicated 2026-12-03) is
+# not final yet, so no gold_dir / reference - the driver prints n/a for F1 and the per-paper
+# cascade outputs (<work>/cascade/<pmid>/<schema>/combined.csv) are scored later.
+NEW2026_PK_INDIVIDUAL_PMIDS = ["10417489", "17380592", "20960017", "24989434", "27180885", "9643618"]
+NEW2026_PK_SUMMARY_PMIDS = ["10417489", "12634646", "12709723", "16765143", "17380592", "18394772",
+                            "20118196", "24989434", "27180885", "31371035", "31532233", "38841362",
+                            "9643618"]
+DATASETS["new2026_pk_individual_qwen38"] = {
+    "schema": "pk_individual",
+    "pmids": NEW2026_PK_INDIVIDUAL_PMIDS,
+    "html_dir": os.path.join(REPO_ROOT, "data/pk-individual-2026-11-25"),
+    "cheap_model": "qwen3.8:27b",
+}
+DATASETS["new2026_pk_summary_qwen38"] = {
+    "schema": "pk_summary",
+    "pmids": NEW2026_PK_SUMMARY_PMIDS,
+    "html_dir": os.path.join(REPO_ROOT, "data/pk-summary-2026-11-25"),
+    "cheap_model": "qwen3.8:27b",
+}
+
 DEFAULT_THRESHOLDS = [round(i * 0.05, 2) for i in range(21)]  # 0.00 .. 1.00
 DEFAULT_EPSILON = 0.05  # minimum F1 gap to call escalating "worth it"
 
