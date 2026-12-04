@@ -1,7 +1,0 @@
-Drug name,Analyte,Specimen,Population,Pregnancy stage,Subject N,Parameter type,Value,Unit,Summary statistics,Variation type,Variation value,Interval type,Lower limit,High limit,P value
-dexamphetamine,dexamphetamine,breast milk,maternal,lactation,4,Cmax,219,ug/L,median,,,IQR,99,406,
-dexamphetamine,dexamphetamine,breast milk,maternal,lactation,4,Cav,140,ug/L,median,,,IQR,70,260,
-dexamphetamine,dexamphetamine,plasma,maternal,lactation,4,concentration,38,ug/L,median,,,IQR,24,86,
-dexamphetamine,dexamphetamine,breast milk/maternal plasma,maternal,lactation,4,M/P,3.3,,median,,,IQR,2.2,4.8,
-dexamphetamine,dexamphetamine,breast milk,maternal,lactation,4,absolute infant dose,21,ug/kg/day,median,,,IQR,11,39,
-dexamphetamine,dexamphetamine,breast milk,maternal,lactation,4,relative infant dose,5.7,%,median,,,IQR,4,10.6,
