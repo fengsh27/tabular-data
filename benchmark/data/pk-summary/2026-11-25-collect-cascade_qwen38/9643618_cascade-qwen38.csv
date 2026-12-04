@@ -1,0 +1,6 @@
+Drug name,Analyte,Specimen,Population,Pregnancy stage,Subject N,Parameter type,Value,Unit,Summary statistics,Variation type,Variation value,Interval type,Lower limit,High limit,P value
+Venlafaxine,Venlafaxine,milk/plasma,maternal,lactation,3,M/P,4.14,,mean,SEM,0.56,,,,
+Venlafaxine,Venlafaxine,,infant,lactation,3,Infant dose,3.49,%,mean,SEM,0.37,,,,
+Venlafaxine,O-desmethylvenlafaxine,milk/plasma,maternal,lactation,3,M/P,3.06,,mean,SEM,0.08,,,,
+Venlafaxine,O-desmethylvenlafaxine,,infant,lactation,3,Infant dose,4.08,%,mean,SEM,1.09,,,,
+Venlafaxine,O-desmethylvenlafaxine,plasma,infant,lactation,3,Infant [plasma],100.0,ug l-1,median,,,IQR,42.0,194.0,

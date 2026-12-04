@@ -1,0 +1,61 @@
+Patient ID,Drug name,Analyte,Specimen,Population,Pregnancy stage,Pediatric/Gestational age,Parameter type,Parameter unit,Parameter value,Time value,Time unit
+1,Desvenlafaxine,Desvenlafaxine,Milk,Lactating women,Postpartum,N/A,Milk C aavg,ug/L,275,24,Hour
+2,Desvenlafaxine,Desvenlafaxine,Milk,Lactating women,Postpartum,N/A,Milk C aavg,ug/L,300,24,Hour
+3,Desvenlafaxine,Desvenlafaxine,Milk,Lactating women,Postpartum,N/A,Milk C aavg,ug/L,328,24,Hour
+4,Desvenlafaxine,Desvenlafaxine,Milk,Lactating women,Postpartum,N/A,Milk C aavg,ug/L,390,24,Hour
+5,Desvenlafaxine,Desvenlafaxine,Milk,Lactating women,Postpartum,N/A,Milk C aavg,ug/L,370,24,Hour
+6,Desvenlafaxine,Desvenlafaxine,Milk,Lactating women,Postpartum,N/A,Milk C aavg,ug/L,430,24,Hour
+7,Desvenlafaxine,Desvenlafaxine,Milk,Lactating women,Postpartum,N/A,Milk C aavg,ug/L,596,24,Hour
+8,Desvenlafaxine,Desvenlafaxine,Milk,Lactating women,Postpartum,N/A,Milk C aavg,ug/L,623,24,Hour
+9,Desvenlafaxine,Desvenlafaxine,Milk,Lactating women,Postpartum,N/A,Milk C aavg,ug/L,1309,24,Hour
+10,Desvenlafaxine,Desvenlafaxine,Milk,Lactating women,Postpartum,N/A,Milk C aavg,ug/L,1023,24,Hour
+1,Desvenlafaxine,Desvenlafaxine,Milk,Infants,Postpartum,N/A,Theoretic infant dose,ug kg-1 day-1,41,24,Hour
+2,Desvenlafaxine,Desvenlafaxine,Milk,Infants,Postpartum,N/A,Theoretic infant dose,ug kg-1 day-1,45,24,Hour
+3,Desvenlafaxine,Desvenlafaxine,Milk,Infants,Postpartum,N/A,Theoretic infant dose,ug kg-1 day-1,49,24,Hour
+4,Desvenlafaxine,Desvenlafaxine,Milk,Infants,Postpartum,N/A,Theoretic infant dose,ug kg-1 day-1,59,24,Hour
+5,Desvenlafaxine,Desvenlafaxine,Milk,Infants,Postpartum,N/A,Theoretic infant dose,ug kg-1 day-1,56,24,Hour
+6,Desvenlafaxine,Desvenlafaxine,Milk,Infants,Postpartum,N/A,Theoretic infant dose,ug kg-1 day-1,65,24,Hour
+7,Desvenlafaxine,Desvenlafaxine,Milk,Infants,Postpartum,N/A,Theoretic infant dose,ug kg-1 day-1,89,24,Hour
+8,Desvenlafaxine,Desvenlafaxine,Milk,Infants,Postpartum,N/A,Theoretic infant dose,ug kg-1 day-1,93,24,Hour
+9,Desvenlafaxine,Desvenlafaxine,Milk,Infants,Postpartum,N/A,Theoretic infant dose,ug kg-1 day-1,196,24,Hour
+10,Desvenlafaxine,Desvenlafaxine,Milk,Infants,Postpartum,N/A,Theoretic infant dose,ug kg-1 day-1,153,24,Hour
+1,Desvenlafaxine,Desvenlafaxine,Milk,Infants,Postpartum,N/A,Relative infant dose (%),%,4.9,24,Hour
+2,Desvenlafaxine,Desvenlafaxine,Milk,Infants,Postpartum,N/A,Relative infant dose (%),%,6.6,24,Hour
+3,Desvenlafaxine,Desvenlafaxine,Milk,Infants,Postpartum,N/A,Relative infant dose (%),%,6.7,24,Hour
+4,Desvenlafaxine,Desvenlafaxine,Milk,Infants,Postpartum,N/A,Relative infant dose (%),%,7.0,24,Hour
+5,Desvenlafaxine,Desvenlafaxine,Milk,Infants,Postpartum,N/A,Relative infant dose (%),%,4.9,24,Hour
+6,Desvenlafaxine,Desvenlafaxine,Milk,Infants,Postpartum,N/A,Relative infant dose (%),%,4.1,24,Hour
+7,Desvenlafaxine,Desvenlafaxine,Milk,Infants,Postpartum,N/A,Relative infant dose (%),%,8.3,24,Hour
+8,Desvenlafaxine,Desvenlafaxine,Milk,Infants,Postpartum,N/A,Relative infant dose (%),%,5.9,24,Hour
+9,Desvenlafaxine,Desvenlafaxine,Milk,Infants,Postpartum,N/A,Relative infant dose (%),%,10.8,24,Hour
+10,Desvenlafaxine,Desvenlafaxine,Milk,Infants,Postpartum,N/A,Relative infant dose (%),%,8.7,24,Hour
+1,Desvenlafaxine,Desvenlafaxine,Maternal plasma,Lactating women,Postpartum,N/A,Desvenlafaxine in maternal plasma,ug/L,142,N/A,N/A
+2,Desvenlafaxine,Desvenlafaxine,Maternal plasma,Lactating women,Postpartum,N/A,Desvenlafaxine in maternal plasma,ug/L,157,N/A,N/A
+3,Desvenlafaxine,Desvenlafaxine,Maternal plasma,Lactating women,Postpartum,N/A,Desvenlafaxine in maternal plasma,ug/L,160,N/A,N/A
+4,Desvenlafaxine,Desvenlafaxine,Maternal plasma,Lactating women,Postpartum,N/A,Desvenlafaxine in maternal plasma,ug/L,194,N/A,N/A
+5,Desvenlafaxine,Desvenlafaxine,Maternal plasma,Lactating women,Postpartum,N/A,Desvenlafaxine in maternal plasma,ug/L,198,N/A,N/A
+6,Desvenlafaxine,Desvenlafaxine,Maternal plasma,Lactating women,Postpartum,N/A,Desvenlafaxine in maternal plasma,ug/L,291,N/A,N/A
+7,Desvenlafaxine,Desvenlafaxine,Maternal plasma,Lactating women,Postpartum,N/A,Desvenlafaxine in maternal plasma,ug/L,359,N/A,N/A
+8,Desvenlafaxine,Desvenlafaxine,Maternal plasma,Lactating women,Postpartum,N/A,Desvenlafaxine in maternal plasma,ug/L,445,N/A,N/A
+9,Desvenlafaxine,Desvenlafaxine,Maternal plasma,Lactating women,Postpartum,N/A,Desvenlafaxine in maternal plasma,ug/L,733,N/A,N/A
+10,Desvenlafaxine,Desvenlafaxine,Maternal plasma,Lactating women,Postpartum,N/A,Desvenlafaxine in maternal plasma,ug/L,414,N/A,N/A
+1,Desvenlafaxine,Desvenlafaxine,Infant plasma,Infants,Postpartum,N/A,Desvenlafaxine in infant plasma,ug/L,1,24,Hour
+2,Desvenlafaxine,Desvenlafaxine,Infant plasma,Infants,Postpartum,N/A,Desvenlafaxine in infant plasma,ug/L,5,24,Hour
+3,Desvenlafaxine,Desvenlafaxine,Infant plasma,Infants,Postpartum,N/A,Desvenlafaxine in infant plasma,ug/L,9,24,Hour
+4,Desvenlafaxine,Desvenlafaxine,Infant plasma,Infants,Postpartum,N/A,Desvenlafaxine in infant plasma,ug/L,15,24,Hour
+5,Desvenlafaxine,Desvenlafaxine,Infant plasma,Infants,Postpartum,N/A,Desvenlafaxine in infant plasma,ug/L,12,24,Hour
+6,Desvenlafaxine,Desvenlafaxine,Infant plasma,Infants,Postpartum,N/A,Desvenlafaxine in infant plasma,ug/L,ND,24,Hour
+7,Desvenlafaxine,Desvenlafaxine,Infant plasma,Infants,Postpartum,N/A,Desvenlafaxine in infant plasma,ug/L,19,24,Hour
+8,Desvenlafaxine,Desvenlafaxine,Infant plasma,Infants,Postpartum,N/A,Desvenlafaxine in infant plasma,ug/L,16,24,Hour
+9,Desvenlafaxine,Desvenlafaxine,Infant plasma,Infants,Postpartum,N/A,Desvenlafaxine in infant plasma,ug/L,37,24,Hour
+10,Desvenlafaxine,Desvenlafaxine,Infant plasma,Infants,Postpartum,N/A,Desvenlafaxine in infant plasma,ug/L,26,24,Hour
+1,Desvenlafaxine,Desvenlafaxine,Infant plasma,Infants,Postpartum,N/A,Infant exposure (%) b,%,0.7,24,h
+2,Desvenlafaxine,Desvenlafaxine,Infant plasma,Infants,Postpartum,N/A,Infant exposure (%) b,%,3.2,24,h
+3,Desvenlafaxine,Desvenlafaxine,Infant plasma,Infants,Postpartum,N/A,Infant exposure (%) b,%,5.6,24,h
+4,Desvenlafaxine,Desvenlafaxine,Infant plasma,Infants,Postpartum,N/A,Infant exposure (%) b,%,7.7,24,h
+5,Desvenlafaxine,Desvenlafaxine,Infant plasma,Infants,Postpartum,N/A,Infant exposure (%) b,%,6.1,24,h
+6,Desvenlafaxine,Desvenlafaxine,Infant plasma,Infants,Postpartum,N/A,Infant exposure (%) b,%,ND,24,h
+7,Desvenlafaxine,Desvenlafaxine,Infant plasma,Infants,Postpartum,N/A,Infant exposure (%) b,%,5.3,24,h
+8,Desvenlafaxine,Desvenlafaxine,Infant plasma,Infants,Postpartum,N/A,Infant exposure (%) b,%,3.6,24,h
+9,Desvenlafaxine,Desvenlafaxine,Infant plasma,Infants,Postpartum,N/A,Infant exposure (%) b,%,5.0,24,h
+10,Desvenlafaxine,Desvenlafaxine,Infant plasma,Infants,Postpartum,N/A,Infant exposure (%) b,%,6.3,24,h

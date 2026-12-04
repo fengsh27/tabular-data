@@ -1,0 +1,23 @@
+Patient ID,Drug name,Analyte,Specimen,Population,Pregnancy stage,Pediatric/Gestational age,Parameter type,Parameter unit,Parameter value,Time value,Time unit
+1,venlafaxine,venlafaxine,milk/plasma,maternal/pediatric,lactation,,M/P ratio,,3.99,,
+1,venlafaxine,venlafaxine,,maternal/pediatric,lactation,,infant dose,%,3.65,,
+1,venlafaxine,venlafaxine,plasma,pediatric,lactation,infant,concentration,ug/l,ND,,
+1,venlafaxine,O-desmethylvenlafaxine,milk/plasma,maternal/pediatric,lactation,,M/P ratio,,2.93,,
+1,venlafaxine,O-desmethylvenlafaxine,,maternal/pediatric,lactation,,infant dose,%,5.58,,
+1,venlafaxine,O-desmethylvenlafaxine,plasma,pediatric,lactation,infant,concentration,ug/l,100,,
+2,venlafaxine,venlafaxine,milk/plasma,maternal/pediatric,lactation,,M/P ratio,,3.26,,
+2,venlafaxine,venlafaxine,,maternal/pediatric,lactation,,infant dose,%,4.03,,
+2,venlafaxine,venlafaxine,plasma,pediatric,lactation,infant,concentration,ug/l,ND,,
+2,venlafaxine,O-desmethylvenlafaxine,milk/plasma,maternal/pediatric,lactation,,M/P ratio,,3.19,,
+2,venlafaxine,O-desmethylvenlafaxine,,maternal/pediatric,lactation,,infant dose,%,4.72,,
+2,venlafaxine,O-desmethylvenlafaxine,plasma,pediatric,lactation,infant,concentration,ug/l,23,,
+3,venlafaxine,venlafaxine,milk/plasma,maternal/pediatric,lactation,,M/P ratio,,5.18,0.83,h
+3,venlafaxine,venlafaxine,,maternal/pediatric,lactation,,infant dose,%,2.79,0.83,h
+3,venlafaxine,venlafaxine,plasma,pediatric,lactation,infant,concentration,ug/l,ND,0.83,h
+3,venlafaxine,O-desmethylvenlafaxine,milk/plasma,maternal/pediatric,lactation,,M/P ratio,,3.07,0.83,h
+3,venlafaxine,O-desmethylvenlafaxine,,maternal/pediatric,lactation,,infant dose,%,1.95,0.83,h
+3,venlafaxine,O-desmethylvenlafaxine,plasma,pediatric,lactation,infant,concentration,ug/l,225,0.83,h
+3,venlafaxine,venlafaxine,plasma,maternal,lactation,maternal,concentration,ug/l,109,0.83,h
+3,venlafaxine,O-desmethylvenlafaxine,plasma,maternal,lactation,maternal,concentration,ug/l,122,0.83,h
+3,venlafaxine,venlafaxine,milk,maternal,lactation,maternal,concentration,ug/l,565,0.83,h
+3,venlafaxine,O-desmethylvenlafaxine,milk,maternal,lactation,maternal,concentration,ug/l,375,0.83,h

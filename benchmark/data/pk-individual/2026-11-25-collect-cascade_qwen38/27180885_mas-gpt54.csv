@@ -1,0 +1,289 @@
+Patient ID,Drug name,Analyte,Specimen,Population,Pregnancy stage,Pediatric/Gestational age,Parameter type,Parameter unit,Parameter value,Time value,Time unit
+A,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,374,Umbilical cord venous plasma (ng/ml)-Unnamed: 7_level_1-BUP,ng/ml,4.5,12,hrs
+B,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,371,Umbilical cord venous plasma (ng/ml)-Unnamed: 7_level_1-BUP,ng/ml,<LOD,16,hrs
+C,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,390,Umbilical cord venous plasma (ng/ml)-Unnamed: 7_level_1-BUP,ng/ml,<LOD,NA,hrs
+D,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,366,Umbilical cord venous plasma (ng/ml)-Unnamed: 7_level_1-BUP,ng/ml,15.9,10,hrs
+E,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,390,Umbilical cord venous plasma (ng/ml)-Unnamed: 7_level_1-BUP,ng/ml,2.5,29,hrs
+F,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,391,Umbilical cord venous plasma (ng/ml)-Unnamed: 7_level_1-BUP,ng/ml,<LOD,NA,hrs
+G,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,382,Umbilical cord venous plasma (ng/ml)-Unnamed: 7_level_1-BUP,ng/ml,0.24,NA,hrs
+H,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,345,Umbilical cord venous plasma (ng/ml)-Unnamed: 7_level_1-BUP,ng/ml,2.2,2,hrs
+I,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,375,Umbilical cord venous plasma (ng/ml)-Unnamed: 7_level_1-BUP,ng/ml,12.2,21,hrs
+J,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,373,Umbilical cord venous plasma (ng/ml)-Unnamed: 7_level_1-BUP,ng/ml,20.4,NA,hrs
+K,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,401,Umbilical cord venous plasma (ng/ml)-Unnamed: 7_level_1-BUP,ng/ml,6.2,NA,hrs
+L,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,382,Umbilical cord venous plasma (ng/ml)-Unnamed: 7_level_1-BUP,ng/ml,0.91,25,hrs
+M,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,365,Umbilical cord venous plasma (ng/ml)-Unnamed: 7_level_1-BUP,ng/ml,6.1,45,hrs
+N,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,374,Umbilical cord venous plasma (ng/ml)-Unnamed: 7_level_1-BUP,ng/ml,18.1,NA,hrs
+O,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,392,Umbilical cord venous plasma (ng/ml)-Unnamed: 7_level_1-BUP,ng/ml,2.9,20,hrs
+P,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,390,Umbilical cord venous plasma (ng/ml)-Unnamed: 7_level_1-BUP,ng/ml,0.7,48,hrs
+Q,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,390,Umbilical cord venous plasma (ng/ml)-Unnamed: 7_level_1-BUP,ng/ml,14.3,48,hrs
+R,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,390,Umbilical cord venous plasma (ng/ml)-Unnamed: 7_level_1-BUP,ng/ml,28.5,4,hrs
+S,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,394,Umbilical cord venous plasma (ng/ml)-Unnamed: 7_level_1-BUP,ng/ml,3.8,30,hrs
+T,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,370,Umbilical cord venous plasma (ng/ml)-Unnamed: 7_level_1-BUP,ng/ml,0.22,NA,hrs
+U,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,412,Umbilical cord venous plasma (ng/ml)-Unnamed: 7_level_1-BUP,ng/ml,<LOD,NA,hrs
+V,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,382,Umbilical cord venous plasma (ng/ml)-Unnamed: 7_level_1-BUP,ng/ml,6.8,43,hrs
+A,Bupropion,Hydroxybupropion,Umbilical cord venous plasma,Maternal,Delivery,374,Umbilical cord venous plasma-OHBUP,ng/ml,204.6,12,hrs
+B,Bupropion,Hydroxybupropion,Umbilical cord venous plasma,Maternal,Delivery,371,Umbilical cord venous plasma-OHBUP,ng/ml,<LLOQ,16,hrs
+C,Bupropion,Hydroxybupropion,Umbilical cord venous plasma,Maternal,Delivery,390,Umbilical cord venous plasma-OHBUP,ng/ml,<LLOQ,NA,hrs
+D,Bupropion,Hydroxybupropion,Umbilical cord venous plasma,Maternal,Delivery,366,Umbilical cord venous plasma-OHBUP,ng/ml,205.8,10,hrs
+E,Bupropion,Hydroxybupropion,Umbilical cord venous plasma,Maternal,Delivery,390,Umbilical cord venous plasma-OHBUP,ng/ml,125.5,29,hrs
+F,Bupropion,Hydroxybupropion,Umbilical cord venous plasma,Maternal,Delivery,391,Umbilical cord venous plasma-OHBUP,ng/ml,<LOD,NA,hrs
+G,Bupropion,Hydroxybupropion,Umbilical cord venous plasma,Maternal,Delivery,382,Umbilical cord venous plasma-OHBUP,ng/ml,0.83,NA,hrs
+H,Bupropion,Hydroxybupropion,Umbilical cord venous plasma,Maternal,Delivery,345,Umbilical cord venous plasma-OHBUP,ng/ml,17.4,2,hrs
+I,Bupropion,Hydroxybupropion,Umbilical cord venous plasma,Maternal,Delivery,375,Umbilical cord venous plasma-OHBUP,ng/ml,103.1,21,hrs
+J,Bupropion,Hydroxybupropion,Umbilical cord venous plasma,Maternal,Delivery,373,Umbilical cord venous plasma-OHBUP,ng/ml,150.5,NA,hrs
+K,Bupropion,Hydroxybupropion,Umbilical cord venous plasma,Maternal,Delivery,401,Umbilical cord venous plasma-OHBUP,ng/ml,249.1,NA,hrs
+L,Bupropion,Hydroxybupropion,Umbilical cord venous plasma,Maternal,Delivery,382,Umbilical cord venous plasma-OHBUP,ng/ml,44.7,25,hrs
+M,Bupropion,Hydroxybupropion,Umbilical cord venous plasma,Maternal,Delivery,365,Umbilical cord venous plasma-OHBUP,ng/ml,108.9,45,hrs
+N,Bupropion,Hydroxybupropion,Umbilical cord venous plasma,Maternal,Delivery,374,Umbilical cord venous plasma-OHBUP,ng/ml,84.3,NA,hrs
+O,Bupropion,Hydroxybupropion,Umbilical cord venous plasma,Maternal,Delivery,392,Umbilical cord venous plasma-OHBUP,ng/ml,32.9,20,hrs
+P,Bupropion,Hydroxybupropion,Umbilical cord venous plasma,Maternal,Delivery,390,Umbilical cord venous plasma-OHBUP,ng/ml,2.3,48,hrs
+Q,Bupropion,Hydroxybupropion,Umbilical cord venous plasma,Maternal,Delivery,390,Umbilical cord venous plasma-OHBUP,ng/ml,282.6,48,hrs
+R,Bupropion,Hydroxybupropion,Umbilical cord venous plasma,Maternal,Delivery,390,Umbilical cord venous plasma-OHBUP,ng/ml,104.2,4,hrs
+S,Bupropion,Hydroxybupropion,Umbilical cord venous plasma,Maternal,Delivery,394,Umbilical cord venous plasma-OHBUP,ng/ml,115.2,30,hrs
+T,Bupropion,Hydroxybupropion,Umbilical cord venous plasma,Maternal,Delivery,370,Umbilical cord venous plasma-OHBUP,ng/ml,0.70,NA,hrs
+U,Bupropion,Hydroxybupropion,Umbilical cord venous plasma,Maternal,Delivery,412,Umbilical cord venous plasma-OHBUP,ng/ml,<LOD,NA,hrs
+V,Bupropion,Hydroxybupropion,Umbilical cord venous plasma,Maternal,Delivery,382,Umbilical cord venous plasma-OHBUP,ng/ml,84.3,43,hrs
+A,Bupropion,Threohydrobupropion,Umbilical cord venous plasma,Maternal,Delivery,374,Umbilical cord venous plasma-TB,ng/ml,168.3,12,hrs
+B,Bupropion,Threohydrobupropion,Umbilical cord venous plasma,Maternal,Delivery,371,Umbilical cord venous plasma-TB,ng/ml,3.1,16,hrs
+C,Bupropion,Threohydrobupropion,Umbilical cord venous plasma,Maternal,Delivery,390,Umbilical cord venous plasma-TB,ng/ml,6.4,NA,hrs
+D,Bupropion,Threohydrobupropion,Umbilical cord venous plasma,Maternal,Delivery,366,Umbilical cord venous plasma-TB,ng/ml,111.9,10,hrs
+E,Bupropion,Threohydrobupropion,Umbilical cord venous plasma,Maternal,Delivery,390,Umbilical cord venous plasma-TB,ng/ml,45.0,29,hrs
+F,Bupropion,Threohydrobupropion,Umbilical cord venous plasma,Maternal,Delivery,391,Umbilical cord venous plasma-TB,ng/ml,<LOD,NA,hrs
+G,Bupropion,Threohydrobupropion,Umbilical cord venous plasma,Maternal,Delivery,382,Umbilical cord venous plasma-TB,ng/ml,6.6,NA,hrs
+H,Bupropion,Threohydrobupropion,Umbilical cord venous plasma,Maternal,Delivery,345,Umbilical cord venous plasma-TB,ng/ml,59.6,2,hrs
+I,Bupropion,Threohydrobupropion,Umbilical cord venous plasma,Maternal,Delivery,375,Umbilical cord venous plasma-TB,ng/ml,88.6,21,hrs
+J,Bupropion,Threohydrobupropion,Umbilical cord venous plasma,Maternal,Delivery,373,Umbilical cord venous plasma-TB,ng/ml,198.0,NA,hrs
+K,Bupropion,Threohydrobupropion,Umbilical cord venous plasma,Maternal,Delivery,401,Umbilical cord venous plasma-TB,ng/ml,244.5,NA,hrs
+L,Bupropion,Threohydrobupropion,Umbilical cord venous plasma,Maternal,Delivery,382,Umbilical cord venous plasma-TB,ng/ml,18.6,25,hrs
+M,Bupropion,Threohydrobupropion,Umbilical cord venous plasma,Maternal,Delivery,365,Umbilical cord venous plasma-TB,ng/ml,219.5,45,hrs
+N,Bupropion,Threohydrobupropion,Umbilical cord venous plasma,Maternal,Delivery,374,Umbilical cord venous plasma-TB,ng/ml,58.7,NA,hrs
+O,Bupropion,Threohydrobupropion,Umbilical cord venous plasma,Maternal,Delivery,392,Umbilical cord venous plasma-TB,ng/ml,24.0,20,hrs
+P,Bupropion,Threohydrobupropion,Umbilical cord venous plasma,Maternal,Delivery,390,Umbilical cord venous plasma-TB,ng/ml,21.1,48,hrs
+Q,Bupropion,Threohydrobupropion,Umbilical cord venous plasma,Maternal,Delivery,390,Umbilical cord venous plasma-TB,ng/ml,239.7,48,hrs
+R,Bupropion,Threohydrobupropion,Umbilical cord venous plasma,Maternal,Delivery,390,Umbilical cord venous plasma-TB,ng/ml,66.2,4,hrs
+S,Bupropion,Threohydrobupropion,Umbilical cord venous plasma,Maternal,Delivery,394,Umbilical cord venous plasma-TB,ng/ml,90.7,30,hrs
+T,Bupropion,Threohydrobupropion,Umbilical cord venous plasma,Maternal,Delivery,370,Umbilical cord venous plasma-TB,ng/ml,12.4,NA,hrs
+U,Bupropion,Threohydrobupropion,Umbilical cord venous plasma,Maternal,Delivery,412,Umbilical cord venous plasma-TB,ng/ml,0.4,NA,hrs
+V,Bupropion,Threohydrobupropion,Umbilical cord venous plasma,Maternal,Delivery,382,Umbilical cord venous plasma-TB,ng/ml,72.8,43,hrs
+A,Bupropion,Bupropion,Maternal venous plasma,Maternal,Delivery,374,Maternal venous plasma-BUP,ng/ml,8.0,12,hrs
+B,Bupropion,Bupropion,Maternal venous plasma,Maternal,Delivery,371,Maternal venous plasma-BUP,ng/ml,0.13,16,hrs
+C,Bupropion,Bupropion,Maternal venous plasma,Maternal,Delivery,390,Maternal venous plasma-BUP,ng/ml,0.22,NA,hrs
+D,Bupropion,Bupropion,Maternal venous plasma,Maternal,Delivery,366,Maternal venous plasma-BUP,ng/ml,29.0,10,hrs
+E,Bupropion,Bupropion,Maternal venous plasma,Maternal,Delivery,390,Maternal venous plasma-BUP,ng/ml,5.9,29,hrs
+F,Bupropion,Bupropion,Maternal venous plasma,Maternal,Delivery,391,Maternal venous plasma-BUP,ng/ml,<LOD,NA,hrs
+G,Bupropion,Bupropion,Maternal venous plasma,Maternal,Delivery,382,Maternal venous plasma-BUP,ng/ml,0.4,NA,hrs
+H,Bupropion,Bupropion,Maternal venous plasma,Maternal,Delivery,345,Maternal venous plasma-BUP,ng/ml,5.4,2,hrs
+I,Bupropion,Bupropion,Maternal venous plasma,Maternal,Delivery,375,Maternal venous plasma-BUP,ng/ml,26.5,21,hrs
+J,Bupropion,Bupropion,Maternal venous plasma,Maternal,Delivery,373,Maternal venous plasma-BUP,ng/ml,36.4,NA,hrs
+K,Bupropion,Bupropion,Maternal venous plasma,Maternal,Delivery,401,Maternal venous plasma-BUP,ng/ml,1.8,NA,hrs
+L,Bupropion,Bupropion,Maternal venous plasma,Maternal,Delivery,382,Maternal venous plasma-BUP,ng/ml,1.8,25,hrs
+M,Bupropion,Bupropion,Maternal venous plasma,Maternal,Delivery,365,Maternal venous plasma-BUP,ng/ml,1.2,45,hrs
+N,Bupropion,Bupropion,Maternal venous plasma,Maternal,Delivery,374,Maternal venous plasma-BUP,ng/ml,4.7,NA,hrs
+O,Bupropion,Bupropion,Maternal venous plasma,Maternal,Delivery,392,Maternal venous plasma-BUP,ng/ml,9.7,20,hrs
+P,Bupropion,Bupropion,Maternal venous plasma,Maternal,Delivery,390,Maternal venous plasma-BUP,ng/ml,1.9,48,hrs
+Q,Bupropion,Bupropion,Maternal venous plasma,Maternal,Delivery,390,Maternal venous plasma-BUP,ng/ml,28.6,48,hrs
+R,Bupropion,Bupropion,Maternal venous plasma,Maternal,Delivery,390,Maternal venous plasma-BUP,ng/ml,53.7,4,hrs
+S,Bupropion,Bupropion,Maternal venous plasma,Maternal,Delivery,394,Maternal venous plasma-BUP,ng/ml,4.4,30,hrs
+T,Bupropion,Bupropion,Maternal venous plasma,Maternal,Delivery,370,Maternal venous plasma-BUP,ng/ml,0.68,NA,hrs
+U,Bupropion,Bupropion,Maternal venous plasma,Maternal,Delivery,412,Maternal venous plasma-BUP,ng/ml,<LOD,NA,hrs
+V,Bupropion,Bupropion,Maternal venous plasma,Maternal,Delivery,382,Maternal venous plasma-BUP,ng/ml,5.3,43,hrs
+A,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,374,Concentration-Maternal venous plasma-Unnamed: 11_level_1-OHBUP,ng/ml,497.2,12,hrs
+B,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,371,Concentration-Maternal venous plasma-Unnamed: 11_level_1-OHBUP,ng/ml,1.4,16,hrs
+C,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,390,Concentration-Maternal venous plasma-Unnamed: 11_level_1-OHBUP,ng/ml,1.5,NA,hrs
+D,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,366,Concentration-Maternal venous plasma-Unnamed: 11_level_1-OHBUP,ng/ml,687.4,10,hrs
+E,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,390,Concentration-Maternal venous plasma-Unnamed: 11_level_1-OHBUP,ng/ml,565.6,29,hrs
+F,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,391,Concentration-Maternal venous plasma-Unnamed: 11_level_1-OHBUP,ng/ml,<LOD,NA,hrs
+G,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,382,Concentration-Maternal venous plasma-Unnamed: 11_level_1-OHBUP,ng/ml,4.4,NA,hrs
+H,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,345,Concentration-Maternal venous plasma-Unnamed: 11_level_1-OHBUP,ng/ml,138.1,2,hrs
+I,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,375,Concentration-Maternal venous plasma-Unnamed: 11_level_1-OHBUP,ng/ml,912.4,21,hrs
+J,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,373,Concentration-Maternal venous plasma-Unnamed: 11_level_1-OHBUP,ng/ml,716.6,NA,hrs
+K,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,401,Concentration-Maternal venous plasma-Unnamed: 11_level_1-OHBUP,ng/ml,780.7,NA,hrs
+L,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,382,Concentration-Maternal venous plasma-Unnamed: 11_level_1-OHBUP,ng/ml,172.5,25,hrs
+M,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,365,Concentration-Maternal venous plasma-Unnamed: 11_level_1-OHBUP,ng/ml,536.7,45,hrs
+N,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,374,Concentration-Maternal venous plasma-Unnamed: 11_level_1-OHBUP,ng/ml,542.5,NA,hrs
+O,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,392,Concentration-Maternal venous plasma-Unnamed: 11_level_1-OHBUP,ng/ml,279.6,20,hrs
+P,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,390,Concentration-Maternal venous plasma-Unnamed: 11_level_1-OHBUP,ng/ml,11.8,48,hrs
+Q,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,390,Concentration-Maternal venous plasma-Unnamed: 11_level_1-OHBUP,ng/ml,1180.9,48,hrs
+R,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,390,Concentration-Maternal venous plasma-Unnamed: 11_level_1-OHBUP,ng/ml,366.7,4,hrs
+S,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,394,Concentration-Maternal venous plasma-Unnamed: 11_level_1-OHBUP,ng/ml,362.3,30,hrs
+T,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,370,Concentration-Maternal venous plasma-Unnamed: 11_level_1-OHBUP,ng/ml,9.7,NA,hrs
+U,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,412,Concentration-Maternal venous plasma-Unnamed: 11_level_1-OHBUP,ng/ml,<LLOQ,NA,hrs
+V,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,382,Concentration-Maternal venous plasma-Unnamed: 11_level_1-OHBUP,ng/ml,482.7,43,hrs
+A,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,374,Concentration-Maternal venous plasma-Unnamed: 12_level_1-TB,ng/ml,289.9,12,hrs
+B,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,371,Concentration-Maternal venous plasma-Unnamed: 12_level_1-TB,ng/ml,4.4,16,hrs
+C,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,390,Concentration-Maternal venous plasma-Unnamed: 12_level_1-TB,ng/ml,9.8,NA,hrs
+D,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,366,Concentration-Maternal venous plasma-Unnamed: 12_level_1-TB,ng/ml,190.9,10,hrs
+E,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,390,Concentration-Maternal venous plasma-Unnamed: 12_level_1-TB,ng/ml,77.0,29,hrs
+F,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,391,Concentration-Maternal venous plasma-Unnamed: 12_level_1-TB,ng/ml,<LLOQ,NA,hrs
+G,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,382,Concentration-Maternal venous plasma-Unnamed: 12_level_1-TB,ng/ml,10.4,NA,hrs
+H,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,345,Concentration-Maternal venous plasma-Unnamed: 12_level_1-TB,ng/ml,125.8,2,hrs
+I,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,375,Concentration-Maternal venous plasma-Unnamed: 12_level_1-TB,ng/ml,198.8,21,hrs
+J,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,373,Concentration-Maternal venous plasma-Unnamed: 12_level_1-TB,ng/ml,323.8,NA,hrs
+K,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,401,Concentration-Maternal venous plasma-Unnamed: 12_level_1-TB,ng/ml,359.5,NA,hrs
+L,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,382,Concentration-Maternal venous plasma-Unnamed: 12_level_1-TB,ng/ml,28.7,25,hrs
+M,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,365,Concentration-Maternal venous plasma-Unnamed: 12_level_1-TB,ng/ml,360.6,45,hrs
+N,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,374,Concentration-Maternal venous plasma-Unnamed: 12_level_1-TB,ng/ml,124.9,NA,hrs
+O,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,392,Concentration-Maternal venous plasma-Unnamed: 12_level_1-TB,ng/ml,58.9,20,hrs
+P,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,390,Concentration-Maternal venous plasma-Unnamed: 12_level_1-TB,ng/ml,39.4,48,hrs
+Q,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,390,Concentration-Maternal venous plasma-Unnamed: 12_level_1-TB,ng/ml,378.2,48,hrs
+R,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,390,Concentration-Maternal venous plasma-Unnamed: 12_level_1-TB,ng/ml,90.4,4,hrs
+S,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,394,Concentration-Maternal venous plasma-Unnamed: 12_level_1-TB,ng/ml,143.9,30,hrs
+T,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,370,Concentration-Maternal venous plasma-Unnamed: 12_level_1-TB,ng/ml,29.6,NA,hrs
+U,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,412,Concentration-Maternal venous plasma-Unnamed: 12_level_1-TB,ng/ml,0.5,NA,hrs
+V,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,382,Concentration-Maternal venous plasma-Unnamed: 12_level_1-TB,ng/ml,97.3,43,hrs
+A,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,374,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 13_level_1-BUP (n=18),ratio,0.56,12,hrs
+B,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,371,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 13_level_1-BUP (n=18),ratio,ND,16,hrs
+C,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,390,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 13_level_1-BUP (n=18),ratio,ND,NA,hrs
+D,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,366,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 13_level_1-BUP (n=18),ratio,0.55,10,hrs
+E,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,390,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 13_level_1-BUP (n=18),ratio,0.42,29,hrs
+F,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,391,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 13_level_1-BUP (n=18),ratio,ND,NA,hrs
+G,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,382,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 13_level_1-BUP (n=18),ratio,0.53,NA,hrs
+H,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,345,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 13_level_1-BUP (n=18),ratio,0.41,2,hrs
+I,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,375,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 13_level_1-BUP (n=18),ratio,0.46,21,hrs
+J,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,373,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 13_level_1-BUP (n=18),ratio,0.56,NA,hrs
+K,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,401,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 13_level_1-BUP (n=18),ratio,3.48,NA,hrs
+L,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,382,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 13_level_1-BUP (n=18),ratio,0.50,25,hrs
+M,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,365,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 13_level_1-BUP (n=18),ratio,4.94,45,hrs
+N,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,374,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 13_level_1-BUP (n=18),ratio,3.86,NA,hrs
+O,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,392,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 13_level_1-BUP (n=18),ratio,0.30,20,hrs
+P,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,390,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 13_level_1-BUP (n=18),ratio,0.36,48,hrs
+Q,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,390,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 13_level_1-BUP (n=18),ratio,0.50,48,hrs
+R,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,390,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 13_level_1-BUP (n=18),ratio,0.53,4,hrs
+S,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,394,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 13_level_1-BUP (n=18),ratio,0.86,30,hrs
+T,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,370,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 13_level_1-BUP (n=18),ratio,0.33,NA,hrs
+U,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,412,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 13_level_1-BUP (n=18),ratio,ND,NA,hrs
+V,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,382,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 13_level_1-BUP (n=18),ratio,1.29,43,hrs
+A,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,374,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 14_level_1-OHBUP (n=18),ratio,0.41,12,hrs
+B,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,371,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 14_level_1-OHBUP (n=18),ratio,ND,16,hrs
+C,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,390,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 14_level_1-OHBUP (n=18),ratio,ND,NA,hrs
+D,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,366,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 14_level_1-OHBUP (n=18),ratio,0.30,10,hrs
+E,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,390,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 14_level_1-OHBUP (n=18),ratio,0.22,29,hrs
+F,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,391,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 14_level_1-OHBUP (n=18),ratio,ND,NA,hrs
+G,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,382,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 14_level_1-OHBUP (n=18),ratio,0.19,NA,hrs
+H,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,345,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 14_level_1-OHBUP (n=18),ratio,0.13,2,hrs
+I,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,375,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 14_level_1-OHBUP (n=18),ratio,0.11,21,hrs
+J,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,373,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 14_level_1-OHBUP (n=18),ratio,0.21,NA,hrs
+K,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,401,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 14_level_1-OHBUP (n=18),ratio,0.32,NA,hrs
+L,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,382,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 14_level_1-OHBUP (n=18),ratio,0.26,25,hrs
+M,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,365,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 14_level_1-OHBUP (n=18),ratio,0.20,45,hrs
+N,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,374,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 14_level_1-OHBUP (n=18),ratio,0.16,NA,hrs
+O,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,392,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 14_level_1-OHBUP (n=18),ratio,0.12,20,hrs
+P,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,390,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 14_level_1-OHBUP (n=18),ratio,0.20,48,hrs
+Q,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,390,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 14_level_1-OHBUP (n=18),ratio,0.24,48,hrs
+R,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,390,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 14_level_1-OHBUP (n=18),ratio,0.28,4,hrs
+S,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,394,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 14_level_1-OHBUP (n=18),ratio,0.32,30,hrs
+T,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,370,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 14_level_1-OHBUP (n=18),ratio,0.07,NA,hrs
+U,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,412,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 14_level_1-OHBUP (n=18),ratio,ND,NA,hrs
+V,Bupropion,Hydroxybupropion,Maternal venous plasma,Maternal,Delivery,382,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 14_level_1-OHBUP (n=18),ratio,0.17,43,hrs
+A,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,374,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 15_level_1-TB (n=21),ratio,0.58,12,hrs
+B,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,371,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 15_level_1-TB (n=21),ratio,0.70,16,hrs
+C,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,390,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 15_level_1-TB (n=21),ratio,0.65,NA,hrs
+D,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,366,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 15_level_1-TB (n=21),ratio,0.59,10,hrs
+E,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,390,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 15_level_1-TB (n=21),ratio,0.59,29,hrs
+F,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,391,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 15_level_1-TB (n=21),ratio,ND,NA,hrs
+G,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,382,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 15_level_1-TB (n=21),ratio,0.63,NA,hrs
+H,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,345,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 15_level_1-TB (n=21),ratio,0.47,2,hrs
+I,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,375,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 15_level_1-TB (n=21),ratio,0.45,21,hrs
+J,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,373,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 15_level_1-TB (n=21),ratio,0.61,NA,hrs
+K,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,401,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 15_level_1-TB (n=21),ratio,0.68,NA,hrs
+L,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,382,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 15_level_1-TB (n=21),ratio,0.65,25,hrs
+M,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,365,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 15_level_1-TB (n=21),ratio,0.61,45,hrs
+N,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,374,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 15_level_1-TB (n=21),ratio,0.47,NA,hrs
+O,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,392,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 15_level_1-TB (n=21),ratio,0.41,20,hrs
+P,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,390,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 15_level_1-TB (n=21),ratio,0.54,48,hrs
+Q,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,390,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 15_level_1-TB (n=21),ratio,0.63,48,hrs
+R,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,390,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 15_level_1-TB (n=21),ratio,0.73,4,hrs
+S,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,394,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 15_level_1-TB (n=21),ratio,0.63,30,hrs
+T,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,370,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 15_level_1-TB (n=21),ratio,0.42,NA,hrs
+U,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,412,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 15_level_1-TB (n=21),ratio,0.80,NA,hrs
+V,Bupropion,Threohydrobupropion,Maternal venous plasma,Maternal,Delivery,382,Umbilical cord venous plasma to maternal plasmaratio-Unnamed: 15_level_1-TB (n=21),ratio,0.75,43,hrs
+C,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,N/A,Bupropion-Umbilical cord venous plasma,ng/ml,<LOD,N/A,N/A
+D,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,N/A,Bupropion-Umbilical cord venous plasma,ng/ml,15.9,N/A,N/A
+E,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,N/A,Bupropion-Umbilical cord venous plasma,ng/ml,2.5,N/A,N/A
+I,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,N/A,Bupropion-Umbilical cord venous plasma,ng/ml,12.2,N/A,N/A
+J,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,N/A,Bupropion-Umbilical cord venous plasma,ng/ml,20.4,N/A,N/A
+L,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,N/A,Bupropion-Umbilical cord venous plasma,ng/ml,0.9,N/A,N/A
+O,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,N/A,Bupropion-Umbilical cord venous plasma,ng/ml,2.9,N/A,N/A
+P,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,N/A,Bupropion-Umbilical cord venous plasma,ng/ml,0.7,N/A,N/A
+Q,Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,N/A,Bupropion-Umbilical cord venous plasma,ng/ml,14.3,N/A,N/A
+C,Bupropion,Bupropion,Amniotic fluid,Maternal,Delivery,N/A,Bupropion-Amniotic fluid,ng/ml,<LOD,N/A,N/A
+D,Bupropion,Bupropion,Amniotic fluid,Maternal,Delivery,N/A,Bupropion-Amniotic fluid,ng/ml,48.0,N/A,N/A
+E,Bupropion,Bupropion,Amniotic fluid,Maternal,Delivery,N/A,Bupropion-Amniotic fluid,ng/ml,3.0,N/A,N/A
+I,Bupropion,Bupropion,Amniotic fluid,Maternal,Delivery,N/A,Bupropion-Amniotic fluid,ng/ml,13.3,N/A,N/A
+J,Bupropion,Bupropion,Amniotic fluid,Maternal,Delivery,N/A,Bupropion-Amniotic fluid,ng/ml,27.6,N/A,N/A
+L,Bupropion,Bupropion,Amniotic fluid,Maternal,Delivery,N/A,Bupropion-Amniotic fluid,ng/ml,1.9,N/A,N/A
+O,Bupropion,Bupropion,Amniotic fluid,Maternal,Delivery,N/A,Bupropion-Amniotic fluid,ng/ml,8.6,N/A,N/A
+P,Bupropion,Bupropion,Amniotic fluid,Maternal,Delivery,N/A,Bupropion-Amniotic fluid,ng/ml,0.7,N/A,N/A
+Q,Bupropion,Bupropion,Amniotic fluid,Maternal,Delivery,N/A,Bupropion-Amniotic fluid,ng/ml,14.1,N/A,N/A
+C,Bupropion,Bupropion,Maternal plasma,Maternal,Delivery,N/A,Bupropion-Maternal plasma,ng/ml,0.2,N/A,N/A
+D,Bupropion,Bupropion,Maternal plasma,Maternal,Delivery,N/A,Bupropion-Maternal plasma,ng/ml,29.0,N/A,N/A
+E,Bupropion,Bupropion,Maternal plasma,Maternal,Delivery,N/A,Bupropion-Maternal plasma,ng/ml,5.9,N/A,N/A
+I,Bupropion,Bupropion,Maternal plasma,Maternal,Delivery,N/A,Bupropion-Maternal plasma,ng/ml,26.5,N/A,N/A
+J,Bupropion,Bupropion,Maternal plasma,Maternal,Delivery,N/A,Bupropion-Maternal plasma,ng/ml,36.4,N/A,N/A
+L,Bupropion,Bupropion,Maternal plasma,Maternal,Delivery,N/A,Bupropion-Maternal plasma,ng/ml,1.8,N/A,N/A
+O,Bupropion,Bupropion,Maternal plasma,Maternal,Delivery,N/A,Bupropion-Maternal plasma,ng/ml,9.7,N/A,N/A
+P,Bupropion,Bupropion,Maternal plasma,Maternal,Delivery,N/A,Bupropion-Maternal plasma,ng/ml,1.9,N/A,N/A
+Q,Bupropion,Bupropion,Maternal plasma,Maternal,Delivery,N/A,Bupropion-Maternal plasma,ng/ml,28.6,N/A,N/A
+C,Bupropion,OHBUP,Umbilical cord venous plasma,Maternal,Delivery,N/A,"OHBUP, ng/ml-Umbilical cord venous plasma",ng/ml,<LLOQ,N/A,N/A
+D,Bupropion,OHBUP,Umbilical cord venous plasma,Maternal,Delivery,N/A,"OHBUP, ng/ml-Umbilical cord venous plasma",ng/ml,205.8,N/A,N/A
+E,Bupropion,OHBUP,Umbilical cord venous plasma,Maternal,Delivery,N/A,"OHBUP, ng/ml-Umbilical cord venous plasma",ng/ml,125.5,N/A,N/A
+I,Bupropion,OHBUP,Umbilical cord venous plasma,Maternal,Delivery,N/A,"OHBUP, ng/ml-Umbilical cord venous plasma",ng/ml,103.1,N/A,N/A
+J,Bupropion,OHBUP,Umbilical cord venous plasma,Maternal,Delivery,N/A,"OHBUP, ng/ml-Umbilical cord venous plasma",ng/ml,150.5,N/A,N/A
+L,Bupropion,OHBUP,Umbilical cord venous plasma,Maternal,Delivery,N/A,"OHBUP, ng/ml-Umbilical cord venous plasma",ng/ml,44.7,N/A,N/A
+O,Bupropion,OHBUP,Umbilical cord venous plasma,Maternal,Delivery,N/A,"OHBUP, ng/ml-Umbilical cord venous plasma",ng/ml,32.9,N/A,N/A
+P,Bupropion,OHBUP,Umbilical cord venous plasma,Maternal,Delivery,N/A,"OHBUP, ng/ml-Umbilical cord venous plasma",ng/ml,2.3,N/A,N/A
+Q,Bupropion,OHBUP,Umbilical cord venous plasma,Maternal,Delivery,N/A,"OHBUP, ng/ml-Umbilical cord venous plasma",ng/ml,282.6,N/A,N/A
+C,Bupropion,OHBUP,Amniotic fluid,Maternal,Delivery,N/A,"OHBUP, ng/ml-Amniotic fluid",ng/ml,<LLOQ,N/A,N/A
+D,Bupropion,OHBUP,Amniotic fluid,Maternal,Delivery,N/A,"OHBUP, ng/ml-Amniotic fluid",ng/ml,185.2,N/A,N/A
+E,Bupropion,OHBUP,Amniotic fluid,Maternal,Delivery,N/A,"OHBUP, ng/ml-Amniotic fluid",ng/ml,72.0,N/A,N/A
+I,Bupropion,OHBUP,Amniotic fluid,Maternal,Delivery,N/A,"OHBUP, ng/ml-Amniotic fluid",ng/ml,123.2,N/A,N/A
+J,Bupropion,OHBUP,Amniotic fluid,Maternal,Delivery,N/A,"OHBUP, ng/ml-Amniotic fluid",ng/ml,104.6,N/A,N/A
+L,Bupropion,OHBUP,Amniotic fluid,Maternal,Delivery,N/A,"OHBUP, ng/ml-Amniotic fluid",ng/ml,38.8,N/A,N/A
+O,Bupropion,OHBUP,Amniotic fluid,Maternal,Delivery,N/A,"OHBUP, ng/ml-Amniotic fluid",ng/ml,40.0,N/A,N/A
+P,Bupropion,OHBUP,Amniotic fluid,Maternal,Delivery,N/A,"OHBUP, ng/ml-Amniotic fluid",ng/ml,1.2,N/A,N/A
+Q,Bupropion,OHBUP,Amniotic fluid,Maternal,Delivery,N/A,"OHBUP, ng/ml-Amniotic fluid",ng/ml,77.3,N/A,N/A
+C,Bupropion,OHBUP,Maternal plasma,Maternal,Delivery,N/A,OHBUP-Maternal plasma,ng/ml,1.5,N/A,N/A
+D,Bupropion,OHBUP,Maternal plasma,Maternal,Delivery,N/A,OHBUP-Maternal plasma,ng/ml,687.4,N/A,N/A
+E,Bupropion,OHBUP,Maternal plasma,Maternal,Delivery,N/A,OHBUP-Maternal plasma,ng/ml,565.6,N/A,N/A
+I,Bupropion,OHBUP,Maternal plasma,Maternal,Delivery,N/A,OHBUP-Maternal plasma,ng/ml,912.4,N/A,N/A
+J,Bupropion,OHBUP,Maternal plasma,Maternal,Delivery,N/A,OHBUP-Maternal plasma,ng/ml,716.6,N/A,N/A
+L,Bupropion,OHBUP,Maternal plasma,Maternal,Delivery,N/A,OHBUP-Maternal plasma,ng/ml,172.5,N/A,N/A
+O,Bupropion,OHBUP,Maternal plasma,Maternal,Delivery,N/A,OHBUP-Maternal plasma,ng/ml,279.6,N/A,N/A
+P,Bupropion,OHBUP,Maternal plasma,Maternal,Delivery,N/A,OHBUP-Maternal plasma,ng/ml,11.8,N/A,N/A
+Q,Bupropion,OHBUP,Maternal plasma,Maternal,Delivery,N/A,OHBUP-Maternal plasma,ng/ml,1180.9,N/A,N/A
+C,Bupropion,TB,Umbilical cord venous plasma,Maternal,Delivery,N/A,TB-Umbilical cord venous plasma,ng/ml,6.4,N/A,N/A
+D,Bupropion,TB,Umbilical cord venous plasma,Maternal,Delivery,N/A,TB-Umbilical cord venous plasma,ng/ml,111.9,N/A,N/A
+E,Bupropion,TB,Umbilical cord venous plasma,Maternal,Delivery,N/A,TB-Umbilical cord venous plasma,ng/ml,45.0,N/A,N/A
+I,Bupropion,TB,Umbilical cord venous plasma,Maternal,Delivery,N/A,TB-Umbilical cord venous plasma,ng/ml,88.6,N/A,N/A
+J,Bupropion,TB,Umbilical cord venous plasma,Maternal,Delivery,N/A,TB-Umbilical cord venous plasma,ng/ml,198.0,N/A,N/A
+L,Bupropion,TB,Umbilical cord venous plasma,Maternal,Delivery,N/A,TB-Umbilical cord venous plasma,ng/ml,18.6,N/A,N/A
+O,Bupropion,TB,Umbilical cord venous plasma,Maternal,Delivery,N/A,TB-Umbilical cord venous plasma,ng/ml,24.0,N/A,N/A
+P,Bupropion,TB,Umbilical cord venous plasma,Maternal,Delivery,N/A,TB-Umbilical cord venous plasma,ng/ml,21.1,N/A,N/A
+Q,Bupropion,TB,Umbilical cord venous plasma,Maternal,Delivery,N/A,TB-Umbilical cord venous plasma,ng/ml,239.7,N/A,N/A
+C,Bupropion,TB,Amniotic fluid,Maternal,Delivery,N/A,"TB, ng/ml-Amniotic fluid",ng/ml,13.9,N/A,N/A
+D,Bupropion,TB,Amniotic fluid,Maternal,Delivery,N/A,"TB, ng/ml-Amniotic fluid",ng/ml,399.4,N/A,N/A
+E,Bupropion,TB,Amniotic fluid,Maternal,Delivery,N/A,"TB, ng/ml-Amniotic fluid",ng/ml,101.2,N/A,N/A
+I,Bupropion,TB,Amniotic fluid,Maternal,Delivery,N/A,"TB, ng/ml-Amniotic fluid",ng/ml,157.1,N/A,N/A
+J,Bupropion,TB,Amniotic fluid,Maternal,Delivery,N/A,"TB, ng/ml-Amniotic fluid",ng/ml,339.5,N/A,N/A
+L,Bupropion,TB,Amniotic fluid,Maternal,Delivery,N/A,"TB, ng/ml-Amniotic fluid",ng/ml,63.6,N/A,N/A
+O,Bupropion,TB,Amniotic fluid,Maternal,Delivery,N/A,"TB, ng/ml-Amniotic fluid",ng/ml,112.5,N/A,N/A
+P,Bupropion,TB,Amniotic fluid,Maternal,Delivery,N/A,"TB, ng/ml-Amniotic fluid",ng/ml,52.7,N/A,N/A
+Q,Bupropion,TB,Amniotic fluid,Maternal,Delivery,N/A,"TB, ng/ml-Amniotic fluid",ng/ml,291.0,N/A,N/A
+C,Bupropion,TB,Maternal plasma,Maternal,Delivery,N/A,TB-Maternal plasma,ng/ml,9.8,N/A,N/A
+D,Bupropion,TB,Maternal plasma,Maternal,Delivery,N/A,TB-Maternal plasma,ng/ml,190.9,N/A,N/A
+E,Bupropion,TB,Maternal plasma,Maternal,Delivery,N/A,TB-Maternal plasma,ng/ml,77.0,N/A,N/A
+I,Bupropion,TB,Maternal plasma,Maternal,Delivery,N/A,TB-Maternal plasma,ng/ml,198.8,N/A,N/A
+J,Bupropion,TB,Maternal plasma,Maternal,Delivery,N/A,TB-Maternal plasma,ng/ml,323.8,N/A,N/A
+L,Bupropion,TB,Maternal plasma,Maternal,Delivery,N/A,TB-Maternal plasma,ng/ml,28.7,N/A,N/A
+O,Bupropion,TB,Maternal plasma,Maternal,Delivery,N/A,TB-Maternal plasma,ng/ml,58.9,N/A,N/A
+P,Bupropion,TB,Maternal plasma,Maternal,Delivery,N/A,TB-Maternal plasma,ng/ml,39.4,N/A,N/A
+Q,Bupropion,TB,Maternal plasma,Maternal,Delivery,N/A,TB-Maternal plasma,ng/ml,378.2,N/A,N/A
+C,Bupropion,TB,Amniotic fluid,Maternal,Delivery,N/A,"TB, ng/ml-Amniotic fluid: umbilical cord venous plasma ratio",ratio,2.2,N/A,N/A
+D,Bupropion,TB,Amniotic fluid,Maternal,Delivery,N/A,"TB, ng/ml-Amniotic fluid: umbilical cord venous plasma ratio",ratio,3.6,N/A,N/A
+E,Bupropion,TB,Amniotic fluid,Maternal,Delivery,N/A,"TB, ng/ml-Amniotic fluid: umbilical cord venous plasma ratio",ratio,2.2,N/A,N/A
+I,Bupropion,TB,Amniotic fluid,Maternal,Delivery,N/A,"TB, ng/ml-Amniotic fluid: umbilical cord venous plasma ratio",ratio,1.8,N/A,N/A
+J,Bupropion,TB,Amniotic fluid,Maternal,Delivery,N/A,"TB, ng/ml-Amniotic fluid: umbilical cord venous plasma ratio",ratio,1.7000000000000002,N/A,N/A
+L,Bupropion,TB,Amniotic fluid,Maternal,Delivery,N/A,"TB, ng/ml-Amniotic fluid: umbilical cord venous plasma ratio",ratio,3.4,N/A,N/A
+O,Bupropion,TB,Amniotic fluid,Maternal,Delivery,N/A,"TB, ng/ml-Amniotic fluid: umbilical cord venous plasma ratio",ratio,4.7,N/A,N/A
+P,Bupropion,TB,Amniotic fluid,Maternal,Delivery,N/A,"TB, ng/ml-Amniotic fluid: umbilical cord venous plasma ratio",ratio,2.5,N/A,N/A
+Q,Bupropion,TB,Amniotic fluid,Maternal,Delivery,N/A,"TB, ng/ml-Amniotic fluid: umbilical cord venous plasma ratio",ratio,1.2,N/A,N/A

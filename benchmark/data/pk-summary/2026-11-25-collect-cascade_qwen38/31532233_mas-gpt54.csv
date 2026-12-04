@@ -1,0 +1,15 @@
+Drug name,Analyte,Specimen,Population,Pregnancy stage,Pediatric/Gestational age,Subject N,Parameter type,Parameter unit,Parameter statistic,Parameter value,Variation type,Variation value,Interval type,Lower bound,Upper bound,P value,Time value,Time unit
+Rivaroxaban,Rivaroxaban,Breast milk,Adults,N/A,N/A,2,AUC,μg·hour/mL,N/A,1.9,SD,0.005,N/A,N/A,N/A,N/A,N/A,N/A
+Rivaroxaban,Rivaroxaban,Breast milk,Adults,N/A,N/A,2,Cavg,μg/mL,N/A,0.16,SD,0.0004,N/A,N/A,N/A,N/A,N/A,N/A
+Rivaroxaban,Rivaroxaban,Breast milk,Adults,N/A,N/A,2,Cmax,μg/mL,N/A,0.3,SD,0.02,N/A,N/A,N/A,N/A,N/A,N/A
+Rivaroxaban,Rivaroxaban,Breast milk,Adults,N/A,N/A,2,Dose,mg,N/A,15 mg (twice daily),N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Rivaroxaban,Rivaroxaban,Breast milk,Adults,N/A,N/A,2,Infant dose,mg/kg per 12 hours,N/A,0.01 mg/kg per 12 hours,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Rivaroxaban,Rivaroxaban,Breast milk,Adults,N/A,N/A,2,RID,%,N/A,5,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Rivaroxaban,Rivaroxaban,Breast milk,Adults,N/A,N/A,2,Tmax,hours,N/A,1,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Rivaroxaban,Rivaroxaban,Breast milk,Adults,N/A,N/A,2.1,AUC,μg·hour/mL,N/A,1.7,SD,0.37,N/A,N/A,N/A,N/A,N/A,N/A
+Rivaroxaban,Rivaroxaban,Breast milk,Adults,N/A,N/A,2.1,Cavg,μg/mL,N/A,0.07,SD,0.02,N/A,N/A,N/A,N/A,N/A,N/A
+Rivaroxaban,Rivaroxaban,Breast milk,Adults,N/A,N/A,2.1,Cmax,μg/mL,N/A,0.26,SD,0.01,N/A,N/A,N/A,N/A,N/A,N/A
+Rivaroxaban,Rivaroxaban,Breast milk,Adults,N/A,N/A,2.1,Dose,mg,N/A,20 mg daily,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Rivaroxaban,Rivaroxaban,Breast milk,Adults,N/A,N/A,2.1,Infant dose,mg/kg per day,N/A,0.01 mg/kg per day,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Rivaroxaban,Rivaroxaban,Breast milk,Adults,N/A,N/A,2.1,RID,%,N/A,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Rivaroxaban,Rivaroxaban,Breast milk,Adults,N/A,N/A,2.1,Tmax,hours,N/A,2,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A

@@ -1,0 +1,13 @@
+Drug name,Analyte,Specimen,Population,Pregnancy stage,Pediatric/Gestational age,Subject N,Parameter type,Parameter unit,Parameter statistic,Parameter value,Variation type,Variation value,Interval type,Lower bound,Upper bound,P value,Time value,Time unit
+Venlafaxine,O-desmethylvenlafaxine,Plasma,Maternal,Postpartum,N/A,7,O-desmethylvenlafaxine plasma concentration,ug/L,Median,210,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Venlafaxine,O-desmethylvenlafaxine,Plasma,Maternal,Postpartum,N/A,7,ODV/V ratio,unitless,Median,2.2,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Venlafaxine,O-desmethylvenlafaxine,Plasma,Maternal,Trimester 1,N/A,7,O-desmethylvenlafaxine plasma concentration,ug/L,Median,110,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Venlafaxine,O-desmethylvenlafaxine,Plasma,Maternal,Trimester 1,N/A,7,ODV/V ratio,unitless,Median,1.5,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Venlafaxine,O-desmethylvenlafaxine,Plasma,Maternal,Trimester 2,N/A,7,O-desmethylvenlafaxine plasma concentration,ug/L,Median,100,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Venlafaxine,O-desmethylvenlafaxine,Plasma,Maternal,Trimester 2,N/A,7,ODV/V ratio,unitless,Median,2.0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Venlafaxine,O-desmethylvenlafaxine,Plasma,Maternal,Trimester 3,N/A,7,O-desmethylvenlafaxine plasma concentration,ug/L,Median,100,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Venlafaxine,O-desmethylvenlafaxine,Plasma,Maternal,Trimester 3,N/A,7,ODV/V ratio,unitless,Median,3.3,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Venlafaxine,Venlafaxine,Plasma,Maternal,Postpartum,N/A,7,Venlafaxine plasma concentration,ug/L,Median,92,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Venlafaxine,Venlafaxine,Plasma,Maternal,Trimester 1,N/A,7,Venlafaxine plasma concentration,ug/L,Median,65,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Venlafaxine,Venlafaxine,Plasma,Maternal,Trimester 2,N/A,7,Venlafaxine plasma concentration,ug/L,Median,66,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Venlafaxine,Venlafaxine,Plasma,Maternal,Trimester 3,N/A,7,Venlafaxine plasma concentration,ug/L,Median,25,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A

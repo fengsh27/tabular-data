@@ -1,0 +1,41 @@
+Drug name,Analyte,Specimen,Population,Pregnancy stage,Pediatric/Gestational age,Subject N,Parameter type,Parameter unit,Parameter statistic,Parameter value,Variation type,Variation value,Interval type,Lower bound,Upper bound,P value,Time value,Time unit
+Azithromycin,Azithromycin,Amniotic fluid,Adult,Trimester 3 / Delivery,N/A,1,Time after azithromycin administration,h,Mean,17,SD,0,N/A,N/A,N/A,N/A,168,Hour
+Azithromycin,Azithromycin,Amniotic fluid,Adult,Trimester 3 / Delivery,N/A,2,Time after azithromycin administration,h,Mean,151,SD,46,N/A,N/A,N/A,N/A,6,Hour
+Azithromycin,Azithromycin,Amniotic fluid,Adult,Trimester 3 / Delivery,N/A,5,Time after azithromycin administration,h,Mean,36,SD,27,N/A,N/A,N/A,N/A,24,Hour
+Azithromycin,Azithromycin,Amniotic fluid,Adult,Trimester 3 / Delivery,N/A,5,Time after azithromycin administration,h,Mean,23,SD,13,N/A,N/A,N/A,N/A,72,Hour
+Azithromycin,Azithromycin,Amniotic fluid,Adult,Trimester 3 / Delivery,N/A,7,Time after azithromycin administration,h,Mean,30,SD,11,N/A,N/A,N/A,N/A,12,Hour
+Azithromycin,Azithromycin,Maternal adipose tissue,Adult,Trimester 3 / Delivery,N/A,1,Time after azithromycin administration,h,Mean,41,SD,0,N/A,N/A,N/A,N/A,168,Hour
+Azithromycin,Azithromycin,Maternal adipose tissue,Adult,Trimester 3 / Delivery,N/A,2,Time after azithromycin administration,h,Mean,1041,SD,706,N/A,N/A,N/A,N/A,6,Hour
+Azithromycin,Azithromycin,Maternal adipose tissue,Adult,Trimester 3 / Delivery,N/A,5,Time after azithromycin administration,h,Mean,599,SD,330,N/A,N/A,N/A,N/A,24,Hour
+Azithromycin,Azithromycin,Maternal adipose tissue,Adult,Trimester 3 / Delivery,N/A,5,Time after azithromycin administration,h,Mean,551,SD,129,N/A,N/A,N/A,N/A,72,Hour
+Azithromycin,Azithromycin,Maternal adipose tissue,Adult,Trimester 3 / Delivery,N/A,7,Time after azithromycin administration,h,Mean,494,SD,204,N/A,N/A,N/A,N/A,12,Hour
+Azithromycin,Azithromycin,Maternal cerebrospinal fluid,Adult,Trimester 3 / Delivery,N/A,2,Time after azithromycin administration,h,N/A,<15.6,N/A,N/A,N/A,N/A,N/A,N/A,6,Hour
+Azithromycin,Azithromycin,Maternal cerebrospinal fluid,Adult,Trimester 3 / Delivery,N/A,7,Time after azithromycin administration,h,N/A,<15.6,N/A,N/A,N/A,N/A,N/A,N/A,12,Hour
+Azithromycin,Azithromycin,Maternal cerebrospinal fluid,Adult,Trimester 3 / Delivery,N/A,5,Time after azithromycin administration,h,N/A,<15.6,N/A,N/A,N/A,N/A,N/A,N/A,24,Hour
+Azithromycin,Azithromycin,Maternal cerebrospinal fluid,Adult,Trimester 3 / Delivery,N/A,5,Time after azithromycin administration,h,N/A,<15.6,N/A,N/A,N/A,N/A,N/A,N/A,72,Hour
+Azithromycin,Azithromycin,Maternal myometrium,Adult,Trimester 3 / Delivery,N/A,1,Time after azithromycin administration,h,Mean,36,SD,0,N/A,N/A,N/A,N/A,168,Hour
+Azithromycin,Azithromycin,Maternal myometrium,Adult,Trimester 3 / Delivery,N/A,2,Time after azithromycin administration,h,Mean,1382,SD,549,N/A,N/A,N/A,N/A,6,Hour
+Azithromycin,Azithromycin,Maternal myometrium,Adult,Trimester 3 / Delivery,N/A,5,Time after azithromycin administration,h,Mean,1299,SD,466,N/A,N/A,N/A,N/A,24,Hour
+Azithromycin,Azithromycin,Maternal myometrium,Adult,Trimester 3 / Delivery,N/A,5,Time after azithromycin administration,h,Mean,961,SD,419,N/A,N/A,N/A,N/A,72,Hour
+Azithromycin,Azithromycin,Maternal myometrium,Adult,Trimester 3 / Delivery,N/A,7,Time after azithromycin administration,h,Mean,1792,SD,1107,N/A,N/A,N/A,N/A,12,Hour
+Azithromycin,Azithromycin,Maternal serum,Adult,Trimester 3 / Delivery,N/A,1,Time after azithromycin administration,h,Mean,<10.4,N/A,N/A,N/A,N/A,N/A,N/A,168,Hour
+Azithromycin,Azithromycin,Maternal serum,Adult,Trimester 3 / Delivery,N/A,2,Time after azithromycin administration,h,Mean,311,SD,170,N/A,N/A,N/A,N/A,6,Hour
+Azithromycin,Azithromycin,Maternal serum,Adult,Trimester 3 / Delivery,N/A,5,Time after azithromycin administration,h,Mean,63,SD,37,N/A,N/A,N/A,N/A,24,Hour
+Azithromycin,Azithromycin,Maternal serum,Adult,Trimester 3 / Delivery,N/A,5,Time after azithromycin administration,h,Mean,60,SD,31,N/A,N/A,N/A,N/A,72,Hour
+Azithromycin,Azithromycin,Maternal serum,Adult,Trimester 3 / Delivery,N/A,7,Time after azithromycin administration,h,Mean,144,SD,79,N/A,N/A,N/A,N/A,12,Hour
+Azithromycin,Azithromycin,Maternal urine,Adult,Trimester 3 / Delivery,N/A,1,Time after azithromycin administration,h,N/A,<1000,N/A,N/A,N/A,N/A,N/A,N/A,168,Hour
+Azithromycin,Azithromycin,Maternal urine,Adult,Trimester 3 / Delivery,N/A,2,Time after azithromycin administration,h,Mean,42230,SD,4846,N/A,N/A,N/A,N/A,6,Hour
+Azithromycin,Azithromycin,Maternal urine,Adult,Trimester 3 / Delivery,N/A,5,Time after azithromycin administration,h,Mean,10733,SD,5468,N/A,N/A,N/A,N/A,24,Hour
+Azithromycin,Azithromycin,Maternal urine,Adult,Trimester 3 / Delivery,N/A,5,Time after azithromycin administration,h,Mean,5861,SD,3333,N/A,N/A,N/A,N/A,72,Hour
+Azithromycin,Azithromycin,Maternal urine,Adult,Trimester 3 / Delivery,N/A,7,Time after azithromycin administration,h,Mean,32620,SD,20572,N/A,N/A,N/A,N/A,12,Hour
+Azithromycin,Azithromycin,Placenta,Adult,Trimester 3 / Delivery,N/A,1,Time after azithromycin administration,h,Mean,40,SD,0,N/A,N/A,N/A,N/A,168,Hour
+Azithromycin,Azithromycin,Placenta,Adult,Trimester 3 / Delivery,N/A,2,Time after azithromycin administration,h,Mean,2130,SD,340,N/A,N/A,N/A,N/A,6,Hour
+Azithromycin,Azithromycin,Placenta,Adult,Trimester 3 / Delivery,N/A,5,Time after azithromycin administration,h,Mean,936,SD,223,N/A,N/A,N/A,N/A,24,Hour
+Azithromycin,Azithromycin,Placenta,Adult,Trimester 3 / Delivery,N/A,5,Time after azithromycin administration,h,Mean,915,SD,628,N/A,N/A,N/A,N/A,72,Hour
+Azithromycin,Azithromycin,Placenta,Adult,Trimester 3 / Delivery,N/A,7,Time after azithromycin administration,h,N/A,1196,SD,224,N/A,N/A,N/A,N/A,12,Hour
+Azithromycin,Azithromycin,Umbilical cord serum,Adult,Trimester 3 / Delivery,N/A,5,Time after azithromycin administration,h,Mean,19.1,SD,5.5,N/A,N/A,N/A,N/A,6,Hour
+Azithromycin,Azithromycin,Umbilical cord serum,Adult,Trimester 3 / Delivery,N/A,1,Time after azithromycin administration,h,Count,<10.4,N/A,N/A,N/A,N/A,N/A,N/A,168,Hour
+Azithromycin,Azithromycin,Umbilical cord serum,Adult,Trimester 3 / Delivery,N/A,5,Time after azithromycin administration,h,Mean,27.1,SD,12.8,N/A,N/A,N/A,N/A,24,Hour
+Azithromycin,Azithromycin,Umbilical cord serum,Adult,Trimester 3 / Delivery,N/A,5,Time after azithromycin administration,h,Mean,19.0,SD,6.7,N/A,N/A,N/A,N/A,72,Hour
+Azithromycin,Azithromycin,Umbilical cord serum,Adult,Trimester 3 / Delivery,N/A,7,Time after azithromycin administration,h,Mean,26.4,SD,15.5,N/A,N/A,N/A,N/A,12,Hour
+Azithromycin,Azithromycin,Maternal cerebrospinal fluid,Adult,Trimester 3 / Delivery,N/A,1,Time after azithromycin administration,h,N/A,<15.6,N/A,N/A,N/A,N/A,N/A,N/A,168,Hour

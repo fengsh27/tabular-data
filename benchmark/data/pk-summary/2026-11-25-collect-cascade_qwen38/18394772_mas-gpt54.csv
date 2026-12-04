@@ -1,0 +1,23 @@
+Drug name,Analyte,Specimen,Population,Pregnancy stage,Pediatric/Gestational age,Subject N,Parameter type,Parameter unit,Parameter statistic,Parameter value,Variation type,Variation value,Interval type,Lower bound,Upper bound,P value,Time value,Time unit
+Nifedipine,Nifedipine,Plasma,Maternal,N/A,N/A,14,Cmax of the initial phase at 1.0 h,μg/l,Mean,108.7,S.E.,22.6,N/A,N/A,N/A,N/A,1.0,Hour
+Nifedipine,Nifedipine,Plasma,Maternal,N/A,N/A,14,Cmax of the initial phase at 1.0 h,μg/l,Median,97.5,N/A,N/A,Range,19.9,292.0,N/A,1.0,Hour
+Nifedipine,Nifedipine,Plasma,Maternal,N/A,N/A,7,AUC0–120 h,mg/l h,Mean,220.0,S.E.,60.5,Range,91.1,542.2,N/A,0–120,Hour
+Nifedipine,Nifedipine,Plasma,Maternal,N/A,N/A,7,AUC0–120 h,mg/l h,Median,174.1,N/A,N/A,Range,91.1,542.2,N/A,0–120,Hour
+Nifedipine,Nifedipine,Plasma,Maternal,N/A,N/A,7,AUC0–120 h,mg/l h,Mean,173.5,S.E.,9.9,N/A,N/A,N/A,N/A,0–120,Hour
+Nifedipine,Nifedipine,Plasma,Maternal,N/A,N/A,7,AUC0–120 h,mg/l h,Median,181.8,N/A,N/A,Range,143.0,211.0,N/A,0–120,Hour
+Nifedipine,Nifedipine,Plasma,Maternal,N/A,N/A,7,"AUC0–120 h, normalized",g/l h,Mean,45.4,S.E.,13.2,Range,18.4,115.6,N/A,0–120,Hour
+Nifedipine,Nifedipine,Plasma,Maternal,N/A,N/A,7,"AUC0–120 h, normalized",g/l h,Median,31.34,N/A,N/A,Range,18.4,115.6,N/A,0–120,Hour
+Nifedipine,Nifedipine,Plasma,Maternal,N/A,N/A,7,"AUC0–120 h, normalized",g/l h,Mean,24.7,S.E.,2.3,N/A,N/A,N/A,N/A,0–120,Hour
+Nifedipine,Nifedipine,Plasma,Maternal,N/A,N/A,7,"AUC0–120 h, normalized",g/l h,Median,26.0,N/A,N/A,Range,16.1,30.8,N/A,0–120,Hour
+Nifedipine,Nifedipine,Plasma,Maternal,N/A,N/A,7,C120 h,μg/l,Mean,32.0,S.E.,9.0,Range,6.9,67.2,N/A,120,Hour
+Nifedipine,Nifedipine,Plasma,Maternal,N/A,N/A,7,C120 h,μg/l,Median,25.0,N/A,N/A,Range,6.9,67.2,N/A,120,Hour
+Nifedipine,Nifedipine,Plasma,Maternal,N/A,N/A,7,C120 h,μg/l,Mean,14.5,S.E.,1.8,N/A,N/A,N/A,N/A,120,Hour
+Nifedipine,Nifedipine,Plasma,Maternal,N/A,N/A,7,C120 h,μg/l,Median,14.6,N/A,N/A,Range,6.0,20.0,N/A,120,Hour
+Nifedipine,Nifedipine,Plasma,Maternal,N/A,N/A,7,Cl,l/h,Mean,2.2,S.E.,0.5,Range,0.6,3.7,N/A,N/A,N/A
+Nifedipine,Nifedipine,Plasma,Maternal,N/A,N/A,7,Cl,l/h,Median,2.0,N/A,N/A,Range,0.6,3.7,N/A,N/A,N/A
+Nifedipine,Nifedipine,Plasma,Maternal,N/A,N/A,7,Cl,l/h,Mean,2.9,S.E.,0.2,N/A,N/A,N/A,N/A,N/A,N/A
+Nifedipine,Nifedipine,Plasma,Maternal,N/A,N/A,7,Cl,l/h,Median,2.7,N/A,N/A,Range,2.3,3.4,N/A,N/A,N/A
+Nifedipine,Nifedipine,Plasma,Maternal,N/A,N/A,7,Clnorm,ml/(h kg),Mean,31.6,S.E.,6.3,Range,8.6,54.4,N/A,N/A,N/A
+Nifedipine,Nifedipine,Plasma,Maternal,N/A,N/A,7,Clnorm,ml/(h kg),Median,31.9,N/A,N/A,Range,8.6,54.4,N/A,N/A,N/A
+Nifedipine,Nifedipine,Plasma,Maternal,N/A,N/A,7,Clnorm,ml/(h kg),Mean,43.0,S.E.,4.4,N/A,N/A,N/A,N/A,N/A,N/A
+Nifedipine,Nifedipine,Plasma,Maternal,N/A,N/A,7,Clnorm,ml/(h kg),Median,38.5,N/A,N/A,Range,32.4,62.3,N/A,N/A,N/A

@@ -1,0 +1,8 @@
+Drug name,Analyte,Specimen,Population,Pregnancy stage,Pediatric/Gestational age,Subject N,Parameter type,Parameter unit,Parameter statistic,Parameter value,Variation type,Variation value,Interval type,Lower bound,Upper bound,P value,Time value,Time unit
+Dexamphetamine,Dexamphetamine,Breast milk,Maternal,Postpartum/lactation,N/A,4,Absolute infant dose,µg kg−1 day−1,Median,21,N/A,N/A,IQR,11,39,N/A,N/A,N/A
+Dexamphetamine,Dexamphetamine,Breast milk,Maternal,Postpartum/lactation,N/A,4,Maternal dose,µg kg−1 day−1,Median,267,N/A,N/A,IQR,242,459,N/A,N/A,N/A
+Dexamphetamine,Dexamphetamine,Breast milk,Maternal,Postpartum/lactation,N/A,4,Milk Cav,µg l−1,Median,140,N/A,N/A,IQR,70,260,N/A,N/A,N/A
+Dexamphetamine,Dexamphetamine,Breast milk,Maternal,Postpartum/lactation,N/A,4,Milk Cmax,µg l−1,Median,219,N/A,N/A,IQR,99,406,N/A,N/A,N/A
+Dexamphetamine,Dexamphetamine,Breast milk,Maternal,Postpartum/lactation,N/A,4,Relative infant dose,%,Median,5.7,N/A,N/A,IQR,4,10.6,N/A,N/A,N/A
+Dexamphetamine,Dexamphetamine,Milk/plasma,Maternal,Postpartum/lactation,N/A,4,M/P,N/A,Median,3.3,N/A,N/A,IQR,2.2,4.8,N/A,N/A,N/A
+Dexamphetamine,Dexamphetamine,Plasma,Maternal,Postpartum/lactation,N/A,4,Plasma Csingle or Cav,µg l−1,Median,38,N/A,N/A,IQR,24,86,N/A,N/A,N/A
