@@ -124,6 +124,30 @@ def _structural_fits(schema: str, name: str, cell: str) -> int:
     return 0  # vocabulary-governed column - not checked here, see module docstring
 
 
+def identity_columns(schema: str) -> tuple[str, ...]:
+    """Columns that must be filled on every row for the row to mean anything.
+    A pk row without a drug and an analyte is not a measurement of anything,
+    whatever its number - and the cell-level fit score cannot see that: a row
+    with both blank still averages +9 on pk_individual (PMIDs 10417489 and
+    17380592, 2026-12-03: every row blank, Tier 1 rate 0.00, paper F1 0). Only
+    the two legacy pk schemas are covered; the generic schemas keep their
+    `required_cols` handling in `_structural_fits`."""
+    if schema == "pk_individual":
+        return ("Patient ID", "Drug name", "Analyte")
+    if schema == "pk_summary":
+        return ("Drug name", "Analyte")
+    return ()
+
+
+def row_identity_blank(schema: str, row: dict) -> bool:
+    """True when any of `identity_columns(schema)` is blank (or N/A-like) in `row`."""
+    for name in identity_columns(schema):
+        c = (row.get(name) or "").strip()
+        if not c or c.lower() in _NA_LIKE:
+            return True
+    return False
+
+
 def score_row(schema: str, row: dict) -> int:
     """Sum of `_structural_fits(column, cell)` over every canonical column, for one row dict."""
     mod = _schema_module(schema)
@@ -147,6 +171,7 @@ def score_table_validity(csv_path, schema: str) -> dict:
 
     row_scores = [sum(_structural_fits(schema, name, row.get(name, "")) for name in mod.COLS)
                   for row in rows]
+    identity_blank = [row_identity_blank(schema, row) for row in rows]
     total_rows = len(rows)
     avg_fit_score = (sum(row_scores) / total_rows) if total_rows else 0.0
 
@@ -155,4 +180,5 @@ def score_table_validity(csv_path, schema: str) -> dict:
         "total_rows": total_rows,
         "avg_fit_score": avg_fit_score,
         "row_scores": row_scores,
+        "identity_blank": identity_blank,
     }

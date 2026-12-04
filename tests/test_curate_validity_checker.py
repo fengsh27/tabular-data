@@ -439,3 +439,53 @@ def test_generic_schema_tier2_checks_only_numeric_cells(tmp_path):
     assert report["tier2"]["checked_numbers"] == 4  # 2 rows x (Dose amount, Subject N)
     assert [f["cell"] for f in report["tier2"]["findings"]] == ["999"]
     assert report["escalate"] is True and report["error_rate"] == 0.25
+
+
+def test_blank_drug_and_analyte_on_every_row_escalates(tmp_path):
+    """PMIDs 10417489 / 17380592 (2026-12-03): the table never names the drug, Arm A
+    left Drug name and Analyte blank on every row, every cell otherwise fit its column
+    (avg fit +9), Tier 2 found every number, Tier 3 said "All values match" - and the
+    paper scored 0. A blank identity column is a Tier 1 defect in its own right."""
+    cols = vc._validity.schema_columns("pk_individual")
+    csv_path = tmp_path / "10417489_arm_a.csv"
+    csv_path.write_text(
+        ",".join(cols) + "\n"
+        "1.1,,,plasma,maternal,lactation,,AUC,ug l-1 h,2042,,\n"
+        "1.1,,,plasma,maternal,lactation,,Cmax,ug l-1,112,,\n"
+        "1.2,paroxetine,paroxetine,plasma,maternal,lactation,,Cmax,ug l-1,98,,\n",
+        encoding="utf-8",
+    )
+    source_path = tmp_path / "00_markdown_table.md"
+    source_path.write_text("| Patient | AUC | Cmax |\n| --- | --- | --- |\n| 1.1 | 2042 | 112 |\n| 1.2 | 1500 | 98 |\n",
+                           encoding="utf-8")
+
+    report = vc.check_validity(
+        str(csv_path), "pk_individual", [str(source_path)],
+        paper_title="Paroxetine in human milk", paper_abstract="An abstract.",
+        verify_fn=_clean_verify,
+    )
+
+    assert report["tier1"]["total_rows"] == 3
+    assert report["tier1"]["identity_blank_rows"] == 2
+    assert report["tier1"]["dropped_rows"] == 2
+    assert report["error_rate"] >= 2 / 3
+    assert report["escalate"] is True
+
+
+def test_identity_columns_are_filled_so_tier1_stays_quiet(tmp_path):
+    cols = vc._validity.schema_columns("pk_individual")
+    csv_path = tmp_path / "ok_arm_a.csv"
+    csv_path.write_text(
+        ",".join(cols) + "\n"
+        # unit written without a digit: Tier 2 reads the "1" of "ug l-1" as a number
+        # to look up in the source (a separate, pre-existing quirk, not under test here)
+        "1.1,paroxetine,paroxetine,plasma,maternal,lactation,,Cmax,ug/L,112,,\n",
+        encoding="utf-8",
+    )
+    source_path = tmp_path / "00_markdown_table.md"
+    source_path.write_text("| Patient | Cmax |\n| --- | --- |\n| 1.1 | 112 |\n", encoding="utf-8")
+    report = vc.check_validity(str(csv_path), "pk_individual", [str(source_path)],
+                               paper_title="t", paper_abstract="a", verify_fn=_clean_verify)
+    assert report["tier1"]["identity_blank_rows"] == 0
+    assert report["tier1"]["dropped_rows"] == 0
+    assert report["escalate"] is False

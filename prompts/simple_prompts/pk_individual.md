@@ -4,8 +4,10 @@ One-shot table-to-CSV prompt for individual-subject PK curation. It is the fast
 path in the two-tier strategy: run this first, check the result, and escalate to
 the `pk-individual-curation` skill only when the check fails.
 
-Placeholder: `{TABLE}` (the markdown table, e.g. the `00_markdown_table.md`
-produced by `pk-pe-prepare`). `{PMID}` is still substituted if present, but the
+Placeholders: `{TABLE}` (the markdown table, e.g. the `00_markdown_table.md`
+produced by `pk-pe-prepare`) and `{CONTEXT}` (the paper's title + abstract block from
+`run_simple_prompt.format_context`, empty when unknown - added 2026-12-03 after two
+papers whose tables never name the drug came out with Drug name / Analyte blank). `{PMID}` is still substituted if present, but the
 schema no longer has a PMID column - the runner knows which paper it is from
 the output directory, and the per-paper CSV is column-identical to the gold.
 
@@ -26,8 +28,13 @@ Write one row per single reported value. If a patient has 3 measurements, write 
 Column rules:
 
 - Patient ID: the subject identifier from the table (a number or code), e.g. "Case 1", "Patient 3", "A". Never a citation, an author name, or a reference number. **This field is required.** If the table gives no identifier for the subject of a value, do not output that row at all - a blank Patient ID is never acceptable.
-- Drug name: the drug given to the patient.
+- Drug name: the drug given to the patient. Many per-subject tables never name it (a
+  single-drug paper states it once, in the title, and every row is implicitly about
+  that drug) - when the table and its caption do not name the drug, take it from the
+  PAPER CONTEXT above the table. Leave it blank only if nothing names a drug.
 - Analyte: the substance actually measured. It is often a metabolite, so it may differ from Drug name (e.g. drug venlafaxine, analyte O-desmethylvenlafaxine).
+  Same fallback as Drug name: when the table does not name the analyte and gives no
+  reason to think it differs from the drug, use the drug name.
 - Specimen: plasma, serum, breast milk, umbilical cord blood, amniotic fluid, etc. This is almost never blank: if the row does not name the specimen, take it from the table caption or the column header. For a ratio between two specimens write "A/B" (e.g. "umbilical cord/maternal plasma"). When the value is not a measurement in a matrix at all - a dose ratio, for instance - leave it blank, but still write its comma.
 - Population: who the subject is - maternal, pediatric, or maternal/pediatric. Use the compound "maternal/pediatric" only when one row genuinely covers both subjects, such as a cord-to-maternal ratio; otherwise choose one. Blank if the table does not say.
 - Pregnancy stage: when the sample was taken - delivery, lactation, pregnancy, postpartum, 1st trimester, 2nd trimester, 3rd trimester. Blank if not stated.
@@ -46,7 +53,9 @@ Rules:
   and therefore rendered as `Unnamed_0`. A table of such rows is a literature
   review, not this paper's own subjects - take nothing from it, however much
   the caption ("Cases of ...") and the units columns look like patient data.
-- Use only the table below. Do not add data from anywhere else.
+- Take every value from the table below. The PAPER CONTEXT may supply only the drug,
+  the analyte, the population and the pregnancy stage - never a number, a unit or a
+  parameter; a value that appears only in the abstract is not curated.
 - If no row in the table qualifies, output the header row and nothing else.
 - Leave a cell empty when the table does not report it. Never write N/A, NA, or "not reported".
 - Output the header row, then the data rows.
@@ -60,6 +69,7 @@ Rules:
   before you write the row.
 - Output only the CSV. No commentary, no code fences.
 
+{CONTEXT}
 TABLE:
 
 {TABLE}

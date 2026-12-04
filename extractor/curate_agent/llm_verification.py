@@ -83,6 +83,7 @@ Your task is to carefully examine the **source paper title and tables**, and det
 * Verify that all values in the curated table exactly match or are correctly derived from the source table(s) in the paper.
 * Check that the table structure (rows, columns, units, and headers) is curated correctly from the source.
 * Identify any discrepancies in numerical values, missing data, wrong units, or incorrect associations (e.g., a value placed in the wrong row or column).
+* Drug name and Analyte (and Patient ID in a per-subject table) must be filled on every curated row. When the source table does not name the drug, the paper title or abstract does - a blank Drug name or Analyte is an error: one `error_rows` entry per blank cell, with `expected_value` = the drug the title/abstract names (or the metabolite the table names for that column).
 {completeness_rules}
 * Consider the context from the paper title if needed (e.g., study type, drug, population) to interpret ambiguous values.
 

@@ -139,13 +139,47 @@ def call_azure_chat(client, prompt, label, retries=2):
     raise RuntimeError(f"{label} call failed after {retries + 1} tries: {last}")
 
 
-def render_prompt(template: str, pmid: str, table_text: str) -> str:
-    return template.replace("{PMID}", pmid).replace("{TABLE}", table_text)
+PAPER_CONTEXT_FILE = "paper_context.md"
+
+
+def format_context(title, abstract) -> str:
+    """The prompt's {CONTEXT} block: the paper's title and abstract. A per-subject
+    table often never names the drug (a single-drug paper states it once, in the
+    title), and a prompt that sees only the table then leaves Drug name and
+    Analyte blank on every row - PMIDs 10417489 and 17380592 on 2026-12-03, both
+    scored 0. The block is explicitly limited to the identity columns so the
+    abstract's numbers are never curated as table values. Empty when neither
+    title nor abstract is known, so a template's {CONTEXT} slot just vanishes."""
+    title = (title or "").strip()
+    abstract = (abstract or "").strip()
+    if not title and not abstract:
+        return ""
+    lines = ["PAPER CONTEXT - use it ONLY to fill Drug name, Analyte, Population and "
+             "Pregnancy stage when the table does not name them; never take a number from it:"]
+    if title:
+        lines.append(f"Title: {title}")
+    if abstract:
+        lines.append(f"Abstract: {abstract}")
+    return "\n".join(lines) + "\n"
+
+
+def load_paper_context(path) -> str:
+    """Contents of a `paper_context.md` (what curate_orchestrator.write_paper_context
+    writes next to the source tables), or "" when there is none."""
+    if path and os.path.isfile(path) and os.path.getsize(path) > 0:
+        with open(path, encoding="utf-8") as fh:
+            return fh.read()
+    return ""
+
+
+def render_prompt(template: str, pmid: str, table_text: str, context: str = "") -> str:
+    return (template.replace("{PMID}", pmid).replace("{TABLE}", table_text)
+            .replace("{CONTEXT}", context or ""))
 
 
 def curate_table(template, pmid, table_text, common, *, base_url=None, model=None,
                  temperature=0.0, num_ctx=32768, timeout=900,
-                 call_fn=None, retry_without_think=True) -> dict:
+                 call_fn=None, retry_without_think=True, context="") -> dict:
     """One simple-mode pass on one table: render the prompt, call the model,
     parse the CSV. This is the unit the CurateAgent cascade runs per table
     (extractor/curate_agent/arms.py); main() runs it in a loop.
@@ -165,7 +199,7 @@ def curate_table(template, pmid, table_text, common, *, base_url=None, model=Non
     "retried_no_think", "input_tokens", "output_tokens"}; "thinking" is the
     model's reasoning text when the backend returns it (kept for diagnosis).
     """
-    prompt = render_prompt(template, pmid, table_text)
+    prompt = render_prompt(template, pmid, table_text, context)
     if call_fn is None:
         def call_fn(p, **kw):
             return call_ollama(base_url, model, p, temperature, num_ctx, timeout, **kw)
@@ -284,7 +318,9 @@ def main() -> int:
         pdir = os.path.join(args.out, pmid)
         os.makedirs(pdir, exist_ok=True)
         tables = find_tables(args.scratch, pmid, args.schema)
-        print(f"[{pmid}] {len(tables)} table(s): {', '.join(t[0] for t in tables)}")
+        context = load_paper_context(os.path.join(args.scratch, pmid, PAPER_CONTEXT_FILE))
+        print(f"[{pmid}] {len(tables)} table(s): {', '.join(t[0] for t in tables)}"
+              f"{' (+ paper context)' if context else ''}")
 
         rows = []
         for tname, tpath, source in tables:
@@ -293,7 +329,7 @@ def main() -> int:
 
             if args.dry_run:
                 open(os.path.join(pdir, f"{tname}.prompt.txt"), "w",
-                     encoding="utf-8").write(render_prompt(template, pmid, table_text))
+                     encoding="utf-8").write(render_prompt(template, pmid, table_text, context))
                 continue
 
             if args.resume and os.path.exists(raw_path):
@@ -308,13 +344,13 @@ def main() -> int:
                     if args.backend in AZURE_BACKENDS:
                         label = AZURE_BACKENDS[args.backend][0]
                         result = curate_table(
-                            template, pmid, table_text, common,
+                            template, pmid, table_text, common, context=context,
                             call_fn=lambda p, **kw: call_azure_chat(client, p, label),
                             retry_without_think=False,  # not a thinking model
                         )
                     else:
                         result = curate_table(
-                            template, pmid, table_text, common,
+                            template, pmid, table_text, common, context=context,
                             base_url=base_url, model=args.model, temperature=args.temperature,
                             num_ctx=args.num_ctx, timeout=args.timeout,
                         )

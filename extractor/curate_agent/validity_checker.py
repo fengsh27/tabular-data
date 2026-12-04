@@ -114,9 +114,16 @@ def tier1_structural(csv_path, schema, extra_dropped_rows=0, low_fit_threshold=N
     if low_fit_threshold is None:
         low_fit_threshold = _LOW_FIT_THRESHOLD_BY_SCHEMA.get(schema, DEFAULT_LOW_FIT_THRESHOLD)
     scored = _validity.score_table_validity(csv_path, schema)
-    low_fit_rows = sum(1 for s in scored["row_scores"] if s <= low_fit_threshold)
+    # A row is "dropped" by Tier 1 when its cells do not fit their columns OR
+    # when an identity column (drug, analyte, patient) is blank - the latter is
+    # invisible to the fit score (validity.identity_columns) and was the whole
+    # of the 2026-12-03 failure on PMIDs 10417489 / 17380592.
+    identity_blank = scored.get("identity_blank") or [False] * len(scored["row_scores"])
+    low_fit_rows = sum(1 for s, blank in zip(scored["row_scores"], identity_blank)
+                       if s <= low_fit_threshold or blank)
     return {
         "dropped_rows": extra_dropped_rows + low_fit_rows,
+        "identity_blank_rows": sum(1 for b in identity_blank if b),
         "total_rows": scored["total_rows"] + extra_dropped_rows,
         "avg_fit_score": scored["avg_fit_score"],
     }
