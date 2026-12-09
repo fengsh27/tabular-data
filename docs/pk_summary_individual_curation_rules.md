@@ -62,7 +62,7 @@ Pediatric/Gestational age or Time columns in the baseline schema.
 | Unit | as printed, ASCII (`ug/L`, `ng/mL`, `ug h/L`, `%`, `h`); blank for dimensionless ratios | B |
 | Summary statistics | `mean`, `median`, `geometric mean`; blank for a single or censored value | B, C for censored |
 | Variation type / value | `SD`, `SE`, `CV`, `%CV` (`s.e.mean`, `S.E.` -> `SE`); blank when none and on censored cells | B, C for censored |
-| Interval type / limits | `minmax`, `IQR`, `95% CI`, `90% CI` (`50% inerqurtile range`, `25th and 75th percentiles` -> `IQR`); blank when none | B |
+| Interval type / limits | `minmax`, `IQR`, `95% CI`, `90% CI` (`50% inerqurtile range`, `25th and 75th percentiles` -> `IQR`) when the paper gives two bounds; blank when none. An IQR reported as a single width (27180885 `Median 5.3 / IQR 11.5`; Q3 - Q1 of the listed subjects is 11.5, Q1 is 2.3) is a dispersion statistic: Variation type = `IQR`, Variation value = width, Interval columns blank. The 2026-11-25 ground truth for 27180885 had it in Lower limit and was corrected 2026-12-09 (19 rows) | B |
 | P value | as printed (`<.05`, `.036`); blank when the paper gives none | B |
 | Time value / unit (pk_individual) | a single sampling time as a number plus `h` (or `day`, `week`); blank for AUC-type intervals, Cav, and values with no stated time | B |
 | Patient ID | the paper's label (`1`, `A`, `Case 3`, `Pair 2`) | B |

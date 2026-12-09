@@ -86,6 +86,10 @@ a source fails to reproduce as a strict hit, come from the evaluator and are the
 | 9643618 | 5 | 5 | 5 | 0 | 4 | 0 | 2 | 0 | 0 | 2 | 0 | 1.000 | 1.000 | 0 | 0 |
 | **total** | 340 | 369 | 348 | 47 | 136 | 8 | 363 | 7 | 20 | 843 | 23 | 0.976 (mean) | 0.785 (mean) | 8 | 65 |
 
+## Corrections after adjudication
+
+- **2026-12-09, pk-summary 27180885, 19 rows.** The paper reports `Median` and `IQR` as two separate rows with one number per column (`Median 5.3 / IQR 11.5` for cord bupropion). The adjudicated file had encoded that number as `Interval type = IQR, Lower limit = 11.5`. Recomputing the quartiles from the 22 listed subjects gives Q1 = 2.28, Q3 = 13.78, Q3 - Q1 = 11.50, and the same holds for every column (108.4 vs printed 108.3, 93.3, 12.25, 489.5, 169.2, 0.36, 0.11, 0.11), so the printed value is the IQR width, not a bound. It now sits in `Variation type = IQR, Variation value = <width>` with the Interval columns blank, the encoding the cascade output already used. Against the corrected file the cascade qwen3.8 table scores strict F1 1.000 (was 0.000) and the multi-agent gpt-5.4 table 0.000 (was 0.500; it did not record the IQR at all, which the old encoding did not penalise). The pk-summary table above and the 2026-12-04 benchmark snapshots still show the pre-correction numbers.
+
 ## Unresolved decisions and rows both sources missed
 
 - **pk-individual 10417489** `note:both-missed` (info_not_counted): Infant #1.2 has an identifiable per-subject plasma result ('<4 ug l-1', detected but below LOQ); the other seven sampled infants are 'not detected' but the paper does not say which infant in each study was unsampled, so they cannot be attributed. Neither baseline nor MAS has an infant row. The guide
