@@ -6,6 +6,7 @@ import re
 from TabFuncFlow.utils.table_utils import dataframe_to_markdown
 from extractor.agents.agent_utils import DEFAULT_TOKEN_USAGE, display_md_table
 from extractor.agents.pk_summary.pk_sum_common_step import PKSumCommonStep
+from extractor.agents.pk_summary.pk_sum_statistic_rows_fold_step import is_dispersion_label
 
 
 class RowCleanupStep(PKSumCommonStep):
@@ -149,10 +150,31 @@ class RowCleanupStep(PKSumCommonStep):
         """replace , by empty"""
         df_combined.replace(",", " ", inplace=True)
 
-        """Remove non-digit rows"""
+        """A row whose Statistics type is a dispersion statistic (SD, SE, CV%, IQR ...)
+        holds the spread, not the main value: move it to Variation type / Variation value
+        so that the merge below folds it into the Mean / Median row of the same parameter
+        (27180885: an "IQR" row per parameter next to the "Median" row)."""
+        dispersion_rows = (
+            df_combined["Statistics type"].astype(str).map(is_dispersion_label)
+            & (df_combined["Main value"] != "N/A")
+            & (df_combined["Variation value"] == "N/A")
+        )
+        if dispersion_rows.any():
+            df_combined.loc[dispersion_rows, "Variation type"] = df_combined.loc[
+                dispersion_rows, "Statistics type"
+            ]
+            df_combined.loc[dispersion_rows, "Variation value"] = df_combined.loc[
+                dispersion_rows, "Main value"
+            ]
+            df_combined.loc[dispersion_rows, ["Main value", "Statistics type"]] = "N/A"
+
+        """Remove rows with no number at all. "Variation value" is checked (a row that
+        carries only the spread of a parameter is kept so that the merge below can attach it
+        to the main-value row); "Variation type" never contains a digit, which is why the
+        IQR rows of 27180885 were silently dropped here."""
         columns_to_check = [
             "Main value",
-            "Variation type",
+            "Variation value",
             "Lower bound",
             "Upper bound",
         ]
@@ -160,11 +182,11 @@ class RowCleanupStep(PKSumCommonStep):
         def contains_number(s):
             return any(char.isdigit() for char in s)
 
-        df_combined = df_combined[
-            df_combined[columns_to_check].apply(
-                lambda row: any(contains_number(str(cell)) for cell in row), axis=1
-            )
-        ]
+        has_number = df_combined[columns_to_check].apply(
+            lambda row: any(contains_number(str(cell)) for cell in row), axis=1
+        )
+        self._report_dropped(state, df_combined[~has_number], "no numeric value")
+        df_combined = df_combined[has_number]
 
         """ Merge """
 
@@ -229,7 +251,9 @@ class RowCleanupStep(PKSumCommonStep):
         df_combined = df_combined.drop_duplicates()
 
         """delete 'fill in subject N as value error', this implementation is bad, still looking for better solutions"""
-        df_combined = df_combined[df_combined["Subject N"] != df_combined["Main value"]]
+        subject_n_as_value = df_combined["Subject N"] == df_combined["Main value"]
+        self._report_dropped(state, df_combined[subject_n_as_value], "Main value equals Subject N")
+        df_combined = df_combined[~subject_n_as_value]
 
         """fix put range only in lower limit/high limit"""
         float_pattern = re.compile(r"-?\d+\.\d+")
@@ -343,6 +367,16 @@ class RowCleanupStep(PKSumCommonStep):
         )
 
         return None, df_combined, {**DEFAULT_TOKEN_USAGE}
+
+    def _report_dropped(self, state, dropped: pd.DataFrame, reason: str):
+        """Row Cleanup used to drop rows without a trace; say which rows went and why."""
+        if dropped.shape[0] == 0:
+            return
+        self._step_output(
+            state,
+            step_output=f"Row Cleanup dropped {dropped.shape[0]} row(s) ({reason}):\n"
+            f"{dataframe_to_markdown(dropped)}",
+        )
 
     def leave_step(self, state, res, processed_res=None, token_usage=None):
         if processed_res is not None:

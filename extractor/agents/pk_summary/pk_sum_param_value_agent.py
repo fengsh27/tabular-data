@@ -37,21 +37,22 @@ P value: P-value.
 
 Please Note:
 (1) An interval consisting of two numbers must be placed separately into the Low limit and High limit fields; it is prohibited to place it in the Variation value field.
-(2) For values that do not need to be filled, enter "N/A".
-(3) Strictly ensure that you process only rows 0 to {md_table_aligned_with_1_param_type_and_value_max_row_index} from the Subtable 1 (which has {md_table_aligned_with_1_param_type_and_value_rows} rows in total). 
+(2) A spread given as ONE number is a variation, never an interval: SD, SE, CV%, and an IQR reported as a single width. "Median (IQR)" = "5.3 (11.5)" gives Main value "5.3", Statistics type "Median", Variation type "IQR", Variation value "11.5", Interval type "N/A". "IQR" is an Interval type only when both quartiles are printed, e.g. "5.3 (2.3-13.8)" gives Interval type "IQR", Lower bound "2.3", Upper bound "13.8". Never leave a printed number out of Subtable 2.
+(3) For values that do not need to be filled, enter "N/A".
+(4) Strictly ensure that you process only rows 0 to {md_table_aligned_with_1_param_type_and_value_max_row_index} from the Subtable 1 (which has {md_table_aligned_with_1_param_type_and_value_rows} rows in total). 
     - The number of processed rows must **exactly match** the number of rows in the Subtable 1—no more, no less.  
-(4) For rows in Subtable 1 that can not be extracted, enter "N/A" for the entire row.
-(3) **Important:** Please return Subtable 2 as a list of lists, excluding the headers. Ensure all values are converted to strings.
-(4) **Absolutely no calculations are allowed—every value must be taken directly from Subtable 1 without any modifications.**  
-(5) **Important** The **P value** must be extracted directly from the main table.
+(5) For rows in Subtable 1 that can not be extracted, enter "N/A" for the entire row.
+(6) **Important:** Please return Subtable 2 as a list of lists, excluding the headers. Ensure all values are converted to strings.
+(7) **Absolutely no calculations are allowed—every value must be taken directly from Subtable 1 without any modifications.**  
+(8) **Important** The **P value** must be extracted directly from the main table.
   - First, identify the corresponding column in main table, then extract **P value** from that column.
-(6) The final list should be like this:
-{{"extracted_param_values": [["0.162", "Mean", "SD", "0.090", "N/A", "N/A", "N/A", ".67"], ["0.428", "Mean", "SD", "0.162", "N/A", "N/A", "N/A", ".015"]]}}
+(9) The final list should be like this:
+{{"extracted_param_values": [["0.162", "Mean", "SD", "0.090", "N/A", "N/A", "N/A", ".67"], ["0.428", "Mean", "SD", "0.162", "N/A", "N/A", "N/A", ".015"], ["5.3", "Median", "IQR", "11.5", "N/A", "N/A", "N/A", "N/A"]]}}
 
 ### **Output Format**
 The output **must** exactly follow the format of the following example:
 
-{{"extracted_param_values": [["0.162", "Mean", "SD", "0.090", "N/A", "N/A", "N/A", ".67"], ["0.428", "Mean", "SD", "0.162", "N/A", "N/A", "N/A", ".015"]]}}
+{{"extracted_param_values": [["0.162", "Mean", "SD", "0.090", "N/A", "N/A", "N/A", ".67"], ["0.428", "Mean", "SD", "0.162", "N/A", "N/A", "N/A", ".015"], ["5.3", "Median", "IQR", "11.5", "N/A", "N/A", "N/A", "N/A"]]}}
 
 
 

@@ -127,9 +127,48 @@ recall against the ground truth, no drop in strict F1 on the older gold sets.
 - [ ] **Parser realignment on 13-field rows** (10417489: an extra empty field made `_realign` move the
       specimen into Analyte). Prefer dropping the extra empty next to other empties over shifting a text
       cell into an identity column.
-- [ ] **IQR width encoding.** Cascade/simple prompt: Variation type = IQR + Variation value; manual
-      baselines: Interval type = IQR + Lower limit = width. Decide one (the rules doc, section 4) and
-      make the prompts, the production split step and the ground truth agree; 27180885 pk-summary
-      scores 0 today purely on this plus blank Subject N.
+- [x] **IQR width encoding.** Decided 2026-12-09: a single-number IQR is Variation type = IQR +
+      Variation value (rules doc, Interval type rule); the 27180885 ground truth was corrected (19 rows,
+      commit 05e9fe3). Production pipeline, same day: new deterministic `StatisticRowsFoldStep`
+      (`extractor/agents/pk_summary/pk_sum_statistic_rows_fold_step.py`, between IndividualDataDel and
+      ParametertypeAlign) folds a block of Median / IQR (Mean / SD, ...) rows under column-header
+      parameters into one `Parameter type | Median (IQR)` row per parameter; the value-extraction
+      prompt got the single-number rule (note 2); Row Cleanup folds a dispersion-statistic row into
+      the Mean / Median row, checks "Variation value" (not "Variation type") before dropping a row, and
+      reports every dropped row. Tests: `tests/test_pk_sum_statistic_rows_fold.py` on both 27180885
+      tables. Still open: the cascade simple prompts and Tier 3 / 4 rules.
 - [ ] **Subject N** blank in the cascade on 27180885 (same lapse as the multi-agent run on other papers):
-      prompt rule "fill Subject N from the column header, caption or text whenever stated".
+      prompt rule "fill Subject N from the column header, caption or text whenever stated". Production
+      pipeline (2026-12-09): the fold step counts the individual rows holding a plain number per
+      parameter column (or reads an "n" row) and the Assembly step writes that as Subject N
+      (27180885 Table 1: 18/18/21 cord, 20/20/21 maternal, as in the ground truth).
+
+## 8. Added 2026-12-09 from the fold-step rerun of 27180885 (pk-summary, gpt-5.4 multi-agent)
+
+Run folder: `/fs/scratch/PCON0100/feng1426/projects/playground/tabular-data-curated-data/2026-12-09-stat-rows-fold/pk-summary/`
+(mirrored to the same path under `/users/PCON0100/feng1426/projects/playground/`), jobs 8966035 (run 1, Table 2 not
+folded because IndividualDataDel had dropped the label column) and 8966225 (run 2, labels recovered from the
+original table). Scored against `benchmark/data/pk-summary/baseline-2026-11-25/27180885_baseline.csv`:
+
+| table | strict P / R / F1 | soft F1 | hits |
+|---|---|---|---|
+| 2026-11-25 run (before the fix) | 0.000 / 0.000 / 0.000 | 0.408 | 0 of 19 |
+| run 2, pipeline output before the verify/correct loop (log line "Curated table:") | 0.905 / 1.000 / 0.950 | 0.760 | 19 of 19 (+ Age, GA rows) |
+| run 2, final table after the verify/correct loop (`curated/27180885_mas-gpt54.csv`) | 0.619 / 0.684 / 0.650 | 0.695 | 13 of 19 |
+
+- [ ] **The per-table verifier damages correct cells.** Its fixes in run 2 (log `Verification Suggested Fix`):
+      Subject N 20 -> 22 and 21 -> 22 (Table 1 maternal OHBUP / TB; the counted N excludes the <LOD rows, the
+      verifier used the row count), Parameter value 424.7 -> 497.2 (the median replaced by subject A's value),
+      Subject N 8 -> 9 on four Table 2 rows (same <LOD reasoning), Variation value 42.0 -> 19.0 -> 42.0
+      (oscillation, table 1 ended MaxStepReached). The Analyte fixes (BUP -> OHBUP / TB on the ratio rows) were
+      right. Rules to add to `extractor/agents/pk_pe_agents/pk_pe_verification_step.py` (plan step 7): a Subject N
+      that equals the number of measured individual rows is correct; a summary-row value must be checked against
+      the Median / Mean row, not against an individual's row; a fix list that only flips cells back and forth is
+      not a defect. Until then, "Correct" / "MaxStepReached" from the verifier is not evidence.
+- [ ] **Population for cord-blood rows.** Both runs stamp the paper-level population (Adults / Trimester 3 or
+      Delivery) on every row; the ground truth has `pediatric` for umbilical cord specimens and
+      `maternal/pediatric` for ratios (plan step 5, not rated by the evaluator but wrong).
+- [ ] **Parameter type naming**: "Maternal venous plasma BUP", "Bupropion, Amniotic fluid" instead of
+      `concentration`; the semantic comparer accepted them this time (19 hits) but it is the borderline column.
+- [ ] **Demographic rows** (Age, GA) still come out as parameters: the scope block of section 1.
+
