@@ -154,9 +154,10 @@ original table). Scored against `benchmark/data/pk-summary/baseline-2026-11-25/2
 |---|---|---|---|
 | 2026-11-25 run (before the fix) | 0.000 / 0.000 / 0.000 | 0.408 | 0 of 19 |
 | run 2, pipeline output before the verify/correct loop (log line "Curated table:") | 0.905 / 1.000 / 0.950 | 0.760 | 19 of 19 (+ Age, GA rows) |
-| run 2, final table after the verify/correct loop (`curated/27180885_mas-gpt54.csv`) | 0.619 / 0.684 / 0.650 | 0.695 | 13 of 19 |
+| run 2, final table after the verify/correct loop (`curated/27180885_mas-gpt54_run2.csv`) | 0.619 / 0.684 / 0.650 | 0.695 | 13 of 19 |
+| run 3 (job 8967287), final table with the fix-acceptance policy (`curated/27180885_mas-gpt54.csv`), both tables Correct in 2 rounds, 73,877 tokens | 0.857 / 0.947 / 0.900 | 0.755 | 18 of 19 |
 
-- [ ] **The per-table verifier damages correct cells.** Its fixes in run 2 (log `Verification Suggested Fix`):
+- [x] **The per-table verifier damages correct cells** (fix-acceptance policy added 2026-12-09, below). Its fixes in run 2 (log `Verification Suggested Fix`):
       Subject N 20 -> 22 and 21 -> 22 (Table 1 maternal OHBUP / TB; the counted N excludes the <LOD rows, the
       verifier used the row count), Parameter value 424.7 -> 497.2 (the median replaced by subject A's value),
       Subject N 8 -> 9 on four Table 2 rows (same <LOD reasoning), Variation value 42.0 -> 19.0 -> 42.0
@@ -165,6 +166,22 @@ original table). Scored against `benchmark/data/pk-summary/baseline-2026-11-25/2
       that equals the number of measured individual rows is correct; a summary-row value must be checked against
       the Median / Mean row, not against an individual's row; a fix list that only flips cells back and forth is
       not a defect. Until then, "Correct" / "MaxStepReached" from the verifier is not evidence.
+
+      **Done 2026-12-09, `extractor/agents/pk_pe_agents/pk_pe_fix_policy.py`** (used by the verification
+      step, the correction code step, the per-table loop and the combined-mode runner):
+      1. one change per cell: the correction step diffs the table before/after and records every changed
+         cell in `state["cell_fix_ledger"]`; a later fix to a recorded cell is *contested* and not applied;
+      2. a fix is applied only when the expected value is printed in the source (numbers as whole tokens,
+         text as a normalised substring); in numeric columns the current value must also be absent from the
+         source (424.7 vs 497.2 are both printed: the pipeline value stands); in Drug name, Population,
+         Pregnancy stage, Pediatric/Gestational age, Subject N and Parameter type only a blank may be filled
+         (Drug name added after run 3 changed it to the metabolite "TB" on a ratio row);
+      3. "Missing row" / "Extra idx" fixes are applied once after the loop, so row idx stays a stable key;
+      4. a table whose remaining fixes are all declined or contested, or whose correction changed nothing,
+         ends `Unverified` with the list, instead of running to MaxStepReached; `MAX_PER_TABLE_STEP_COUNT`
+         5 -> 3; the verifier prompt lists the locked cells and the declined fixes; the full fix history is
+         kept (was the last two rounds).
+      Tests: `tests/test_pk_pe_fix_policy.py` replays the run-2 fix lists against the Table 1 source.
 - [ ] **Population for cord-blood rows.** Both runs stamp the paper-level population (Adults / Trimester 3 or
       Delivery) on every row; the ground truth has `pediatric` for umbilical cord specimens and
       `maternal/pediatric` for ratios (plan step 5, not rated by the evaluator but wrong).

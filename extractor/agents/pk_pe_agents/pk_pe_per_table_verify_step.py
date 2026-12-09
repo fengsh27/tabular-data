@@ -90,6 +90,10 @@ class PKPEPerTableVerifyCorrectStep(PKPECommonStep):
             "previous_verification_thoughts": [],
             "previous_errors": None,
             "final_answer": None,
+            "cell_fix_ledger": {},
+            "rejected_fixes": [],
+            "contested_cells": [],
+            "deferred_row_fixes": [],
         }
         total_token_usage = {**DEFAULT_TOKEN_USAGE}
         self._print_step(state, step_name=table_label)
@@ -100,11 +104,26 @@ class PKPEPerTableVerifyCorrectStep(PKPECommonStep):
             answer = sub_state.get("final_answer")
             if answer is not None and answer.is_terminal:
                 break
+            before = sub_state.get("curated_table")
             sub_state, tok = self.correction_step._execute_directly(sub_state)
             total_token_usage = increase_token_usage(total_token_usage, tok)
+            if sub_state.get("final_answer") is not None and sub_state["final_answer"].is_terminal:
+                answer = sub_state["final_answer"]  # CorrectionError
+                break
+            if sub_state.get("curated_table") == before:
+                # the accepted fixes could not be applied: another verification round would
+                # see the same table and propose the same fixes
+                answer = FinalAnswerEnum.Unverified
+                sub_state["final_answer"] = answer
+                sub_state["explanation"] = "Correction produced no change for:\n" + str(sub_state.get("suggested_fix"))
+                self._print_step(state, step_output="Correction changed nothing; table left as is (Unverified).")
+                break
         else:
             answer = FinalAnswerEnum.MaxStepReached
             sub_state["final_answer"] = answer
+        if sub_state.get("deferred_row_fixes"):
+            sub_state, tok = self.correction_step.apply_row_fixes(sub_state, sub_state["deferred_row_fixes"])
+            total_token_usage = increase_token_usage(total_token_usage, tok)
         return sub_state["curated_table"], answer, total_token_usage
 
     def _execute_directly(self, state) -> tuple[dict, dict[str, int]]:

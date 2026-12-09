@@ -196,6 +196,13 @@ class PKPEAgentToolTask(ABC):
     def run(self, pmid: str) -> tuple[bool, str | None, str | None, str | None]:
         self.print_step(step_name=f"Running {self.task_name} for pmid-{pmid}")
         state = self._run_workflow(pmid)
+        if state.get("deferred_row_fixes") and state.get("curated_table"):
+            # Combined mode: row insertions/removals the verifier asked for are applied once,
+            # after the loop (PerTable does the same inside PKPEPerTableVerifyCorrectStep)
+            correction_step = PKPECuratedTablesCorrectionCodeStep(
+                llm=self.agent_llm, pmid=pmid, domain=self._get_domain()
+            )
+            state, _ = correction_step.apply_row_fixes(state, state["deferred_row_fixes"])
         final_answer = state.get("final_answer")
         curated_table = state.get("curated_table")
         if final_answer is not None:

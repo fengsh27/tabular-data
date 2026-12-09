@@ -129,7 +129,9 @@ MAX_AGENTTOOL_TASK_STEP_COUNT = 2 * 5 - 1 # 2 agent and max 5 loops
 # 012C68HxDt9bJzFSfHvSU4AD) converged within 1-5 rounds on every table tried. Unlike
 # MAX_AGENTTOOL_TASK_STEP_COUNT (a step count consumed by a graph conditional edge), this is
 # a plain round count (one verify + one correct = one round) consumed by a Python for-loop.
-MAX_PER_TABLE_STEP_COUNT = 5
+# 2026-12-09: 5 -> 3. In the 2026-11-25 logs no table converged after round 2; rounds 3-8
+# were oscillation (pk_pe_fix_policy.py now ends such a table as Unverified instead).
+MAX_PER_TABLE_STEP_COUNT = 3
 
 class PipelineTypeEnum(Enum):
     PK_SUMMARY = "pk_summary"

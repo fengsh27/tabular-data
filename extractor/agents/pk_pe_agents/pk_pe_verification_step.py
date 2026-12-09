@@ -10,6 +10,11 @@ from extractor.agents.pk_pe_agents.pk_pe_common_step import PKPECommonStep
 from extractor.agents.common_agent.common_agent_2steps import CommonAgentTwoSteps
 from extractor.agents.pk_pe_agents.pk_pe_agents_types import PKPECurationWorkflowState, FinalAnswerEnum
 from extractor.agents.pk_pe_agents.pk_pe_agents_utils import format_source_tables
+from extractor.agents.pk_pe_agents.pk_pe_fix_policy import (
+    decide_fixes,
+    describe_ledger,
+    describe_rejected,
+)
 from extractor.constants import COT_USER_INSTRUCTION
 from extractor.request_gpt_oss import get_gpt_qwen_30b
 
@@ -146,6 +151,19 @@ If this section is not empty:
 - Use it to understand what was already checked and whether prior corrections resolved those issues.
 - Do NOT re-report issues that have already been fully resolved.
 - **CRITICAL: Do NOT revert a previous correction.** If a previous attempt changed a value from A to B, and the current table now has B, do NOT suggest changing it back to A. A correction that was already applied is considered resolved — accept the current value.
+
+### **Cells already corrected in this loop (final, do not report them again)**
+
+{locked_cells}
+
+### **Fixes already declined (do not propose them again)**
+
+{declined_fixes}
+
+A fix is only applied when the expected value is printed in the source table. Drug name,
+Population, Pregnancy stage, Pediatric/Gestational age, Subject N and Parameter type are
+curation conventions: report them only when the cell is blank. A Subject N that counts the subjects
+with a measured value for that parameter is correct even when the group is larger.
 
 ---
 
@@ -307,6 +325,10 @@ Suggested fix:
                 curated_table=state["curated_table"],
                 domain=self.domain,
                 previous_verification_thoughts=prev_thoughts_str,
+                locked_cells=describe_ledger(state.get("cell_fix_ledger")),
+                declined_fixes=describe_rejected(
+                    [tuple(r) for r in (state.get("rejected_fixes") or [])]
+                ),
             )
             instruction_prompt = COT_USER_INSTRUCTION
             agent = self.get_agent(llm=self.llm)
@@ -346,26 +368,80 @@ Suggested fix:
 
         self._print_step(state, step_output=f"Verification Explanation: \n\n{filtered_explanation}")
         self._print_step(state, step_output=f"Verification Suggested Fix: \n\n{filtered_suggested_fix}")
-        # If all fixes were no-ops, oscillations, or stale, treat as correct
-        if not res.correct and (filtered_suggested_fix is None or not filtered_suggested_fix.strip()):
-            logger.info("All suggested fixes were no-ops, oscillations, or stale after filtering; treating as correct.")
-            self._print_step(state, step_output="All suggested fixes were no-ops, oscillations, or stale; treating as correct.")
+
+        # Deterministic acceptance policy (pk_pe_fix_policy.py): one change per cell, a fix
+        # must be grounded in the source, row insertions/removals are deferred to one pass
+        # after the loop. The verifier's lines are the proposal; this decides what is applied.
+        fix_text = filtered_suggested_fix if filtered_suggested_fix and filtered_suggested_fix.strip() else filtered_explanation
+        decision = decide_fixes(
+            fix_text if not res.correct else None,
+            source_tables,
+            state.get("cell_fix_ledger"),
+        )
+        if decision.rejected:
+            prev = [tuple(r) for r in (state.get("rejected_fixes") or [])]
+            for item in decision.rejected:
+                if item not in prev:
+                    prev.append(item)
+            state["rejected_fixes"] = [list(r) for r in prev]
+            self._print_step(
+                state,
+                step_output="Fixes declined by the acceptance policy:\n" + describe_rejected(decision.rejected),
+            )
+        if decision.contested:
+            contested = list(state.get("contested_cells") or [])
+            contested += [c for c in decision.contested if c not in contested]
+            state["contested_cells"] = contested
+            self._print_step(
+                state,
+                step_output="Fixes to cells already corrected in this loop (contested, not applied):\n"
+                + "\n".join(decision.contested),
+            )
+        if decision.deferred_rows:
+            deferred = list(state.get("deferred_row_fixes") or [])
+            deferred += [d for d in decision.deferred_rows if d not in deferred]
+            state["deferred_row_fixes"] = deferred
+            self._print_step(
+                state,
+                step_output="Row insertions/removals deferred to one pass after the loop:\n"
+                + "\n".join(decision.deferred_rows),
+            )
+
+        if not res.correct and not decision.accepted:
+            if decision.contested or decision.rejected:
+                # the verifier still objects, the policy declines: stop here and say so
+                # instead of looping (the old loop ran to MaxStepReached on exactly this)
+                summary = []
+                if decision.contested:
+                    summary.append("Contested cells (changed once already, not changed again):\n" + "\n".join(decision.contested))
+                if decision.rejected:
+                    summary.append("Declined fixes:\n" + describe_rejected(decision.rejected))
+                state["final_answer"] = FinalAnswerEnum.Unverified
+                state["explanation"] = "\n\n".join(summary)
+                state["suggested_fix"] = "N/A"
+                self._print_step(state, step_output="Verifier objections not applicable; table left as is (Unverified).")
+                return state, token_usage
+            logger.info("All suggested fixes were no-ops, oscillations, stale or deferred after filtering; treating as correct.")
+            self._print_step(state, step_output="All suggested fixes were no-ops, oscillations, stale or deferred; treating as correct.")
             state["final_answer"] = FinalAnswerEnum.Correct
             state["explanation"] = "All values match after filtering."
             state["suggested_fix"] = "N/A"
             return state, token_usage
 
         state["final_answer"] = FinalAnswerEnum.Correct if res.correct else FinalAnswerEnum.Incorrect
-        state["explanation"] = filtered_explanation
-        suggested_fix = filtered_suggested_fix if isinstance(filtered_suggested_fix, str) and filtered_suggested_fix.strip() else None
-        state["suggested_fix"] = suggested_fix if suggested_fix is not None else filtered_explanation
+        if res.correct:
+            state["explanation"] = filtered_explanation
+            state["suggested_fix"] = filtered_suggested_fix if filtered_suggested_fix else filtered_explanation
+        else:
+            state["explanation"] = decision.accepted_text
+            state["suggested_fix"] = decision.accepted_text
 
         if not res.correct:
             self._update_intermediate_output(state, state["explanation"], state["suggested_fix"])
             entry = f"Explanation: {state['explanation']}\nSuggested fix: {state['suggested_fix']}"
             thoughts = state.get("previous_verification_thoughts") or []
             thoughts.append(entry)
-            state["previous_verification_thoughts"] = thoughts[-2:]
+            state["previous_verification_thoughts"] = thoughts  # full history, not the last two
         valid_reasoning = reasoning_process if isinstance(reasoning_process, str) and reasoning_process.strip() else None
         state["verification_reasoning_process"] = valid_reasoning or state["suggested_fix"] or state["explanation"]
 
