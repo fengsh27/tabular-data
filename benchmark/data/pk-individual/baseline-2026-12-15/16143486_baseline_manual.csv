@@ -1,0 +1,25 @@
+PMID,Population,Pregnancy stage,Pediatric/Gestational age,Specimen,Drug name,Patient ID,Parameter type,Analyte,Time value,Time unit,Parameter value,Parameter unit
+16143486,pediatric,,fetal,cord plasma,Lorazepam,1,concentration,Lorazepam,135,min,5.77,ng/ml
+16143486,pediatric,,fetal,cord plasma,Lorazepam,2,concentration,Lorazepam,426,min,6.82,ng/ml
+16143486,pediatric,,fetal,cord plasma,Lorazepam,3,concentration,Lorazepam,153,min,4.38,ng/ml
+16143486,pediatric,,fetal,cord plasma,Lorazepam,4,concentration,Lorazepam,300,min,8.42,ng/ml
+16143486,pediatric,,fetal,cord plasma,Lorazepam,5,concentration,Lorazepam,390,min,5.87,ng/ml
+16143486,pediatric,,fetal,cord plasma,Lorazepam,6,concentration,Lorazepam,120,min,5.78,ng/ml
+16143486,pediatric,,fetal,cord plasma,Lorazepam,7,concentration,Lorazepam,552,min,7.75,ng/ml
+16143486,pediatric,,fetal,cord plasma,Lorazepam,8,concentration,Lorazepam,207,min,9.45,ng/ml
+16143486,maternal,delivery,,plasma,Lorazepam,1,concentration,Lorazepam,135,min,14.74,ng/ml
+16143486,maternal,delivery,,plasma,Lorazepam,2,concentration,Lorazepam,426,min,7.95,ng/ml
+16143486,maternal,delivery,,plasma,Lorazepam,3,concentration,Lorazepam,153,min,10.48,ng/ml
+16143486,maternal,delivery,,plasma,Lorazepam,4,concentration,Lorazepam,300,min,9.6,ng/ml
+16143486,maternal,delivery,,plasma,Lorazepam,5,concentration,Lorazepam,390,min,5.33,ng/ml
+16143486,maternal,delivery,,plasma,Lorazepam,6,concentration,Lorazepam,120,min,9.87,ng/ml
+16143486,maternal,delivery,,plasma,Lorazepam,7,concentration,Lorazepam,552,min,10.94,ng/ml
+16143486,maternal,delivery,,plasma,Lorazepam,8,concentration,Lorazepam,207,min,10.35,ng/ml
+16143486,maternal/pediatric,delivery,fetal,cord plasma/maternal plasma,Lorazepam,1,cord plasma/maternal plasma,Lorazepam,135,min,0.392,
+16143486,maternal/pediatric,delivery,fetal,cord plasma/maternal plasma,Lorazepam,2,cord plasma/maternal plasma,Lorazepam,426,min,0.858,
+16143486,maternal/pediatric,delivery,fetal,cord plasma/maternal plasma,Lorazepam,3,cord plasma/maternal plasma,Lorazepam,153,min,0.418,
+16143486,maternal/pediatric,delivery,fetal,cord plasma/maternal plasma,Lorazepam,4,cord plasma/maternal plasma,Lorazepam,300,min,0.878,
+16143486,maternal/pediatric,delivery,fetal,cord plasma/maternal plasma,Lorazepam,5,cord plasma/maternal plasma,Lorazepam,390,min,1.1,
+16143486,maternal/pediatric,delivery,fetal,cord plasma/maternal plasma,Lorazepam,6,cord plasma/maternal plasma,Lorazepam,120,min,0.586,
+16143486,maternal/pediatric,delivery,fetal,cord plasma/maternal plasma,Lorazepam,7,cord plasma/maternal plasma,Lorazepam,552,min,0.708,
+16143486,maternal/pediatric,delivery,fetal,cord plasma/maternal plasma,Lorazepam,8,cord plasma/maternal plasma,Lorazepam,207,min,0.913,

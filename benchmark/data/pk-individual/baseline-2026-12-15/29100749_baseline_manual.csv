@@ -1,0 +1,29 @@
+PMID,Population,Pregnancy stage,Pediatric/Gestational age,Specimen,Drug name,Patient ID,Parameter type,Analyte,Time value,Time unit,Parameter value,Parameter unit
+29100749,maternal,pregnancy,,urine,Oxybenzone,1,concentration,Oxybenzone,,,,
+29100749,maternal,pregnancy,,urine,Oxybenzone,2,concentration,Oxybenzone,,,,
+29100749,maternal,pregnancy,,urine,Oxybenzone,3,concentration,Oxybenzone,,,106.3,ng/ml
+29100749,maternal,pregnancy,,urine,Oxybenzone,4,concentration,Oxybenzone,,,17.9,ng/ml
+29100749,maternal,pregnancy,,amniotic fluid,Oxybenzone,1,concentration,Oxybenzone,,,<LOD,ng/ml
+29100749,maternal,pregnancy,,amniotic fluid,Oxybenzone,2,concentration,Oxybenzone,,,0.33,ng/ml
+29100749,maternal,pregnancy,,amniotic fluid,Oxybenzone,3,concentration,Oxybenzone,,,<LOD,ng/ml
+29100749,maternal,pregnancy,,amniotic fluid,Oxybenzone,4,concentration,Oxybenzone,,,,ng/ml
+29100749,maternal,pregnancy,,serum,Oxybenzone,1,concentration,Oxybenzone,,,0.34,ng/ml
+29100749,maternal,pregnancy,,serum,Oxybenzone,2,concentration,Oxybenzone,,,37,ng/ml
+29100749,maternal,pregnancy,,serum,Oxybenzone,3,concentration,Oxybenzone,,,0.77,ng/ml
+29100749,maternal,pregnancy,,serum,Oxybenzone,4,concentration,Oxybenzone,,,0.55,ng/ml
+29100749,maternal,fetus,,fetal serum,Oxybenzone,1,concentration,Oxybenzone,,,<LOD,ng/ml
+29100749,maternal,fetus,,fetal serum,Oxybenzone,2,concentration,Oxybenzone,,,10.1,ng/ml
+29100749,maternal,fetus,,fetal serum,Oxybenzone,3,concentration,Oxybenzone,,,<LOD,ng/ml
+29100749,maternal,fetus,,fetal serum,Oxybenzone,4,concentration,Oxybenzone,,,<LOD,ng/ml
+29100749,maternal,delivery,,urine,Oxybenzone,1,concentration,Oxybenzone,,,,ng/ml
+29100749,maternal,delivery,,urine,Oxybenzone,2,concentration,Oxybenzone,,,,ng/ml
+29100749,maternal,delivery,,urine,Oxybenzone,3,concentration,Oxybenzone,,,,ng/ml
+29100749,maternal,delivery,,urine,Oxybenzone,4,concentration,Oxybenzone,,,32,ng/ml
+29100749,maternal,delivery,,serum,Oxybenzone,1,concentration,Oxybenzone,,,,ng/ml
+29100749,maternal,delivery,,serum,Oxybenzone,2,concentration,Oxybenzone,,,1,ng/ml
+29100749,maternal,delivery,,serum,Oxybenzone,3,concentration,Oxybenzone,,,,ng/ml
+29100749,maternal,delivery,,serum,Oxybenzone,4,concentration,Oxybenzone,,,0.77,ng/ml
+29100749,maternal,fetus,,cord blood,Oxybenzone,1,concentration,Oxybenzone,,,,
+29100749,maternal,fetus,,cord blood,Oxybenzone,2,concentration,Oxybenzone,,,<LOD,
+29100749,maternal,fetus,,cord blood,Oxybenzone,3,concentration,Oxybenzone,,,,
+29100749,maternal,fetus,,cord blood,Oxybenzone,4,concentration,Oxybenzone,,,<LOD,
