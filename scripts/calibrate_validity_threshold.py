@@ -260,6 +260,16 @@ DATASETS["new2026_pk_summary_qwen38"] = {
     "cheap_model": "qwen3.8:27b",
 }
 
+# The 6 pk-individual papers added on 2026-12-15 (data/pk-individual-2026-12-15/). Curation-only as
+# above; scored later against benchmark/data/pk-individual/ground-truth-2026-12-15/ (adjudicated 2026-12-17).
+NEW20261215_PK_INDIVIDUAL_PMIDS = ["12932617", "16143486", "25463527", "25948577", "29100749", "34348038"]
+DATASETS["new20261215_pk_individual_qwen38"] = {
+    "schema": "pk_individual",
+    "pmids": NEW20261215_PK_INDIVIDUAL_PMIDS,
+    "html_dir": os.path.join(REPO_ROOT, "data/pk-individual-2026-12-15"),
+    "cheap_model": "qwen3.8:27b",
+}
+
 DEFAULT_THRESHOLDS = [round(i * 0.05, 2) for i in range(21)]  # 0.00 .. 1.00
 DEFAULT_EPSILON = 0.05  # minimum F1 gap to call escalating "worth it"
 
