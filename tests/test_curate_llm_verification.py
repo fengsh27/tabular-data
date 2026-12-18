@@ -317,3 +317,39 @@ def test_assess_empty_table_logs_its_output(monkeypatch, caplog, propagating_ext
     assert payload["schema"] == "pk_individual"
     assert payload["llm_output"]["has_curatable_data"] is False
     assert payload["source_tables"] == "| x |"
+
+
+# --- truncated verifier reply (25463527 table 3, 2026-12-18) -----------------
+
+def test_verification_result_drops_incomplete_error_rows_entries(caplog, propagating_extractor_logger):
+    # qwen3.8 listed two entries per row on a 55-row table and ran past its
+    # output-token limit; the cut-off tail came back as `{}` and pydantic
+    # rejected the whole reply on every retry. The complete entries are a
+    # usable verdict: keep them, drop the rest, say so in the log.
+    data = {
+        "correct": False,
+        "explanation": "Drug name and Analyte are blank on every row.",
+        "error_rows": [
+            {"idx": 0, "column": "Drug name", "found_value": "nan", "expected_value": "Benzophenone-3"},
+            {"idx": 0, "column": "Analyte", "found_value": "nan", "expected_value": "Benzophenone-3"},
+            {"idx": 1, "column": "Drug name", "found_value": "nan"},  # cut mid-entry
+            {},  # the closing placeholder
+        ],
+    }
+    with caplog.at_level(logging.WARNING, logger="extractor.curate_agent.llm_verification"):
+        res = CurateAgentVerificationResult.model_validate(data)
+
+    assert [(e.idx, e.column) for e in res.error_rows] == [(0, "Drug name"), (0, "Analyte")]
+    assert res.correct is False
+    assert any("dropped 2 incomplete error_rows entries" in r.message for r in caplog.records)
+
+
+def test_verification_result_keeps_a_complete_error_rows_list_unchanged():
+    data = {
+        "correct": False, "explanation": "one wrong cell",
+        "error_rows": [{"idx": 3, "column": "Value", "found_value": "91", "expected_value": "19"}],
+        "extra_rows": [5], "missing_rows": ["row 7"],
+    }
+    res = CurateAgentVerificationResult.model_validate(data)
+    assert res.error_rows == [ErrorEntry(idx=3, column="Value", found_value="91", expected_value="19")]
+    assert res.extra_rows == [5] and res.missing_rows == ["row 7"]

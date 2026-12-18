@@ -37,6 +37,8 @@ character. See git history for that code if needed.
 
 from __future__ import annotations
 
+import logging
+
 import csv
 import os
 import sys
@@ -57,6 +59,8 @@ if _CURATION_COMMON_DIR not in sys.path:
 import verify_provenance as _verify_provenance  # skills/.../curation-common/scripts/verify_provenance.py
 
 from extractor.curate_agent import llm_verification
+
+logger = logging.getLogger(__name__)
 
 # Not calibrated yet - Phase 5 picks this against real benchmark data (see
 # scripts/calibrate_validity_threshold.py). This default only needs to
@@ -252,11 +256,28 @@ def check_validity(csv_path, schema, source_paths, paper_title, paper_abstract,
                              skip_columns=skip_columns)
 
     curated_table_md = dataframe_to_markdown(pd.read_csv(csv_path))
-    tier3_result = verify_fn(
-        paper_title=paper_title, paper_abstract=paper_abstract,
-        source_tables=source_tables_text, curated_table=curated_table_md,
-        llm=llm, domain=domain, schema=schema,
-    )
+    try:
+        tier3_result = verify_fn(
+            paper_title=paper_title, paper_abstract=paper_abstract,
+            source_tables=source_tables_text, curated_table=curated_table_md,
+            llm=llm, domain=domain, schema=schema,
+        )
+    except Exception as exc:  # noqa: BLE001 - any Tier 3 failure: escalate this table, keep the paper
+        # The verifier's reply could not be obtained or parsed even after the
+        # agent's own retries (e.g. a truncated error list from a local model,
+        # 25463527 table 3, 2026-12-18). Before this the exception propagated
+        # out of the cascade and the whole paper produced no table, including
+        # the units already curated. An unverifiable table is treated like a
+        # failed one: error_rate 1.0, escalate, and the report says why.
+        logger.exception("Tier 3 verification failed for %s; escalating the table", csv_path)
+        tier3 = {
+            "correct": False,
+            "error_row_count": 0,
+            "missed_row_count": 0,
+            "explanation": f"Tier 3 verification failed: {type(exc).__name__}: {str(exc)[:300]}",
+            "failed": True,
+        }
+        return {"tier1": tier1, "tier2": tier2, "tier3": tier3, "error_rate": 1.0, "escalate": True}
     tier3 = {
         "correct": tier3_result["correct"],
         "error_row_count": tier3_result["error_row_count"],

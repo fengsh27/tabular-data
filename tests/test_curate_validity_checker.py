@@ -489,3 +489,37 @@ def test_identity_columns_are_filled_so_tier1_stays_quiet(tmp_path):
     assert report["tier1"]["identity_blank_rows"] == 0
     assert report["tier1"]["dropped_rows"] == 0
     assert report["escalate"] is False
+
+
+def test_tier3_failure_escalates_the_table_instead_of_raising(tmp_path):
+    # 25463527 table 3 (2026-12-18): the verifier's reply failed to parse on
+    # all five agent retries and the RetryError propagated out of the cascade,
+    # so the whole paper produced no table - including the units already
+    # curated. An unverifiable table is a failed table: escalate it and say
+    # why in the report; never abort the paper.
+    csv_path = tmp_path / "clean_combined.csv"
+    csv_path.write_text(
+        PK_SUMMARY_HEADER + "\n"
+        "Ketamine,Ketamine,Plasma,children,,19,Total area under curve,91,"
+        "Mg/min/L,mean,SD,30,,,,\n",
+        encoding="utf-8",
+    )
+    source_path = tmp_path / "00_markdown_table.md"
+    source_path.write_text(SOURCE_MD, encoding="utf-8")
+
+    def broken_verify(**kwargs):
+        raise RuntimeError("RetryError[OutputParserException: Failed to parse CurateAgentVerificationResult]")
+
+    report = vc.check_validity(
+        str(csv_path), "pk_summary", [str(source_path)],
+        paper_title="A PK study", paper_abstract="An abstract.",
+        verify_fn=broken_verify,
+    )
+
+    assert report["tier1"]["total_rows"] == 1
+    assert report["tier2"]["unsupported"] == 0  # Tiers 1-2 still ran and are reported
+    assert report["tier3"]["failed"] is True
+    assert report["tier3"]["correct"] is False
+    assert "Tier 3 verification failed: RuntimeError" in report["tier3"]["explanation"]
+    assert report["error_rate"] == 1.0
+    assert report["escalate"] is True
