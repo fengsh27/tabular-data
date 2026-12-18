@@ -18,7 +18,7 @@ values. Against the adjudicated ground truth (19 cell-papers):
 | ratio specimen reduced to the numerator | 75 cells | 27180885, 38841362 | prompts |
 | Population / Pregnancy stage / Subject N / Summary statistics left blank although stated | ~130 cells | 38841362, 12709723, 27180885, 9643618 | prompts |
 | footnote letters glued to numbers (`25a`), float artifacts (`1.7000000000000002`) | 16 cells | 24989434, 27180885 | code (post-processing) |
-| header text copied into Parameter type / Unit on every row | 80 cells | 12634646 | pipeline bug, not a rule |
+| header text copied into Parameter type / Unit on every row | 80 cells | 12634646 | pipeline bug, not a rule - **done 2026-12-10**: `pk_sum_param_type_unit_extract_agent.py` prompt names the quantity / unit rules (time points and n are never the parameter or unit) and `post_process_validate_matched_tuple` sends back a reply whose unit is a time unit while the header states a value unit (`time_unit_conflicts`); 12634646 strict 0.000 -> 1.000 (run folder `tabular-data-curated-data/2026-12-10-12634646-type-unit-fix`) |
 
 The manual baselines' errors (labels, typos, 11 missed rows) are fixed in the ground truth and need no
 pipeline change.
