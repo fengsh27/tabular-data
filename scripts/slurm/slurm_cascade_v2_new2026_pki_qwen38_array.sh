@@ -32,8 +32,8 @@ OLLAMA_SIF="/users/PCON0100/feng1426/ollama/ollama.sif"
 OLLAMA_MODELS="/users/PCON0100/feng1426/ollama/models"
 TABULAR_CODE_DIR="/users/PCON0100/feng1426/projects/github/tabular-data"
 DATASET="new2026_pk_individual_qwen38"
-CURATED="/fs/scratch/PCON0100/feng1426/projects/playground/tabular-data-curated-data/2026-11-25/pk-individual"
-MIRROR="/users/PCON0100/feng1426/projects/playground/tabular-data-curated-data/2026-11-25/pk-individual"
+CURATED="${CURATED:-/fs/scratch/PCON0100/feng1426/projects/playground/tabular-data-curated-data/2026-11-25/pk-individual}"   # override to keep a re-run in its own folder
+MIRROR="${MIRROR:-/users/PCON0100/feng1426/projects/playground/tabular-data-curated-data/2026-11-25/pk-individual}"
 JOB_TAG="${SLURM_JOB_NAME}_${ARM_B_MODE}${WORK_TAG}-${SLURM_ARRAY_JOB_ID:-$SLURM_JOB_ID}_${SLURM_ARRAY_TASK_ID:-0}"
 SCRATCH_DEST="/fs/scratch/PCON0100/feng1426/projects/tabular-data-jobs/out/curate_agent_cascade/${JOB_TAG}"
 
