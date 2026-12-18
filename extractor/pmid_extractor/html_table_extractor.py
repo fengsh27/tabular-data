@@ -531,6 +531,64 @@ class PMCHtmlTableParser(object):
         return sections
 
 
+class PMCSectionHtmlTableParser(PMCHtmlTableParser):
+    """PMC's current article layout (2024+), where every table is wrapped as
+
+        <section class="tw xbox font-sm" id="T3">
+          <h4 class="obj_head">Table 3. Individual Benzophenone-3 concentrations ...</h4>
+          [<div class="caption p">...</div>]        <- some journals split label / title
+          <div class="tbl-box p"><table class="content">...</table></div>
+          <div class="p text-right font-secondary">Open in a new tab</div>
+          <div class="tw-foot p">...</div>
+        </section>
+
+    The old `PMCHtmlTableParser` targets the pre-2024 `div.table-wrap` markup and
+    finds nothing here, so these pages used to fall through to the generic
+    `HtmlTableParser`, whose caption search does not recognise `h4.obj_head`:
+    it found the `tw-foot` footnote at the section level, then climbed one level
+    and took the enclosing article section's `h3.pmc_sec_title` as the caption.
+    On PMID 25463527 all eight tables came back captioned "Comparison of
+    concentrations of parabens and phenols in various matrices" (the section
+    heading) instead of "Table 3. Individual Benzophenone-3 concentrations
+    (ug/L) by matrices." - and the curated rows lost the compound (2026-12-18).
+
+    Caption = label (`obj_head`) + title (`div.caption`, when present); the
+    table is the one inside `tbl-box`; footnote = `tw-foot`. Title / abstract /
+    sections are inherited from the PMC parser. Sections without a table
+    (none seen so far; figures use `figure.fig`) are skipped.
+    """
+
+    @staticmethod
+    def _text(tag: Tag | None) -> str:
+        if tag is None:
+            return ""
+        return " ".join(tag.get_text(" ", strip=True).split())
+
+    def extract_tables(self, html: str):
+        soup = BeautifulSoup(html, "html.parser")
+        tables = []
+        for sec in soup.select("section.tw"):
+            table_tag = sec.select_one("div.tbl-box table") or sec.find("table")
+            if table_tag is None:
+                continue
+            table = convert_html_table_to_dataframe(str(table_tag))
+            if table is None:
+                continue
+            label = self._text(sec.select_one(".obj_head"))
+            title = self._text(sec.select_one("div.caption"))
+            caption = " ".join(part for part in (label, title) if part)
+            footnote = self._text(sec.select_one("div.tw-foot"))
+            tables.append(
+                {
+                    "caption": caption,
+                    "table": table,
+                    "footnote": footnote,
+                    "raw_tag": str(sec),
+                }
+            )
+        return tables
+
+
 class XmlTableParser(object):
     STOP_SECTION_KEYWORDS = [
         "reference",
@@ -852,8 +910,9 @@ class HtmlTableExtractor(object):
     def __init__(self):
         self.xml_parser = XmlTableParser()
         self.html_parsers = [
-            PMCHtmlTableParser(),
-            HtmlTableParser(),
+            PMCHtmlTableParser(),         # pre-2024 PMC layout (div.table-wrap)
+            PMCSectionHtmlTableParser(),  # current PMC layout (section.tw + h4.obj_head)
+            HtmlTableParser(),            # generic fallback
         ]
     
     def _is_xml_paper(self, content: str) -> bool:
