@@ -1,0 +1,19 @@
+Drug name,Analyte,Specimen,Population,Pregnancy stage,Pediatric/Gestational age,Subject N,Parameter type,Parameter unit,Parameter statistic,Parameter value,Variation type,Variation value,Interval type,Lower bound,Upper bound,P value,Time value,Time unit
+Citalopram,Citalopram,Plasma,Maternal,Delivery,N/A,1,Dose,mg/day,N/A,N/A,N/A,N/A,Range,20,20,N/A,N/A,N/A
+Citalopram,Citalopram,Plasma,Maternal,Delivery,N/A,1,"Plasma drug concentration at delivery, mean (SD)",ng/mL,Mean,<5.000,Below range count,1,N/A,N/A,N/A,N/A,N/A,N/A
+Citalopram,Citalopram,Plasma,Maternal,Delivery,N/A,1,Number of patients below therapeutic range,count,Count,1,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Escitalopram,Escitalopram,Plasma,Maternal,Delivery,N/A,6,Dose,mg/day,N/A,N/A,N/A,N/A,Range,5,10,N/A,N/A,N/A
+Escitalopram,Escitalopram,Plasma,Maternal,Delivery,N/A,6,"Plasma drug concentration at delivery, mean (SD)",ng/mL,Mean,17.033,SD,13.667,N/A,N/A,N/A,N/A,N/A,N/A
+Escitalopram,Escitalopram,Plasma,Maternal,Delivery,N/A,6,Number of patients below therapeutic range,count,Count,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Fluoxetine,Fluoxetine,Plasma,Maternal,Delivery,N/A,2,Dose,mg/day,N/A,20,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Fluoxetine,Fluoxetine,Plasma,Maternal,Delivery,N/A,2,Number of patients below therapeutic range,count,Count,0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Fluoxetine,Fluoxetine,Plasma,Maternal,Delivery,N/A,2,"Plasma drug concentration at delivery, mean (SD)",ng/mL,Mean,181.900,SD,49.356,N/A,N/A,N/A,N/A,N/A,N/A
+Paroxetine,Paroxetine,Plasma,Maternal,Delivery,N/A,11,Dose,mg/day,N/A,N/A,N/A,N/A,Range,10,20,N/A,N/A,N/A
+Paroxetine,Paroxetine,Plasma,Maternal,Delivery,N/A,11,"Plasma drug concentration at delivery, mean (SD)",ng/mL,Mean,11.809,SD,13.479,N/A,N/A,N/A,N/A,N/A,N/A
+Sertraline,Sertraline,Plasma,Maternal,Delivery,N/A,20,Dose,mg/day,N/A,N/A,N/A,N/A,Range,25,125,N/A,N/A,N/A
+Sertraline,Sertraline,Plasma,Maternal,Delivery,N/A,20,"Plasma drug concentration at delivery, mean (SD)",ng/mL,Mean,18.185,SD,19.496,N/A,N/A,N/A,N/A,N/A,N/A
+Sertraline,Sertraline,Plasma,Maternal,Delivery,N/A,20,Number of patients below therapeutic range,count,Count,9,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Venlafaxine extended release (ER),Venlafaxine,Plasma,Maternal,Delivery,N/A,3,Dose,mg/day,N/A,N/A,N/A,N/A,Range,75,150,N/A,N/A,N/A
+Venlafaxine extended release (ER),Venlafaxine,Plasma,Maternal,Delivery,N/A,3,"Plasma drug concentration at delivery, mean (SD)",ng/mL,Mean,151.900,SD,65.736,N/A,N/A,N/A,N/A,N/A,N/A
+Paroxetine,Paroxetine,Plasma,Maternal,Delivery,N/A,11,Number of patients below therapeutic range,count,Count,9,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Venlafaxine extended release (ER),Venlafaxine,Plasma,Maternal,Delivery,N/A,3,Number of patients below therapeutic range,count,Count,1,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A

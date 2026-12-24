@@ -1,3 +1,4 @@
+import re
 from typing import List
 from langchain_core.prompts import ChatPromptTemplate
 from pydantic import BaseModel, Field
@@ -21,6 +22,9 @@ Below is Subtable 1:
 Please note that the column "{key_with_parameter_type}" in Subtable 1 roughly represents the parameter type.
 Carefully analyze the table and follow these steps:  
 (1) Refer to the "{key_with_parameter_type}" column in Subtable 1 to construct two separate lists: one for a new "Parameter type" and another for "Parameter unit". If the information in Subtable 1 is too coarse or ambiguous, you may need to refer to the main table and its caption to refine and clarify your summarized "Parameter type" and "Parameter unit".
+    - "Parameter type" names the quantity the numbers in the value column measure (concentration, Cmax, Cmin, Cavg, AUC, tmax, t1/2, clearance, volume of distribution, a ratio such as milk/plasma or cord/maternal, ...). It is never a sampling or dosing time, a study period, a subject count, a specimen or a group name - those are curated by other steps (Time value, Subject N, Specimen, Population).
+    - "Parameter unit" is the unit the numbers in the value column are expressed in. A unit written in the header, usually in parentheses (ng/mL, ug/L, mg, L/h, mL/min/kg, %), is that unit. A time unit (h, min, day) is the parameter unit only when the parameter itself is a time (tmax, t1/2, MRT, lag time).
+    - Example: a header "Time after drug administration (ng/mL)" with sub-headers "6 h (n = 2)", "12 h (n = 7)" describes concentrations in ng/mL measured 6 h and 12 h after dosing in 2 and 7 subjects. Return Parameter type "concentration" and Parameter unit "ng/mL" for every such row; "6 h" is a Time value and "n = 2" a Subject N, not the parameter type or unit. When the header gives only the unit and the caption only says "pharmacokinetics data", values with a concentration unit are a "concentration".
 (2) Return a tuple containing two lists:  
     - The first list should contain the extracted "Parameter type" values.  
     - The second list should contain the corresponding "Parameter unit" values.  
@@ -80,6 +84,56 @@ def pre_process_param_type_unit(md_table: str, col_mapping: dict):
     return False
 
 
+# A unit written in the source header, e.g. "Time after azithromycin administration (ng/mL)":
+# a parenthesised group containing "/" or "%" or a mass / volume / amount unit word.
+_UNIT_IN_PARENS = re.compile(
+    r"\(([^()]*?(?:/|%|\b(?:[munpkµμ]?g|[munpµμ]?mol|m?L|ml|IU|U|mEq)\b)[^()]*)\)", re.IGNORECASE
+)
+_TIME_UNITS = {
+    "s", "sec", "second", "seconds", "min", "minute", "minutes", "h", "hr", "hrs", "hour", "hours",
+    "d", "day", "days", "wk", "week", "weeks", "mo", "month", "months",
+}
+# parameters whose unit legitimately is a time
+_TIME_PARAMETER = re.compile(
+    r"t\s*max|t\s*1/2|t\s*½|half[\s-]*life|mrt|mean residence|lag|t\s*lag|duration|time to|"
+    r"time of|onset|interval|elimination time|absorption time|sampling time|dosing interval|tau\b",
+    re.IGNORECASE,
+)
+
+
+def _is_time_unit(unit: str) -> bool:
+    return re.sub(r"[\s.]+", "", str(unit)).lower() in _TIME_UNITS
+
+
+def time_unit_conflicts(type_text: str, parameter_type: str, parameter_unit: str) -> str | None:
+    """A row whose source header carries a non-time unit in parentheses, but whose extracted
+    unit is a time unit while the extracted parameter is not a time parameter - the 12634646
+    failure, where "('Time after azithromycin administration (ng/mL)', '6 h (n = 2)')" became
+    Parameter type "Time after azithromycin administration" / unit "h" on all 40 rows.
+    Returns the header unit that was ignored, or None when there is no conflict."""
+    if not _is_time_unit(parameter_unit):
+        return None
+    if _TIME_PARAMETER.search(str(parameter_type)):
+        return None
+    match = _UNIT_IN_PARENS.search(str(type_text))
+    if match is None:
+        return None
+    header_unit = match.group(1).strip()
+    if _is_time_unit(header_unit):
+        return None
+    return header_unit
+
+
+def _source_type_column(md_table: str, col_mapping: dict) -> list[str] | None:
+    df = markdown_to_dataframe(md_table)
+    cols = [c for c in df.columns if col_mapping.get(c) == "Parameter type"]
+    if len(cols) != 1:
+        cols = [c for c in df.columns if c == "Parameter type"]
+    if len(cols) != 1:
+        return None
+    return df[cols[0]].astype(str).tolist()
+
+
 def post_process_validate_matched_tuple(
     res: ParamTypeUnitExtractionResult,
     md_table: str,
@@ -97,5 +151,25 @@ def post_process_validate_matched_tuple(
         )
         logger.error(error_msg)
         raise RetryException(error_msg)
+
+    source_types = _source_type_column(md_table, col_mapping)
+    if source_types is not None:
+        conflicts = []
+        for idx, (src, ptype, punit) in enumerate(zip(source_types, *matched_tuple)):
+            header_unit = time_unit_conflicts(src, ptype, punit)
+            if header_unit is not None:
+                conflicts.append((idx, src, ptype, punit, header_unit))
+        if conflicts:
+            idx, src, ptype, punit, header_unit = conflicts[0]
+            error_msg = (
+                f"{len(conflicts)} row(s) have a time unit as \"Parameter unit\" although the header "
+                f"states the unit of the values. Row {idx}: header \"{src}\" -> you returned Parameter type "
+                f"\"{ptype}\" / unit \"{punit}\". The values in that column are expressed in \"{header_unit}\", "
+                f"so the Parameter unit must be \"{header_unit}\" and the Parameter type must name the quantity "
+                f"measured (e.g. \"concentration\"), not the sampling time. The time point (e.g. \"6 h\") "
+                f"and the subject count (\"n = 2\") are curated by other steps; leave them out."
+            )
+            logger.error(error_msg)
+            raise RetryException(error_msg)
 
     return matched_tuple

@@ -114,3 +114,22 @@ def test_a_reply_with_rows_is_not_retried():
 
     res = rsp.curate_table("T", "1", "| a |", summary, call_fn=call_fn)
     assert calls == [{}] and res["retried_no_think"] is False and len(res["rows"]) == 1
+
+
+def test_format_context_and_render_prompt_fill_the_context_slot():
+    ctx = rsp.format_context("Paroxetine in human milk", "Abstract text.")
+    assert ctx.startswith("PAPER CONTEXT") and "Title: Paroxetine in human milk" in ctx and "Abstract: Abstract text." in ctx
+    assert "never take a number" in ctx
+    assert rsp.format_context(None, "") == ""
+    out = rsp.render_prompt("A\n{CONTEXT}\nTABLE:\n{TABLE}", "1", "| t |", ctx)
+    assert "Title: Paroxetine" in out and "| t |" in out and "{CONTEXT}" not in out
+    assert rsp.render_prompt("A\n{CONTEXT}\nTABLE:\n{TABLE}", "1", "| t |") == "A\n\nTABLE:\n| t |"
+
+
+def test_every_shipped_prompt_with_a_context_slot_puts_it_before_the_table():
+    here = os.path.join(os.path.dirname(__file__), "..", "prompts", "simple_prompts")
+    for name in ("pk_individual.md", "pk_summary.md"):
+        text = open(os.path.join(here, name), encoding="utf-8").read()
+        body = text.split("\n---\n", 1)[1]  # the prompt proper, after the header notes
+        assert "{CONTEXT}" in body and "{TABLE}" in body, name
+        assert body.index("{CONTEXT}") < body.index("{TABLE}"), name

@@ -13,6 +13,7 @@ from extractor.agents.common_agent.common_agent import CommonAgent
 from extractor.agents.common_agent.common_agent_2steps import CommonAgentTwoSteps
 from extractor.agents.pk_pe_agents.pk_pe_agents_types import PKPECurationWorkflowState, FinalAnswerEnum
 from extractor.agents.pk_pe_agents.pk_pe_agents_utils import format_source_tables
+from extractor.agents.pk_pe_agents.pk_pe_fix_policy import cell_diff, update_ledger
 from extractor.agents.custom_python_ast_repl_tool import CustomPythonAstREPLTool
 from extractor.constants import COT_USER_INSTRUCTION
 
@@ -166,22 +167,60 @@ class PKPECuratedTablesCorrectionCodeStep(PKPECommonStep):
     # ------------------------------------------------------------------
 
     def _execute_directly(self, state) -> tuple[dict, dict[str, int]]:
+        """One correction round inside the verify/correct loop: cell fixes only. Every cell
+        the round changes is recorded in state["cell_fix_ledger"], and a task that changes
+        the row count is discarded (row insertions/removals go through apply_row_fixes once
+        the loop has ended), so the row idx the verifier uses stays a stable key."""
         state: PKPECurationWorkflowState = state
-        source_tables = state["source_tables"] if "source_tables" in state else None
-        source_tables = format_source_tables(source_tables)
         verification_reasoning_process = state["verification_reasoning_process"] if "verification_reasoning_process" in state else "N / A"
         curated_md = state["curated_table"]
+        current_md, total_token_usage = self._run_corrections(
+            state, verification_reasoning_process, curated_md, allow_row_change=False
+        )
+        if current_md is None:
+            return state, total_token_usage
+        changes = cell_diff(curated_md, current_md)
+        if changes:
+            state["cell_fix_ledger"] = update_ledger(state.get("cell_fix_ledger"), changes)
+            self._print_step(
+                state,
+                step_output="Cells changed this round (now final for this loop):\n"
+                + "\n".join(f'idx {i}, Col "{c}": "{a}" -> "{b}"' for i, c, a, b in changes),
+            )
+        state["curated_table"] = current_md
+        self._print_step(state, step_output=f"Corrected Table: \n\n{current_md}")
+        return state, total_token_usage
 
+    def apply_row_fixes(self, state, row_fixes: list[str]) -> tuple[dict, dict[str, int]]:
+        """Apply the deferred "Missing row" / "Extra idx" fixes once, after the loop."""
+        state: PKPECurationWorkflowState = state
+        if not row_fixes or not state.get("curated_table"):
+            return state, {**DEFAULT_TOKEN_USAGE}
+        self._print_step(state, step_output="Applying deferred row insertions/removals once:\n" + "\n".join(row_fixes))
+        current_md, token_usage = self._run_corrections(
+            state, "\n".join(row_fixes), state["curated_table"], allow_row_change=True
+        )
+        if current_md is not None:
+            state["curated_table"] = current_md
+            self._print_step(state, step_output=f"Table after row fixes: \n\n{current_md}")
+        state["deferred_row_fixes"] = []
+        return state, token_usage
+
+    def _run_corrections(
+        self, state, reasoning_process: str, curated_md: str, allow_row_change: bool
+    ) -> tuple[Optional[str], dict[str, int]]:
+        source_tables = state["source_tables"] if "source_tables" in state else None
+        source_tables = format_source_tables(source_tables)
         total_token_usage = {**DEFAULT_TOKEN_USAGE}
 
         # Step 1: Plan — decompose into tasks
-        tasks, token_usage = self._plan_corrections(state, source_tables, verification_reasoning_process, curated_md)
+        tasks, token_usage = self._plan_corrections(state, source_tables, reasoning_process, curated_md)
         total_token_usage = increase_token_usage(total_token_usage, token_usage)
 
         if tasks is None:
             state["final_answer"] = FinalAnswerEnum.CorrectionError
             state["suggested_fix"] = "N/A"
-            return state, total_token_usage
+            return None, total_token_usage
 
         self._print_step(state, step_output=f"Correction plan: {len(tasks)} task(s)")
         for i, task in enumerate(tasks):
@@ -189,6 +228,7 @@ class PKPECuratedTablesCorrectionCodeStep(PKPECommonStep):
 
         # Step 2: Execute each task sequentially, chaining the results
         current_md = curated_md
+        n_rows = markdown_to_dataframe(curated_md).shape[0]
         for i, task in enumerate(tasks):
             self._print_step(state, step_output=f"Executing task {i+1}/{len(tasks)}: {task}")
             result_md, token_usage = self._execute_single_task(
@@ -200,15 +240,22 @@ class PKPECuratedTablesCorrectionCodeStep(PKPECommonStep):
                 logger.error(f"Task {i+1} failed; stopping correction chain.")
                 self._print_step(state, step_output=f"Task {i+1} failed; stopping correction chain. Applying partial corrections.")
                 break
+            if not allow_row_change and markdown_to_dataframe(result_md).shape[0] != n_rows:
+                logger.warning(f"Task {i+1} changed the row count; discarded (row changes are applied after the loop).")
+                self._print_step(
+                    state,
+                    step_output=f"Task {i+1} changed the row count ({n_rows} -> "
+                    f"{markdown_to_dataframe(result_md).shape[0]}); discarded. Row insertions/removals "
+                    "are applied once after the loop so that row indices stay stable.",
+                )
+                continue
             current_md = result_md
 
         if current_md == curated_md:
             logger.warning("Correction step produced no changes; passing unchanged table back to verification.")
             self._print_step(state, step_output="Correction step produced no changes; passing unchanged table back to verification.")
 
-        state["curated_table"] = current_md
-        self._print_step(state, step_output=f"Corrected Table: \n\n{current_md}")
-        return state, total_token_usage
+        return current_md, total_token_usage
 
     # ------------------------------------------------------------------
     # Step 1: Planning

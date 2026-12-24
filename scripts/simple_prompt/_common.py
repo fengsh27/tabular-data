@@ -153,6 +153,21 @@ _VOCAB = {
 
 _VALUE_RE = re.compile(r"^[<>~\u2248\u2264\u2265]?\s*-?\d+(?:\.\d+)?")
 
+# Words that name a specimen. A cell made of them belongs in Specimen and nowhere
+# else: on PMID 10417489 (2026-12-03) `_reshift` parked "plasma" in Analyte
+# because a blank Analyte costs -1 while "plasma" there cost nothing, and every
+# row came out with the specimen as its analyte.
+_SPECIMEN_WORDS = {
+    "plasma", "serum", "blood", "milk", "breast", "breastmilk", "urine", "cord", "umbilical",
+    "amniotic", "fluid", "csf", "saliva", "placenta", "placental", "tissue", "venous",
+    "arterial", "maternal", "infant", "foremilk", "hindmilk",
+}
+
+
+def _looks_like_specimen(cell: str) -> bool:
+    words = re.findall(r"[a-z]+", (cell or "").lower())
+    return bool(words) and all(w in _SPECIMEN_WORDS for w in words)
+
 
 def _fits(name: str, cell: str) -> int:
     """How plausible `cell` is under canonical column `name`.
@@ -178,7 +193,11 @@ def _fits(name: str, cell: str) -> int:
     if name in ("Drug name", "Analyte"):
         if not c:
             return -1  # the prompt requires both; blank means the row slipped
+        if _looks_like_specimen(c):
+            return -2  # "plasma" is a specimen, not a drug
         return -2 if _VALUE_RE.match(c) else 0
+    if name == "Specimen" and _looks_like_specimen(c):
+        return 2
     if name in _TEXT_COLS:
         return -2 if _VALUE_RE.match(c) else 0  # a specimen is not a number
     return 0

@@ -1,0 +1,85 @@
+Drug name,Analyte,Specimen,Population,Pregnancy stage,Subject N,Parameter type,Value,Unit,Summary statistics,Variation type,Variation value,Interval type,Lower limit,High limit,P value
+Metformin,Metformin,,maternal,1st trimester,4,Renal clearance,456.0,ml/min,mean,SD,192.0,,,,
+Metformin,Metformin,,maternal,2nd trimester,10,Renal clearance,723.0,ml/min,mean,SD,243.0,,,,P < 0.01
+Metformin,Metformin,,maternal,3rd trimester,10,Renal clearance,625.0,ml/min,mean,SD,130.0,,,,P < 0.01
+Metformin,Metformin,,maternal,postpartum,15,Renal clearance,477.0,ml/min,mean,SD,132.0,,,,
+Metformin,Metformin,,maternal,1st trimester,4,Renal clearance,5.0,ml/min/kg,mean,SD,1.9,,,,
+Metformin,Metformin,,maternal,2nd trimester,10,Renal clearance,7.0,ml/min/kg,mean,SD,2.3,,,,P < 0.01
+Metformin,Metformin,,maternal,3rd trimester,10,Renal clearance,5.5,ml/min/kg,mean,SD,1.0,,,,P < 0.05
+Metformin,Metformin,,maternal,postpartum,15,Renal clearance,4.9,ml/min/kg,mean,SD,1.3,,,,
+Metformin,Metformin,,maternal,1st trimester,4,Secretion clearance,266.0,ml/min,mean,SD,160.0,,,,
+Metformin,Metformin,,maternal,2nd trimester,10,Secretion clearance,480.0,ml/min,mean,SD,190.0,,,,P < 0.01
+Metformin,Metformin,,maternal,3rd trimester,10,Secretion clearance,419.0,ml/min,mean,SD,78.0,,,,P < 0.01
+Metformin,Metformin,,maternal,postpartum,15,Secretion clearance,313.0,ml/min,mean,SD,98.0,,,,
+Metformin,Metformin,,maternal,1st trimester,4,Secretion clearance,2.8,ml/min/kg,mean,SD,1.1,,,,
+Metformin,Metformin,,maternal,2nd trimester,10,Secretion clearance,4.7,ml/min/kg,mean,SD,1.8,,,,P < 0.01
+Metformin,Metformin,,maternal,3rd trimester,10,Secretion clearance,3.7,ml/min/kg,mean,SD,0.6,,,,P < 0.01
+Metformin,Metformin,,maternal,postpartum,15,Secretion clearance,3.2,ml/min/kg,mean,SD,0.9,,,,
+Metformin,Metformin,,maternal,1st trimester,4,Apparent oral clearance,1935.0,ml/min,mean,SD,1662.0,,,,
+Metformin,Metformin,,maternal,2nd trimester,10,Apparent oral clearance,2038.0,ml/min,mean,SD,848.0,,,,
+Metformin,Metformin,,maternal,3rd trimester,10,Apparent oral clearance,1759.0,ml/min,mean,SD,960.0,,,,
+Metformin,Metformin,,maternal,postpartum,15,Apparent oral clearance,1590.0,ml/min,mean,SD,864.0,,,,
+Metformin,Metformin,,maternal,1st trimester,4,Apparent oral clearance,18.8,ml/min/kg,mean,SD,10.9,,,,
+Metformin,Metformin,,maternal,2nd trimester,10,Apparent oral clearance,19.5,ml/min/kg,mean,SD,7.5,,,,
+Metformin,Metformin,,maternal,3rd trimester,10,Apparent oral clearance,15.2,ml/min/kg,mean,SD,7.1,,,,
+Metformin,Metformin,,maternal,postpartum,15,Apparent oral clearance,15.6,ml/min/kg,mean,SD,6.5,,,,
+Metformin,Metformin,,maternal,1st trimester,4,Half-life,4.3,h,mean,SD,0.4,,,,
+Metformin,Metformin,,maternal,2nd trimester,10,Half-life,4.3,h,mean,SD,0.9,,,,P < 0.05
+Metformin,Metformin,,maternal,3rd trimester,10,Half-life,4.1,h,mean,SD,0.6,,,,
+Metformin,Metformin,,maternal,postpartum,15,Half-life,3.8,h,mean,SD,1.0,,,,
+Metformin,Metformin,,maternal,1st trimester,4,Percent dose recovered in the urine unchanged,32.0,%,mean,SD,18.0,,,,
+Metformin,Metformin,,maternal,2nd trimester,10,Percent dose recovered in the urine unchanged,39.0,%,mean,SD,12.0,,,,
+Metformin,Metformin,,maternal,3rd trimester,10,Percent dose recovered in the urine unchanged,40.0,%,mean,SD,11.0,,,,P < 0.01
+Metformin,Metformin,,maternal,postpartum,15,Percent dose recovered in the urine unchanged,35.0,%,mean,SD,11.0,,,,
+Metformin,Metformin,,maternal,1st trimester,4,Apparent oral volume of distribution,743.0,liters,mean,SD,714.0,,,,
+Metformin,Metformin,,maternal,2nd trimester,10,Apparent oral volume of distribution,768.0,liters,mean,SD,364.0,,,,
+Metformin,Metformin,,maternal,3rd trimester,10,Apparent oral volume of distribution,632.0,liters,mean,SD,396.0,,,,
+Metformin,Metformin,,maternal,postpartum,15,Apparent oral volume of distribution,534.0,liters,mean,SD,364.0,,,,
+Metformin,Metformin,,maternal,1st trimester,4,Apparent oral volume of distribution,7.2,l/kg,mean,SD,4.9,,,,
+Metformin,Metformin,,maternal,2nd trimester,10,Apparent oral volume of distribution,7.1,l/kg,mean,SD,3.2,,,,
+Metformin,Metformin,,maternal,3rd trimester,10,Apparent oral volume of distribution,5.1,l/kg,mean,SD,2.1,,,,
+Metformin,Metformin,,maternal,postpartum,15,Apparent oral volume of distribution,5.1,l/kg,mean,SD,2.4,,,,
+Metformin,Metformin,,maternal,1st trimester,4,Creatinine clearance,191.0,ml/min,mean,SD,70.0,,,,
+Metformin,Metformin,,maternal,2nd trimester,10,Creatinine clearance,240.0,ml/min,mean,SD,70.0,,,,P < 0.01
+Metformin,Metformin,,maternal,3rd trimester,10,Creatinine clearance,207.0,ml/min,mean,SD,56.0,,,,P < 0.05
+Metformin,Metformin,,maternal,postpartum,15,Creatinine clearance,165.0,ml/min,mean,SD,44.0,,,,
+,,,maternal,1st trimester,5,Area under the concentration-time curve,6544.0,ng·h/ml,mean,SD,2834.0,,,,
+,,,maternal,2nd trimester,7,Area under the concentration-time curve,6144.0,ng·h/ml,mean,SD,3381.0,,,,P < 0.05
+,,,maternal,3rd trimester,4,Area under the concentration-time curve,6937.0,ng·h/ml,mean,SD,1839.0,,,,
+,,,maternal,postpartum,6,Area under the concentration-time curve,9804.0,ng·h/ml,mean,SD,3140.0,,,,
+,,,maternal,1st trimester,5,Time to maximal concentration,1.4,h,mean,SD,0.2,,,,
+,,,maternal,2nd trimester,7,Time to maximal concentration,2.0,h,mean,SD,0.7,,,,
+,,,maternal,3rd trimester,4,Time to maximal concentration,2.0,h,mean,SD,0.7,,,,
+,,,maternal,postpartum,6,Time to maximal concentration,1.8,h,mean,SD,0.3,,,,
+,,,maternal,1st trimester,5,Maximal concentration,1218.0,ng/ml,mean,SD,465.0,,,,
+,,,maternal,2nd trimester,7,Maximal concentration,1063.0,ng/ml,mean,SD,485.0,,,,P < 0.05
+,,,maternal,3rd trimester,4,Maximal concentration,1135.0,ng/ml,mean,SD,304.0,,,,
+,,,maternal,postpartum,6,Maximal concentration,1611.0,ng/ml,mean,SD,386.0,,,,
+,,,maternal,1st trimester,5,Apparent oral clearance,1457.0,ml/min,mean,SD,560.0,,,,
+,,,maternal,2nd trimester,7,Apparent oral clearance,1629.0,ml/min,mean,SD,648.0,,,,P < 0.05
+,,,maternal,3rd trimester,4,Apparent oral clearance,1283.0,ml/min,mean,SD,418.0,,,,
+,,,maternal,postpartum,6,Apparent oral clearance,928.0,ml/min,mean,SD,285.0,,,,
+,,,maternal,1st trimester,5,Apparent oral clearance,15.1,ml/min/kg,mean,SD,4.1,,,,
+,,,maternal,2nd trimester,7,Apparent oral clearance,16.6,ml/min/kg,mean,SD,5.4,,,,P < 0.05
+,,,maternal,3rd trimester,4,Apparent oral clearance,11.9,ml/min/kg,mean,SD,3.7,,,,
+,,,maternal,postpartum,6,Apparent oral clearance,10.7,ml/min/kg,mean,SD,2.7,,,,
+,,,maternal,1st trimester,5,Renal clearance,524.0,ml/min,mean,SD,221.0,,,,
+,,,maternal,2nd trimester,7,Renal clearance,710.0,ml/min,mean,SD,276.0,,,,P < 0.05
+,,,maternal,3rd trimester,4,Renal clearance,549.0,ml/min,mean,SD,63.0,,,,
+,,,maternal,postpartum,6,Renal clearance,415.0,ml/min,mean,SD,147.0,,,,
+,,,maternal,1st trimester,5,Renal clearance,5.5,ml/min/kg,mean,SD,1.9,,,,
+,,,maternal,2nd trimester,7,Renal clearance,7.3,ml/min/kg,mean,SD,2.7,,,,P < 0.05
+,,,maternal,3rd trimester,4,Renal clearance,5.1,ml/min/kg,mean,SD,0.5,,,,
+,,,maternal,postpartum,6,Renal clearance,4.7,ml/min/kg,mean,SD,1.4,,,,
+,,,maternal,1st trimester,5,Percentage of dose recovered in the urine unchanged,37.0,%,mean,SD,12.0,,,,
+,,,maternal,2nd trimester,7,Percentage of dose recovered in the urine unchanged,44.0,%,mean,SD,6.0,,,,
+,,,maternal,3rd trimester,4,Percentage of dose recovered in the urine unchanged,46.0,%,mean,SD,14.0,,,,
+,,,maternal,postpartum,6,Percentage of dose recovered in the urine unchanged,45.0,%,mean,SD,5.0,,,,
+,,,maternal,1st trimester,5,Apparent oral volume of distribution,509.0,liters,mean,SD,213.0,,,,P < 0.05
+,,,maternal,2nd trimester,7,Apparent oral volume of distribution,542.0,liters,mean,SD,229.0,,,,P < 0.05
+,,,maternal,3rd trimester,4,Apparent oral volume of distribution,432.0,liters,mean,SD,168.0,,,,
+,,,maternal,postpartum,6,Apparent oral volume of distribution,303.0,liters,mean,SD,66.0,,,,
+,,,maternal,1st trimester,5,Apparent oral volume of distribution,5.3,l/kg,mean,SD,1.8,,,,
+,,,maternal,2nd trimester,7,Apparent oral volume of distribution,5.6,l/kg,mean,SD,2.1,,,,
+,,,maternal,3rd trimester,4,Apparent oral volume of distribution,4.0,l/kg,mean,SD,1.5,,,,
+,,,maternal,postpartum,6,Apparent oral volume of distribution,3.6,l/kg,mean,SD,1.2,,,,

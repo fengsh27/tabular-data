@@ -1,0 +1,8 @@
+Drug name,Analyte,Specimen,Population,Pregnancy stage,Subject N,Parameter type,Value,Unit,Summary statistics,Variation type,Variation value,Interval type,Lower limit,High limit,P value
+Dexamphetamine,Dexamphetamine,Milk,Maternal,Lactation,4,Absolute infant dose,21.0,µg kg−1 day−1,Median,,,Range,11.0,39.0,
+Dexamphetamine,Dexamphetamine,Milk,Maternal,Lactation,4,M/P,3.3,,Median,,,Range,2.2,4.8,
+Dexamphetamine,Dexamphetamine,Milk,Maternal,Lactation,4,Maternal dose,267.0,µg kg−1 day−1,Median,,,Range,242.0,459.0,
+Dexamphetamine,Dexamphetamine,Milk,Maternal,Lactation,4,Milk Cav,140.0,µg l−1,Median,,,Range,70.0,260.0,
+Dexamphetamine,Dexamphetamine,Milk,Maternal,Lactation,4,Milk Cmax,219.0,µg l−1,Median,,,Range,99.0,406.0,
+Dexamphetamine,Dexamphetamine,Milk,Maternal,Lactation,4,Relative infant dose,5.7,%,Median,,,Range,4.0,10.6,
+Dexamphetamine,Dexamphetamine,Plasma,Maternal,Lactation,4,Plasma Csingle or Cav,38.0,µg l−1,Median,,,Range,24.0,86.0,

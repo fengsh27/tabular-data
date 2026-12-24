@@ -14,7 +14,7 @@ from langchain_core.outputs import ChatGeneration, ChatResult
 from langchain_ollama import ChatOllama
 
 MAX_CONTENT_NUM = 16384 * 2
-MAX_PREDICT_NUM = 2048 * 2
+MAX_PREDICT_NUM = 8192  # reply cap (Ollama num_predict) for every agent client; was 4096 until 2026-12-18 (25463527 table 3: verifier reply truncated)
 
 
 class ChatGptOss(BaseChatModel):

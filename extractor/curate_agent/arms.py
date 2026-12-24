@@ -211,11 +211,15 @@ def write_empty_csv(csv_path: str, schema: str) -> None:
 
 def run_cheap_arm_table(pmid, schema, table_md_path, out_dir, *,
                         model=DEFAULT_CHEAP_MODEL, base_url=None, temperature=0.0,
-                        num_ctx=32768, timeout=900, prompt_path=None, call_fn=None) -> dict:
+                        num_ctx=32768, timeout=900, prompt_path=None, call_fn=None,
+                        paper_title=None, paper_abstract=None) -> dict:
     """Arm A on one unit (1 LLM call; 2 if the thinking-model empty-response
     retry fires). `table_md_path` is the unit's source file - a markdown table
     or, for a full-text schema, the article text - and goes into the prompt's
-    {TABLE} slot. Writes `<out_dir>/arm_a.csv` (+ the raw model reply).
+    {TABLE} slot. `paper_title` / `paper_abstract` fill the prompt's {CONTEXT}
+    slot (run_simple_prompt.format_context); when neither is given, a
+    `paper_context.md` next to the unit's `source_tables/` directory is used
+    if present. Writes `<out_dir>/arm_a.csv` (+ the raw model reply).
 
     Returns {"csv_path", "rows", "dropped_rows", "seconds", "llm_calls",
     "input_tokens", "output_tokens"}. `dropped_rows` is what `parse_csv`
@@ -225,11 +229,19 @@ def run_cheap_arm_table(pmid, schema, table_md_path, out_dir, *,
     template = _rsp.load_prompt(prompt_path or DEFAULT_PROMPT_PATHS[schema])
     with open(table_md_path, encoding="utf-8") as fh:
         table_text = fh.read()
+    context = _rsp.format_context(paper_title, paper_abstract)
+    if not context:
+        unit_dir = os.path.dirname(os.path.abspath(table_md_path))
+        for cand in (os.path.join(os.path.dirname(unit_dir), _rsp.PAPER_CONTEXT_FILE),
+                     os.path.join(unit_dir, _rsp.PAPER_CONTEXT_FILE)):
+            context = _rsp.load_paper_context(cand)
+            if context:
+                break
 
     result = _rsp.curate_table(
         template, pmid, table_text, common,
         base_url=_rsp.resolve_base_url(base_url), model=model, temperature=temperature,
-        num_ctx=num_ctx, timeout=timeout, call_fn=call_fn,
+        num_ctx=num_ctx, timeout=timeout, call_fn=call_fn, context=context,
     )
 
     os.makedirs(out_dir, exist_ok=True)

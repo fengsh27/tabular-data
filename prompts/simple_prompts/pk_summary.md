@@ -4,8 +4,9 @@ One-shot table-to-CSV prompt for cohort/group-level summary PK curation. Fast
 path in the two-tier strategy: run this first, check the result, and escalate
 to the `pk-summary-curation` skill only when the check fails.
 
-Placeholder: `{TABLE}` (the markdown table, e.g. the `00_markdown_table.md`
-produced by `pk-pe-prepare`). `{PMID}` is still substituted if present, but the
+Placeholders: `{TABLE}` (the markdown table, e.g. the `00_markdown_table.md`
+produced by `pk-pe-prepare`) and `{CONTEXT}` (the paper's title + abstract block from
+`run_simple_prompt.format_context`, empty when unknown). `{PMID}` is still substituted if present, but the
 schema has no PMID column - the runner knows which paper it is from the output
 directory.
 
@@ -32,8 +33,9 @@ Column rules:
   repeat the drug name in the table body at all (a single-drug paper states
   it once, in the title or caption, and every row of every table is
   implicitly about that drug) - when the table itself does not name it, take
-  it from the paper title or the table caption instead. Leave this blank only
-  if neither the table, its caption, nor the paper title names a drug.
+  it from the PAPER CONTEXT above the table (the paper's title and abstract)
+  or the table caption instead. Leave this blank only if neither the table,
+  its caption, nor the paper context names a drug.
 - Analyte: the substance actually measured. Often a metabolite, so it may
   differ from Drug name (e.g. drug venlafaxine, analyte
   O-desmethylvenlafaxine). Same fallback as Drug name: when the table does not
@@ -114,7 +116,9 @@ Rules:
   rows splitting this into several such blocks (see the Population rule
   above), restart this column-by-column reading for each block - each block
   gets its own Subject N, but the same Population value throughout.
-- Use only the table below. Do not add data from anywhere else.
+- Take every value from the table below. The PAPER CONTEXT may supply only the
+  drug, the analyte, the population and the pregnancy stage - never a number, a
+  unit or a statistic; a value that appears only in the abstract is not curated.
 - If no row in the table qualifies, output the header row and nothing else.
 - Leave a cell empty when the table does not report it. Never write N/A, NA,
   or "not reported".
@@ -135,6 +139,7 @@ Rules:
   Subject N differing from the matching "after" row.
 - Output only the CSV. No commentary, no code fences.
 
+{CONTEXT}
 TABLE:
 
 {TABLE}

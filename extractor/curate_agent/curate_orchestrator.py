@@ -63,6 +63,8 @@ from extractor.pmid_extractor.table_utils import (
 )
 from extractor.utils import convert_html_to_text_no_table, convert_sections_to_full_text, remove_references
 from extractor.curate_agent import arms, comparison_judge
+from extractor.curate_agent.arms import _rsp as _rsp_module  # scripts/simple_prompt/run_simple_prompt
+_rsp_format_context = _rsp_module.format_context
 from extractor.curate_agent import validity_checker as vc
 from schema_specs import UNIT_KINDS, UNIT_TABLE, UNIT_TABLE_OR_TEXT, UNIT_TEXT  # via arms' sys.path entry
 
@@ -130,6 +132,21 @@ def write_table_markdown(tables, dest_dir) -> list[str]:
             fh.write(f"{caption}\n{footnote}\n\n{md}\n")
         paths.append(path)
     return paths
+
+
+def write_paper_context(paper_title, paper_abstract, dest_dir) -> str | None:
+    """`<dest_dir>/paper_context.md` - the title + abstract block Arm A's prompt
+    gets in its {CONTEXT} slot (run_simple_prompt.format_context), written next
+    to the source tables so a re-run of the simple prompt from the work dir sees
+    the same context the cascade did. None when the paper has neither."""
+    text = _rsp_format_context(paper_title, paper_abstract)
+    if not text:
+        return None
+    os.makedirs(dest_dir, exist_ok=True)
+    path = os.path.join(dest_dir, "paper_context.md")
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write(text)
+    return path
 
 
 def route(pmid, paper_title, paper_abstract, full_text, tables, llm=None) -> dict:
@@ -323,7 +340,8 @@ def _curate_table(pmid, schema, unit, paper_title, paper_abstract, full_text,
 
     t0 = time.time()
     a = run_cheap_arm_fn(pmid=pmid, schema=schema, table_md_path=source_path,
-                         out_dir=os.path.join(table_dir, "arm_a"), model=cheap_model)
+                         out_dir=os.path.join(table_dir, "arm_a"), model=cheap_model,
+                         paper_title=paper_title, paper_abstract=paper_abstract)
     rec["seconds"]["arm_a"] = time.time() - t0
     rec["llm_calls"]["arm_a"] = a.get("llm_calls", 1)
 
@@ -486,6 +504,7 @@ def curate(pmid, *, schemas=None, html_content=None, pmid_db=None, work_dir=None
     if sections:
         full_text = article_text
     source_paths = write_table_markdown(tables, os.path.join(work_dir, "source_tables"))
+    write_paper_context(paper_title, paper_abstract, os.path.join(work_dir, "source_tables"))
 
     result = {"pmid": pmid, "route": None, "not_handled": [], "schemas": {}, "seconds": {}}
 

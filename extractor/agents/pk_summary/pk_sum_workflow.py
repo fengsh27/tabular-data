@@ -42,6 +42,9 @@ from extractor.agents.pk_summary.pk_sum_patient_matching_step import (
 )
 from extractor.agents.pk_summary.pk_sum_row_cleanup_step import RowCleanupStep
 from extractor.agents.pk_summary.pk_sum_split_by_col_step import SplitByColumnsStep
+from extractor.agents.pk_summary.pk_sum_statistic_rows_fold_step import (
+    StatisticRowsFoldStep,
+)
 from extractor.agents.pk_summary.pk_sum_time_unit_step import TimeExtractionStep
 from extractor.agents.pk_summary.pk_sum_workflow_utils import PKSumWorkflowState
 
@@ -79,6 +82,7 @@ class PKSumWorkflow:
         patient_info_step = PatientInfoExtractionStep()
         patient_info_refined_step = PatientInfoRefinementStep()
         individual_data_del_step = IndividualDataDelStep()
+        statistic_rows_fold_step = StatisticRowsFoldStep()
         param_type_align_step = ParametertypeAlignStep()
         header_categorize_step = HeaderCategorizeStep()
         split_by_col_step = SplitByColumnsStep()
@@ -97,6 +101,7 @@ class PKSumWorkflow:
         graph.add_node("patient_info_step", patient_info_step.execute)
         graph.add_node("patient_info_refined_step", patient_info_refined_step.execute)
         graph.add_node("individual_data_del_step", individual_data_del_step.execute)
+        graph.add_node("statistic_rows_fold_step", statistic_rows_fold_step.execute)
         graph.add_node("param_type_align_step", param_type_align_step.execute)
         graph.add_node("header_categorize_step", header_categorize_step.execute)
         graph.add_node("split_by_col_step", split_by_col_step.execute)
@@ -120,7 +125,8 @@ class PKSumWorkflow:
         graph.add_edge("drug_info_step", "patient_info_step")
         graph.add_edge("patient_info_step", "patient_info_refined_step")
         graph.add_edge("patient_info_refined_step", "individual_data_del_step")
-        graph.add_edge("individual_data_del_step", "param_type_align_step")
+        graph.add_edge("individual_data_del_step", "statistic_rows_fold_step")
+        graph.add_edge("statistic_rows_fold_step", "param_type_align_step")
         graph.add_edge("param_type_align_step", "header_categorize_step")
         graph.add_edge("header_categorize_step", "split_by_col_step")
         graph.add_edge("split_by_col_step", "type_unit_extract_step")

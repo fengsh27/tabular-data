@@ -1,3 +1,4 @@
+from extractor.agents.agent_utils import DEFAULT_TOKEN_USAGE
 from extractor.agents.pk_summary.pk_sum_common_step import PKSumCommonAgentStep
 from extractor.agents.pk_summary.pk_sum_param_type_align_agent import (
     ParameterTypeAlignResult,
@@ -11,6 +12,24 @@ class ParametertypeAlignStep(PKSumCommonAgentStep):
         super().__init__()
         self.start_title = "Aligning Parameter Type"
         self.end_title = "Completed to Align Parameter Type"
+
+    def execute_directly(self, state):
+        # StatisticRowsFoldStep already produced "Parameter type | Median (IQR) | ..." with
+        # one row per parameter. Asking the model again risks a second transpose (27180885
+        # Table 1) or the statistic column being taken for the parameter column (Table 2).
+        if state.get("statistic_rows_folded"):
+            md_table_summary = state["md_table_summary"]
+            self._step_output(
+                state,
+                step_output="Statistic rows were folded; the table already has a "
+                "\"Parameter type\" column, no alignment needed.",
+            )
+            return (
+                ParameterTypeAlignResult(col_name="Parameter type"),
+                md_table_summary,
+                {**DEFAULT_TOKEN_USAGE},
+            )
+        return super().execute_directly(state)
 
     def get_system_prompt(self, state):
         md_table_summary = state["md_table_summary"]

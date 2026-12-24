@@ -1,0 +1,43 @@
+,Patient ID,Drug name,Analyte,Specimen,Population,Pregnancy stage,Pediatric/Gestational age,Parameter type,Parameter unit,Parameter value,Time value,Time unit
+0,1,Duloxetine,Duloxetine,plasma,maternal,lactation,,"Cav, ss",ng/ml,34,12,h
+1,1,Duloxetine,Duloxetine,plasma,maternal,lactation,,body weight-normalized maternal dose,ug/kg/day,873,12,h
+2,2,Duloxetine,Duloxetine,plasma,maternal,lactation,,"Cav, ss",ng/ml,58.1,12,h
+3,2,Duloxetine,Duloxetine,plasma,maternal,lactation,,body weight-normalized maternal dose,ug/kg/day,1620,12,h
+4,3,Duloxetine,Duloxetine,plasma,maternal,lactation,,"Cav, ss",ng/ml,63.2,12,h
+5,3,Duloxetine,Duloxetine,plasma,maternal,lactation,,body weight-normalized maternal dose,ug/kg/day,1180,12,h
+6,4,Duloxetine,Duloxetine,plasma,maternal,lactation,,"Cav, ss",ng/ml,33.1,12,h
+7,4,Duloxetine,Duloxetine,plasma,maternal,lactation,,body weight-normalized maternal dose,ug/kg/day,1050,12,h
+8,5,Duloxetine,Duloxetine,plasma,maternal,lactation,,"Cav, ss",ng/ml,15.6,12,h
+9,5,Duloxetine,Duloxetine,plasma,maternal,lactation,,body weight-normalized maternal dose,ug/kg/day,1320,12,h
+10,6,Duloxetine,Duloxetine,plasma,maternal,lactation,,"Cav, ss",ng/ml,50.8,12,h
+11,6,Duloxetine,Duloxetine,plasma,maternal,lactation,,body weight-normalized maternal dose,ug/kg/day,1220,12,h
+12,1,Duloxetine,Duloxetine,breast milk,maternal,lactation,,amount of duloxetine in breast milk,ug/day,3.98,12,h
+13,1,Duloxetine,Duloxetine,breast milk,maternal,lactation,,milk volume on 12 h,ml,433,12,h
+14,1,Duloxetine,Duloxetine,breast milk,maternal,lactation,,bodyweight-normalized infant dose,ug/kg/day,0.59,12,h
+15,2,Duloxetine,Duloxetine,breast milk,maternal,lactation,,amount of duloxetine in breast milk,ug/day,7.03,12,h
+16,2,Duloxetine,Duloxetine,breast milk,maternal,lactation,,milk volume on 12 h,ml,235,12,h
+17,2,Duloxetine,Duloxetine,breast milk,maternal,lactation,,bodyweight-normalized infant dose,ug/kg/day,1.95,12,h
+18,3,Duloxetine,Duloxetine,breast milk,maternal,lactation,,amount of duloxetine in breast milk,ug/day,15.3,12,h
+19,3,Duloxetine,Duloxetine,breast milk,maternal,lactation,,milk volume on 12 h,ml,441,12,h
+20,3,Duloxetine,Duloxetine,breast milk,maternal,lactation,,bodyweight-normalized infant dose,ug/kg/day,2.75,12,h
+21,4,Duloxetine,Duloxetine,breast milk,maternal,lactation,,amount of duloxetine in breast milk,ug/day,4.48,12,h
+22,4,Duloxetine,Duloxetine,breast milk,maternal,lactation,,milk volume on 12 h,ml,348,12,h
+23,4,Duloxetine,Duloxetine,breast milk,maternal,lactation,,bodyweight-normalized infant dose,ug/kg/day,1.25,12,h
+24,5,Duloxetine,Duloxetine,breast milk,maternal,lactation,,amount of duloxetine in breast milk,ug/day,3.63,12,h
+25,5,Duloxetine,Duloxetine,breast milk,maternal,lactation,,milk volume on 12 h,ml,540,12,h
+26,5,Duloxetine,Duloxetine,breast milk,maternal,lactation,,bodyweight-normalized infant dose,ug/kg/day,0.75,12,h
+27,6,Duloxetine,Duloxetine,breast milk,maternal,lactation,,amount of duloxetine in breast milk,ug/day,10.1,12,h
+28,6,Duloxetine,Duloxetine,breast milk,maternal,lactation,,milk volume on 12 h,ml,272,12,h
+29,6,Duloxetine,Duloxetine,breast milk,maternal,lactation,,bodyweight-normalized infant dose,ug/kg/day,3.05,12,h
+30,1,Duloxetine,Duloxetine,breast milk/plasma,maternal,lactation,,M/P ratio,,0.116,12,h
+31,1,Duloxetine,Duloxetine,breast milk/plasma,maternal,lactation,,infant dose expressed as % of maternal dose,%,0.066,12,h
+32,2,Duloxetine,Duloxetine,breast milk/plasma,maternal,lactation,,M/P ratio,,0.223,12,h
+33,2,Duloxetine,Duloxetine,breast milk/plasma,maternal,lactation,,infant dose expressed as % of maternal dose,%,0.12,12,h
+34,3,Duloxetine,Duloxetine,breast milk/plasma,maternal,lactation,,M/P ratio,,0.29,12,h
+35,3,Duloxetine,Duloxetine,breast milk/plasma,maternal,lactation,,infant dose expressed as % of maternal dose,%,0.233,12,h
+36,4,Duloxetine,Duloxetine,breast milk/plasma,maternal,lactation,,M/P ratio,,0.252,12,h
+37,4,Duloxetine,Duloxetine,breast milk/plasma,maternal,lactation,,infant dose expressed as % of maternal dose,%,0.119,12,h
+38,5,Duloxetine,Duloxetine,breast milk/plasma,maternal,lactation,,M/P ratio,,0.32,12,h
+39,5,Duloxetine,Duloxetine,breast milk/plasma,maternal,lactation,,infant dose expressed as % of maternal dose,%,0.057,12,h
+40,6,Duloxetine,Duloxetine,breast milk/plasma,maternal,lactation,,M/P ratio,,0.4,12,h
+41,6,Duloxetine,Duloxetine,breast milk/plasma,maternal,lactation,,infant dose expressed as % of maternal dose,%,0.249,12,h

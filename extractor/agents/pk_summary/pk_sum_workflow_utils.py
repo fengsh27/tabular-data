@@ -16,6 +16,8 @@ class PKSumWorkflowState(TypedDict):
     md_table_patient: Optional[str]
     md_table_patient_refined: Optional[str]
     md_table_summary: Optional[str]
+    statistic_rows_folded: Optional[bool]  # StatisticRowsFoldStep restructured md_table_summary
+    subject_n_counted: Optional[list[Optional[str]]]  # per row of the folded table
     md_table_aligned: Optional[str]
     md_table_list: Optional[list[str]]
     type_unit_list: Optional[list[str]]

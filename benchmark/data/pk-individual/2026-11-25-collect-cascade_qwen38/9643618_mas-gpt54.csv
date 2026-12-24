@@ -1,0 +1,19 @@
+Patient ID,Drug name,Analyte,Specimen,Population,Pregnancy stage,Pediatric/Gestational age,Parameter type,Parameter unit,Parameter value,Time value,Time unit
+1,Venlafaxine,Venlafaxine,Milk,N/A,Postpartum,N/A,Venlafaxine-M/P,unitless,3.99,0-12,Hour
+2,Venlafaxine,Venlafaxine,Milk,N/A,Postpartum,N/A,Venlafaxine-M/P,unitless,3.26,0-12,Hour
+3,Venlafaxine,Venlafaxine,Milk,N/A,Postpartum,N/A,Venlafaxine-M/P,unitless,5.18,0.83,Hour
+1,Venlafaxine,Venlafaxine,Milk,N/A,Postpartum,N/A,Venlafaxine-Infant dose (%),%,3.65,0-12,Hour
+2,Venlafaxine,Venlafaxine,Milk,N/A,Postpartum,N/A,Venlafaxine-Infant dose (%),%,4.03,0-12,Hour
+3,Venlafaxine,Venlafaxine,Milk,N/A,Postpartum,N/A,Venlafaxine-Infant dose (%),%,2.79,0.83,Hour
+1,Venlafaxine,Venlafaxine,Plasma,N/A,Postpartum,N/A,Venlafaxine-Infant [plasma] (ug l-1),ug l-1,ND,N/A,N/A
+2,Venlafaxine,Venlafaxine,Plasma,N/A,Postpartum,N/A,Venlafaxine-Infant [plasma] (ug l-1),ug l-1,ND,N/A,N/A
+3,Venlafaxine,Venlafaxine,Plasma,N/A,Postpartum,N/A,Venlafaxine-Infant [plasma] (ug l-1),ug l-1,ND,N/A,N/A
+1,Venlafaxine,O-desmethylvenlafaxine,Milk,N/A,Postpartum,N/A,O-desmethylvenlafaxine-M/P,unitless,2.93,0-12,Hour
+2,Venlafaxine,O-desmethylvenlafaxine,Milk,N/A,Postpartum,N/A,O-desmethylvenlafaxine-M/P,unitless,3.19,0-12,Hour
+3,Venlafaxine,O-desmethylvenlafaxine,Milk,N/A,Postpartum,N/A,O-desmethylvenlafaxine-M/P,unitless,3.07,0.83,Hour
+1,Venlafaxine,O-desmethylvenlafaxine,Milk,N/A,Postpartum,N/A,O-desmethylvenlafaxine-Infant dose (%),%,5.58,0-12,Hour
+2,Venlafaxine,O-desmethylvenlafaxine,Milk,N/A,Postpartum,N/A,O-desmethylvenlafaxine-Infant dose (%),%,4.72,0-12,Hour
+3,Venlafaxine,O-desmethylvenlafaxine,Milk,N/A,Postpartum,N/A,O-desmethylvenlafaxine-Infant dose (%),%,1.95,0.83,Hour
+1,Venlafaxine,O-desmethylvenlafaxine,Plasma,N/A,Postpartum,N/A,O-desmethylvenlafaxine-Infant [plasma],ug l-1,100,N/A,Hour
+2,Venlafaxine,O-desmethylvenlafaxine,Plasma,N/A,Postpartum,N/A,O-desmethylvenlafaxine-Infant [plasma],ug l-1,23,N/A,Hour
+3,Venlafaxine,O-desmethylvenlafaxine,Plasma,N/A,Postpartum,N/A,O-desmethylvenlafaxine-Infant [plasma],ug l-1,225,N/A,Hour

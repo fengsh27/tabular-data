@@ -1,0 +1,7 @@
+Drug name,Analyte,Specimen,Population,Pregnancy stage,Subject N,Parameter type,Value,Unit,Summary statistics,Variation type,Variation value,Interval type,Lower limit,High limit,P value
+Venlafaxine,Venlafaxine,plasma,maternal,delivery,3,concentration,151.9,ng/ml,mean,SD,65.736,,,,
+sertraline,sertraline,plasma,maternal,delivery,20,concentration,18.185,ng/ml,mean,SD,19.496,,,,
+paroxetine,paroxetine,plasma,maternal,delivery,11,concentration,11.809,ng/ml,mean,SD,13.479,,,,
+fluoxetine,fluoxetine,plasma,maternal,delivery,2,concentration,181.9,ng/ml,mean,SD,49.356,,,,
+Citalopram,Citalopram,plasma,maternal,delivery,1,concentration,<5,ng/ml,mean,,,,,,
+escitalopram,escitalopram,plasma,maternal,delivery,6,concentration,17.033,ng/ml,mean,SD,13.667,,,,

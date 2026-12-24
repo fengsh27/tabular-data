@@ -238,7 +238,26 @@ def test_per_table_step_gives_each_table_its_own_correction_loop():
     assert verify_calls == {"table_one": 2, "table_two": 1}
 
 
+def _changing_correct(sub_state):
+    # a correction that does change the table every round (a no-op correction now ends the
+    # loop as Unverified, see test_pk_pe_fix_policy.py)
+    sub_state["curated_table"] = sub_state["curated_table"] + "."
+    return sub_state, {**DEFAULT_TOKEN_USAGE}
+
+
 def test_per_table_step_caps_rounds_at_max_per_table_step_count():
+    def always_incorrect(sub_state):
+        sub_state["final_answer"] = FinalAnswerEnum.Incorrect
+        return sub_state, {**DEFAULT_TOKEN_USAGE}
+
+    step = _make_step(always_incorrect, _changing_correct)
+    state = _base_state(["t1"], ["s1"])
+    state, _ = step._execute_directly(state)
+
+    assert state["final_answer"] == FinalAnswerEnum.MaxStepReached
+
+
+def test_per_table_step_ends_unverified_when_a_correction_changes_nothing():
     def always_incorrect(sub_state):
         sub_state["final_answer"] = FinalAnswerEnum.Incorrect
         return sub_state, {**DEFAULT_TOKEN_USAGE}
@@ -250,7 +269,7 @@ def test_per_table_step_caps_rounds_at_max_per_table_step_count():
     state = _base_state(["t1"], ["s1"])
     state, _ = step._execute_directly(state)
 
-    assert state["final_answer"] == FinalAnswerEnum.MaxStepReached
+    assert state["final_answer"] == FinalAnswerEnum.Unverified
 
 
 def test_per_table_step_paper_verdict_is_worst_case_across_tables():
@@ -260,10 +279,7 @@ def test_per_table_step_paper_verdict_is_worst_case_across_tables():
         )
         return sub_state, {**DEFAULT_TOKEN_USAGE}
 
-    def correct(sub_state):
-        return sub_state, {**DEFAULT_TOKEN_USAGE}  # never actually fixes it
-
-    step = _make_step(verify, correct)
+    step = _make_step(verify, _changing_correct)  # changes the table but never to "good"
     state = _base_state(["good", "bad"], ["s1", "s2"])
     state, _ = step._execute_directly(state)
 

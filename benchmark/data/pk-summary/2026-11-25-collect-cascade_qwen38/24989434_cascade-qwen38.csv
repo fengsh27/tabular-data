@@ -1,0 +1,13 @@
+Drug name,Analyte,Specimen,Population,Pregnancy stage,Subject N,Parameter type,Value,Unit,Summary statistics,Variation type,Variation value,Interval type,Lower limit,High limit,P value
+Venlafaxine,venlafaxine,plasma,maternal,1st trimester,7,concentration,65.0,ug/L,median,,,,,,
+Venlafaxine,O-desmethylvenlafaxine,plasma,maternal,1st trimester,7,concentration,110.0,ug/L,median,,,,,,
+Venlafaxine,ODV/V,plasma,maternal,1st trimester,7,concentration,1.5,,median,,,,,,
+Venlafaxine,venlafaxine,plasma,maternal,2nd trimester,7,concentration,66.0,ug/L,median,,,,,,
+Venlafaxine,O-desmethylvenlafaxine,plasma,maternal,2nd trimester,7,concentration,100.0,ug/L,median,,,,,,
+Venlafaxine,ODV/V,plasma,maternal,2nd trimester,7,concentration,2.0,,median,,,,,,
+Venlafaxine,venlafaxine,plasma,maternal,3rd trimester,7,concentration,25.0,ug/L,median,,,,,,
+Venlafaxine,O-desmethylvenlafaxine,plasma,maternal,3rd trimester,7,concentration,100.0,ug/L,median,,,,,,
+Venlafaxine,ODV/V,plasma,maternal,3rd trimester,7,concentration,3.3,,median,,,,,,
+Venlafaxine,venlafaxine,plasma,maternal,post-partum,7,concentration,92.0,ug/L,median,,,,,,
+Venlafaxine,O-desmethylvenlafaxine,plasma,maternal,post-partum,7,concentration,210.0,ug/L,median,,,,,,
+Venlafaxine,ODV/V,plasma,maternal,post-partum,7,concentration,2.2,,median,,,,,,

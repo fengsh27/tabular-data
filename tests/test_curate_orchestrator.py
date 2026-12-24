@@ -645,3 +645,27 @@ def test_article_text_of_prefers_sections_and_cuts_references():
     assert "Given 8 mg." in text and "1. X" not in text and "<p>" not in text
     assert co.article_text_of("T", "A", [], "full") == "full"
     assert co.article_text_of("T", "A", None, None).startswith("T")
+
+
+def test_orchestrator_hands_the_paper_context_to_arm_a(tmp_path):
+    """Arm A gets the paper's title and abstract (the {CONTEXT} slot) and the work dir
+    keeps a paper_context.md next to the source tables (2026-12-03, see arms tests)."""
+    seen = []
+
+    def cheap(pmid, schema, table_md_path, out_dir, **kw):
+        seen.append(kw)
+        tname = os.path.basename(os.path.dirname(table_md_path))
+        csv_path = os.path.join(out_dir, "arm_a.csv")
+        _write_csv(csv_path, [CLEAN_ROW_1] if tname == "table_1" else [CLEAN_ROW_2])
+        return {"csv_path": csv_path, "rows": 1, "dropped_rows": 0, "seconds": 0.0, "llm_calls": 1}
+
+    co.curate(
+        PMID, pmid_db=_pmid_db(tmp_path), work_dir=str(tmp_path / "work"),
+        route_fn=_route_pk_summary, select_tables_fn=_select_all,
+        run_cheap_arm_fn=cheap, run_expensive_arm_fn=_never("Arm B"),
+        verify_fn=_clean_verify, compare_fn=_never("judge"),
+    )
+    assert seen and all("paper_title" in kw and "paper_abstract" in kw for kw in seen)
+    assert all(kw["paper_title"] for kw in seen)
+    ctx = tmp_path / "work" / "source_tables" / "paper_context.md"
+    assert ctx.exists() and "Title:" in ctx.read_text(encoding="utf-8")

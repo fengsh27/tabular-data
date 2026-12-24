@@ -1,0 +1,29 @@
+PMID,Population,Pregnancy stage,Pediatric/Gestational age,Specimen,Drug name,Patient ID,Parameter type,Analyte,Time value,Time unit,Parameter value,Parameter unit
+34348038,maternal,pregnancy,,serum,Trazodone,1,concentration,Trazodone,6.4,h,256.1,ng/ml
+34348038,maternal,pregnancy,,serum,Trazodone,1,concentration,mCPP,6.4,h,20.1,ng/ml
+34348038,maternal,delivery,,serum,Trazodone,1,concentration,Trazodone,30.5,h,23.5,ng/ml
+34348038,maternal,delivery,,serum,Trazodone,1,concentration,mCPP,30.5,h,1.3,ng/ml
+34348038,maternal,delivery,,umbilical cord serum,Trazodone,1,concentration,Trazodone,7,h,255.3,ng/ml
+34348038,maternal,delivery,,umbilical cord serum,Trazodone,1,concentration,mCPP,7,ng/ml,19.8,ng/ml
+34348038,maternal,lactation,,breast milk,Trazodone,1,concentration on postpartum day 5,Trazodone,7.2,h,50.2,ng/ml
+34348038,maternal,lactation,,breast milk,Trazodone,1,concentration on postpartum day 5,mCPP,7.2,ng/ml,3.2,ng/ml
+34348038,maternal,lactation,,breast milk,Trazodone,1,concentration on postpartum day 5,Trazodone,18.9,h,21.2,ng/ml
+34348038,maternal,lactation,,breast milk,Trazodone,1,concentration on postpartum day 5,mCPP,18.9,h,1.3,ng/ml
+34348038,maternal,lactation,,breast milk,Trazodone,1,concentration on postpartum day 5,Trazodone,20.4,h,18.2,ng/ml
+34348038,maternal,lactation,,breast milk,Trazodone,1,concentration on postpartum day 5,mCPP,20.4,h,0.9,ng/ml
+34348038,maternal,lactation,,breast milk,Trazodone,1,concentration on postpartum day 6,Trazodone,29,h,8,ng/ml
+34348038,maternal,lactation,,breast milk,Trazodone,1,concentration on postpartum day 6,mCPP,29,h,<0.2,ng/ml
+34348038,maternal,postpartum,,serum,Trazodone,1,concentration on postpartum day 2,Trazodone,77,h,<0.2,ng/ml
+34348038,maternal,postpartum,,serum,Trazodone,1,concentration on postpartum day 2,mCPP,77,h,<0.2,ng/ml
+34348038,maternal,postpartum,,serum,Trazodone,1,concentration on postpartum day 4,Trazodone,7.4,h,267.6,ng/ml
+34348038,maternal,postpartum,,serum,Trazodone,1,concentration on postpartum day 4,mCPP,7.4,h,22.8,ng/ml
+34348038,maternal,postpartum,,serum,Trazodone,1,concentration on postpartum day 4,Trazodone,21,h,69.3,ng/ml
+34348038,maternal,postpartum,,serum,Trazodone,1,concentration on postpartum day 4,mCPP,21,h,7.3,ng/ml
+34348038,pediatric,,neonate,serum,Trazodone,1,concentration on postpartum day 0,Trazodone,14.2,h,156.6,ng/ml
+34348038,pediatric,,neonate,serum,Trazodone,1,concentration on postpartum day 0,mCPP,14.2,h,9.8,ng/ml
+34348038,pediatric,,neonate,serum,Trazodone,1,concentration on postpartum day 2,Trazodone,41.6,h,7,ng/ml
+34348038,pediatric,,neonate,serum,Trazodone,1,concentration on postpartum day 2,mCPP,41.6,h,0.6,ng/ml
+34348038,pediatric,,neonate,serum,Trazodone,1,concentration on postpartum day 3,Trazodone,83,h,4,ng/ml
+34348038,pediatric,,neonate,serum,Trazodone,1,concentration on postpartum day 3,mCPP,83,h,<0.2,ng/ml
+34348038,pediatric,,neonate,serum,Trazodone,1,concentration on postpartum day 5,Trazodone,126.3,h,1.3,ng/ml
+34348038,pediatric,,neonate,serum,Trazodone,1,concentration on postpartum day 5,mCPP,126.3,h,<0.2,ng/ml

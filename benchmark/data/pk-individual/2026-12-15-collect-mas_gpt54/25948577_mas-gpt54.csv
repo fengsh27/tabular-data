@@ -1,0 +1,16 @@
+Patient ID,Drug name,Analyte,Specimen,Population,Pregnancy stage,Pediatric/Gestational age,Parameter type,Parameter unit,Parameter value,Time value,Time unit
+N/A,Amphetamine,Rac-amphetamine,Maternal Plasma,Infants,Lactation,N/A,"Rac-amphetamine Concentration, ng/mL-Mother’s Plasma",ng/mL,20.6,2.0,Weeks after Delivery
+N/A,Amphetamine,Rac-amphetamine,Maternal Plasma,Infants,Lactation,N/A,"Rac-amphetamine Concentration, ng/mL-Mother’s Plasma",ng/mL,29.0,5.0,Weeks after Delivery
+N/A,Amphetamine,Rac-amphetamine,Maternal Plasma,Infants,Lactation,N/A,"Rac-amphetamine Concentration, ng/mL-Mother’s Plasma",ng/mL,31.1,9.0,Weeks after Delivery
+N/A,Amphetamine,Rac-amphetamine,Breast Milk,Infants,Lactation,N/A,"Rac-amphetamine Concentration, ng/mL-Breast Milk",ng/mL,74.0,2,Weeks after Delivery
+N/A,Amphetamine,Rac-amphetamine,Breast Milk,Infants,Lactation,N/A,"Rac-amphetamine Concentration, ng/mL-Breast Milk",ng/mL,81.6,5,Weeks after Delivery
+N/A,Amphetamine,Rac-amphetamine,Breast Milk,Infants,Lactation,N/A,"Rac-amphetamine Concentration, ng/mL-Breast Milk",ng/mL,82.3,9,Weeks after Delivery
+N/A,Amphetamine,Rac-amphetamine,Infant Plasma,Infants,Lactation,N/A,"Rac-amphetamine Concentration, ng/mL-Infant’s Plasma",ng/mL,3.1,2.0,Weeks after Delivery
+N/A,Amphetamine,Rac-amphetamine,Infant Plasma,Infants,Lactation,N/A,"Rac-amphetamine Concentration, ng/mL-Infant’s Plasma",ng/mL,2.0,5.0,Weeks after Delivery
+N/A,Amphetamine,Rac-amphetamine,Infant Plasma,Infants,Lactation,N/A,"Rac-amphetamine Concentration, ng/mL-Infant’s Plasma",ng/mL,1.4,9.0,Weeks after Delivery
+N/A,Amphetamine,Rac-amphetamine,Breast Milk,Infants,Lactation,N/A,Ratio of Rac-amphetamine Concentrations-Milk/Maternal Plasma,unitless,3.59,2,Weeks after Delivery
+N/A,Amphetamine,Rac-amphetamine,Breast Milk,Infants,Lactation,N/A,Ratio of Rac-amphetamine Concentrations-Milk/Maternal Plasma,unitless,2.81,5,Weeks after Delivery
+N/A,Amphetamine,Rac-amphetamine,Breast Milk,Infants,Lactation,N/A,Ratio of Rac-amphetamine Concentrations-Milk/Maternal Plasma,unitless,2.65,9,Weeks after Delivery
+N/A,Amphetamine,Rac-amphetamine,Infant Plasma,Infants,Lactation,N/A,Ratio of Rac-amphetamine Concentrations-Infant/Maternal Plasma,unitless,0.15,2,Weeks after Delivery
+N/A,Amphetamine,Rac-amphetamine,Infant Plasma,Infants,Lactation,N/A,Ratio of Rac-amphetamine Concentrations-Infant/Maternal Plasma,unitless,0.07,5,Weeks after Delivery
+N/A,Amphetamine,Rac-amphetamine,Infant Plasma,Infants,Lactation,N/A,Ratio of Rac-amphetamine Concentrations-Infant/Maternal Plasma,unitless,0.05,9,Weeks after Delivery

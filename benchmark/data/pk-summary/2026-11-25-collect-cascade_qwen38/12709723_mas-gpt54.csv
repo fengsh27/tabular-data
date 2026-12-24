@@ -1,0 +1,56 @@
+Drug name,Analyte,Specimen,Population,Pregnancy stage,Pediatric/Gestational age,Subject N,Parameter type,Parameter unit,Parameter statistic,Parameter value,Variation type,Variation value,Interval type,Lower bound,Upper bound,P value,Time value,Time unit
+Fluoxetine,Fluoxetine,Infant plasma,Infants,Delivery,N/A,N/A,Fluoxetine concentration,nmol/L,Mean,112,SD,75,N/A,N/A,N/A,N/A,Delivery,N/A
+Fluoxetine,Fluoxetine,Infant plasma,Infants,N/A,N/A,N/A,Fluoxetine concentration,nmol/L,Mean,24,SD,38,N/A,N/A,N/A,N/A,2 wk,Week
+Fluoxetine,Fluoxetine,Maternal plasma,Maternal,Delivery,N/A,N/A,Fluoxetine concentration,nmol/L,Mean,184,SD,121,N/A,N/A,N/A,N/A,Delivery,N/A
+Fluoxetine,Fluoxetine,Maternal plasma,Maternal,Postpartum,N/A,N/A,Fluoxetine concentration,nmol/L,Mean,154,SD,109,N/A,N/A,N/A,N/A,2 d,Day
+Fluoxetine,Fluoxetine,Maternal plasma,Maternal,Postpartum,N/A,N/A,Fluoxetine concentration,nmol/L,Mean,183,SD,122,N/A,N/A,N/A,N/A,4 d,Day
+Fluoxetine,Fluoxetine,Maternal plasma,Maternal,Postpartum,N/A,N/A,Fluoxetine concentration,nmol/L,Mean,338,SD,166,N/A,N/A,N/A,N/A,2 wk,Week
+Fluoxetine,Fluoxetine,Maternal plasma,Maternal,Postpartum,N/A,N/A,Fluoxetine concentration,nmol/L,Mean,388,SD,190,N/A,N/A,N/A,< .05,2 mo,Month
+Fluoxetine,Fluoxetine,Maternal plasma,Maternal,Trimester 3,36–37 wk,N/A,Fluoxetine concentration,nmol/L,Mean,152,SD,107,N/A,N/A,N/A,N/A,36–37,wk
+Fluoxetine,Fluoxetine,Milk,N/A,Lactation,N/A,N/A,Fluoxetine concentration,nmol/L,Mean,159,SD,117,N/A,N/A,N/A,N/A,4 d,Day
+Fluoxetine,Fluoxetine,Milk,N/A,Lactation,N/A,N/A,Fluoxetine concentration,nmol/L,Mean,193,SD,87,N/A,N/A,N/A,N/A,2 mo,Month
+Fluoxetine,Fluoxetine plus norfluoxetine,Infant plasma,Infants,Delivery,N/A,N/A,Active moiety (fluoxetine plus norfluoxetine) concentration,nmol/L,Mean,322,SD,154,N/A,N/A,N/A,N/A,Delivery,N/A
+Fluoxetine,Fluoxetine plus norfluoxetine,Infant plasma,Infants,Delivery,N/A,N/A,DDD-corrected active moiety (fluoxetine plus norfluoxetine) concentration,nmol/L,Mean,278,SD,85,N/A,N/A,N/A,N/A,Delivery,N/A
+Fluoxetine,Fluoxetine plus norfluoxetine,Infant plasma,Infants,N/A,N/A,N/A,Active moiety (fluoxetine plus norfluoxetine) concentration,nmol/L,Mean,334,SD,173,N/A,N/A,N/A,N/A,2 d,Day
+Fluoxetine,Fluoxetine plus norfluoxetine,Infant plasma,Infants,N/A,N/A,N/A,Active moiety (fluoxetine plus norfluoxetine) concentration,nmol/L,Mean,239,SD,102,N/A,N/A,N/A,N/A,4 d,Day
+Fluoxetine,Fluoxetine plus norfluoxetine,Infant plasma,Infants,N/A,N/A,N/A,Active moiety (fluoxetine plus norfluoxetine) concentration,nmol/L,Mean,164,SD,123,N/A,N/A,N/A,N/A,2 wk,Week
+Fluoxetine,Fluoxetine plus norfluoxetine,Infant plasma,Infants,N/A,N/A,N/A,Active moiety (fluoxetine plus norfluoxetine) concentration,nmol/L,Mean,22,SD,14,N/A,N/A,N/A,N/A,2 mo,Month
+Fluoxetine,Fluoxetine plus norfluoxetine,Infant plasma,Infants,N/A,N/A,N/A,DDD-corrected active moiety (fluoxetine plus norfluoxetine) concentration,nmol/L,Mean,303,SD,139,N/A,N/A,N/A,N/A,2 d,Day
+Fluoxetine,Fluoxetine plus norfluoxetine,Infant plasma,Infants,N/A,N/A,N/A,DDD-corrected active moiety (fluoxetine plus norfluoxetine) concentration,nmol/L,Mean,219,SD,91,N/A,N/A,N/A,N/A,4 d,Day
+Fluoxetine,Fluoxetine plus norfluoxetine,Infant plasma,Infants,N/A,N/A,N/A,DDD-corrected active moiety (fluoxetine plus norfluoxetine) concentration,nmol/L,Mean,155,SD,125,N/A,N/A,N/A,N/A,2 wk,Week
+Fluoxetine,Fluoxetine plus norfluoxetine,Infant plasma,Infants,N/A,N/A,N/A,DDD-corrected active moiety (fluoxetine plus norfluoxetine) concentration,nmol/L,Mean,22,SD,14,N/A,N/A,N/A,N/A,2 mo,Month
+Fluoxetine,Fluoxetine,Infant plasma,Infants,N/A,N/A,N/A,Fluoxetine concentration,nmol/L,Mean,71,SD,52,N/A,N/A,N/A,N/A,4 d,Day
+Fluoxetine,Fluoxetine plus norfluoxetine,Maternal plasma,Maternal,Delivery,N/A,N/A,Active moiety (fluoxetine plus norfluoxetine) concentration,nmol/L,Mean,494,SD,223,N/A,N/A,N/A,N/A,Delivery,N/A
+Fluoxetine,Fluoxetine plus norfluoxetine,Maternal plasma,Maternal,Delivery,N/A,N/A,DDD-corrected active moiety (fluoxetine plus norfluoxetine) concentration,nmol/L,Mean,421,SD,108,N/A,N/A,N/A,N/A,Delivery,N/A
+Fluoxetine,Fluoxetine plus norfluoxetine,Maternal plasma,Maternal,Postpartum,N/A,N/A,Active moiety (fluoxetine plus norfluoxetine) concentration,nmol/L,Mean,428,SD,194,N/A,N/A,N/A,N/A,2 d,Day
+Fluoxetine,Fluoxetine plus norfluoxetine,Maternal plasma,Maternal,Postpartum,N/A,N/A,Active moiety (fluoxetine plus norfluoxetine) concentration,nmol/L,Mean,464,SD,197,N/A,N/A,N/A,N/A,4 d,Day
+Fluoxetine,Fluoxetine plus norfluoxetine,Maternal plasma,Maternal,Postpartum,N/A,N/A,Active moiety (fluoxetine plus norfluoxetine) concentration,nmol/L,Mean,703,SD,275,N/A,N/A,N/A,< .05,2 wk,Week
+Fluoxetine,Fluoxetine plus norfluoxetine,Maternal plasma,Maternal,Postpartum,N/A,N/A,Active moiety (fluoxetine plus norfluoxetine) concentration,nmol/L,Mean,770,SD,287,N/A,N/A,N/A,< .05,2 mo,Month
+Fluoxetine,Fluoxetine plus norfluoxetine,Maternal plasma,Maternal,Postpartum,N/A,N/A,DDD-corrected active moiety (fluoxetine plus norfluoxetine) concentration,nmol/L,Mean,383,SD,89,N/A,N/A,N/A,N/A,2 d,Day
+Fluoxetine,Fluoxetine plus norfluoxetine,Maternal plasma,Maternal,Postpartum,N/A,N/A,DDD-corrected active moiety (fluoxetine plus norfluoxetine) concentration,nmol/L,Mean,413,SD,116,N/A,N/A,N/A,N/A,4 d,Day
+Fluoxetine,Fluoxetine plus norfluoxetine,Maternal plasma,Maternal,Postpartum,N/A,N/A,DDD-corrected active moiety (fluoxetine plus norfluoxetine) concentration,nmol/L,Mean,627,SD,187,N/A,N/A,N/A,< .05,2 wk,Week
+Fluoxetine,Fluoxetine plus norfluoxetine,Maternal plasma,Maternal,Postpartum,N/A,N/A,DDD-corrected active moiety (fluoxetine plus norfluoxetine) concentration,nmol/L,Mean,705,SD,222,N/A,N/A,N/A,< .05,2 mo,Month
+Fluoxetine,Fluoxetine plus norfluoxetine,Maternal plasma,Maternal,Trimester 3,36–37 wk,N/A,Active moiety (fluoxetine plus norfluoxetine) concentration,nmol/L,Mean,516,SD,180,N/A,N/A,N/A,N/A,36–37,wk
+Fluoxetine,Fluoxetine plus norfluoxetine,Maternal plasma,Maternal,Trimester 3,36–37 wk,N/A,DDD-corrected active moiety (fluoxetine plus norfluoxetine) concentration,nmol/L,Mean,480,SD,115,N/A,N/A,N/A,N/A,36–37,wk
+Fluoxetine,Fluoxetine plus norfluoxetine,Milk,N/A,Lactation,N/A,N/A,Active moiety (fluoxetine plus norfluoxetine) concentration,nmol/L,Mean,340,SD,256,N/A,N/A,N/A,N/A,4 d,Day
+Fluoxetine,Fluoxetine plus norfluoxetine,Milk,N/A,Lactation,N/A,N/A,Active moiety (fluoxetine plus norfluoxetine) concentration,nmol/L,Mean,269,SD,172,N/A,N/A,N/A,N/A,2 wk,Week
+Fluoxetine,Fluoxetine plus norfluoxetine,Milk,N/A,Lactation,N/A,N/A,Active moiety (fluoxetine plus norfluoxetine) concentration,nmol/L,Mean,385,SD,112,N/A,N/A,N/A,N/A,2 mo,Month
+Fluoxetine,Fluoxetine plus norfluoxetine,Milk,N/A,Lactation,N/A,N/A,DDD-corrected active moiety (fluoxetine plus norfluoxetine) concentration,nmol/L,Mean,296,SD,201,N/A,N/A,N/A,N/A,4 d,Day
+Fluoxetine,Norfluoxetine,Milk,N/A,Lactation,N/A,N/A,DDD-corrected active moiety (fluoxetine plus norfluoxetine) concentration,nmol/L,Mean,244,SD,140,N/A,N/A,N/A,N/A,2 wk,Week
+Fluoxetine,Fluoxetine plus norfluoxetine,Milk,N/A,Lactation,N/A,N/A,DDD-corrected active moiety (fluoxetine plus norfluoxetine) concentration,nmol/L,Mean,285,SD,112,N/A,N/A,N/A,N/A,2 mo,Month
+Fluoxetine,Fluoxetine plus norfluoxetine,Milk,N/A,Lactation,N/A,N/A,Norfluoxetine concentration,nmol/L,Mean,86,SD,59,N/A,N/A,N/A,N/A,2 wk,Week
+Fluoxetine,Norfluoxetine,Infant plasma,Infants,Delivery,N/A,N/A,Norfluoxetine concentration,nmol/L,Mean,209,SD,79,N/A,N/A,N/A,N/A,Delivery,N/A
+Fluoxetine,Norfluoxetine,Infant plasma,Infants,N/A,N/A,N/A,Fluoxetine concentration,nmol/L,Mean,119,SD,104,N/A,N/A,N/A,N/A,2 d,Day
+Fluoxetine,Norfluoxetine,Infant plasma,Infants,N/A,N/A,N/A,Norfluoxetine concentration,nmol/L,Mean,215,SD,69,N/A,N/A,N/A,N/A,2 d,Day
+Fluoxetine,Norfluoxetine,Infant plasma,Infants,N/A,N/A,N/A,Norfluoxetine concentration,nmol/L,Mean,169,SD,50,N/A,N/A,N/A,N/A,4 d,Day
+Fluoxetine,Norfluoxetine,Infant plasma,Infants,N/A,N/A,N/A,Norfluoxetine concentration,nmol/L,Mean,140,SD,86,N/A,N/A,N/A,N/A,2 wk,Week
+Fluoxetine,Norfluoxetine,Infant plasma,Infants,N/A,N/A,N/A,Norfluoxetine concentration,nmol/L,Mean,20,SD,12,N/A,N/A,N/A,N/A,2 mo,Month
+Fluoxetine,Norfluoxetine,Maternal plasma,Maternal,Delivery,N/A,N/A,Norfluoxetine concentration,nmol/L,Mean,310,SD,102,N/A,N/A,N/A,N/A,Delivery,N/A
+Fluoxetine,Norfluoxetine,Maternal plasma,Maternal,Postpartum,N/A,N/A,Norfluoxetine concentration,nmol/L,Mean,274,SD,85,N/A,N/A,N/A,N/A,2 d,Day
+Norfluoxetine,Norfluoxetine,Maternal plasma,Maternal,Postpartum,N/A,N/A,Fluoxetine concentration,nmol/L,Mean,281,SD,87,N/A,N/A,N/A,N/A,2 mo,Month
+Norfluoxetine,Norfluoxetine,Maternal plasma,Maternal,Postpartum,N/A,N/A,Fluoxetine concentration,nmol/L,Mean,365,SD,109,N/A,N/A,N/A,N/A,2 mo,Month
+Fluoxetine,Fluoxetine,Maternal plasma,Maternal,Postpartum,N/A,N/A,Norfluoxetine concentration,nmol/L,Mean,310,SD,161,N/A,N/A,N/A,< .05,2 wk,Week
+Fluoxetine,Norfluoxetine,Maternal plasma,Maternal,Trimester 3,36–37 wk,N/A,Norfluoxetine concentration,nmol/L,Mean,364,SD,73,N/A,N/A,N/A,N/A,36–37,wk
+Fluoxetine,Norfluoxetine,Milk,N/A,Lactation,N/A,N/A,Fluoxetine concentration,nmol/L,Mean,183,SD,113,N/A,N/A,N/A,N/A,2 wk,Week
+Fluoxetine,Norfluoxetine,Milk,N/A,Lactation,N/A,N/A,Norfluoxetine concentration,nmol/L,Mean,143,SD,113,N/A,N/A,N/A,N/A,4 d,Day
+Fluoxetine,Norfluoxetine,Milk,N/A,Lactation,N/A,N/A,Norfluoxetine concentration,nmol/L,Mean,92,SD,34,N/A,N/A,N/A,N/A,2 mo,Month

@@ -72,6 +72,13 @@ class PKPECurationWorkflowState(TypedDict):
     verification_reasoning_process: Optional[str] = None
     previous_errors: Optional[str] = None
     previous_verification_thoughts: Optional[list[str]] = None
+    # verify/correct loop bookkeeping (pk_pe_fix_policy.py): cells the correction step has
+    # changed ("idx|col" -> [[from, to], ...]); fixes declined by the policy with the reason;
+    # fixes that hit an already-changed cell; row insertions/removals applied once after the loop
+    cell_fix_ledger: Optional[dict] = None
+    rejected_fixes: Optional[list[str]] = None
+    contested_cells: Optional[list[str]] = None
+    deferred_row_fixes: Optional[list[str]] = None
     step_output_callback: Optional[Callable] = None
     step_count: Optional[int] = 0
     pipeline_tools: Optional[list[str]] = None

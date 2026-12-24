@@ -1,0 +1,61 @@
+PMID,Population,Pregnancy stage,Pediatric/Gestational age,Specimen,Drug name,Patient ID,Parameter type,Analyte,Time value,Time unit,Parameter value,Parameter unit
+25463527,maternal,pregnancy,,breast milk,Oxybenzone,1,visit 1 total concentration A,Oxybenzone,,,1.9,ug/l
+25463527,maternal,pregnancy,,breast milk,Oxybenzone,1,visit 1total concentration B,Oxybenzone,,,1.9,ug/l
+25463527,maternal,pregnancy,,breast milk,Oxybenzone,1,visit 2 total concentration A,Oxybenzone,,,<LOD,
+25463527,maternal,pregnancy,,breast milk,Oxybenzone,1,visit 1total concentration B,Oxybenzone,,,<LOD,
+25463527,maternal,pregnancy,,breast milk,Oxybenzone,2,visit 2 total concentration A,Oxybenzone,,,4.9,ug/l
+25463527,maternal,pregnancy,,breast milk,Oxybenzone,2,visit 2 total concentration B,Oxybenzone,,,4.1,ug/l
+25463527,maternal,pregnancy,,breast milk,Oxybenzone,3,visit 2 total concentration A,Oxybenzone,,,<LOD,ug/l
+25463527,maternal,pregnancy,,breast milk,Oxybenzone,3,visit 2 total concentration B,Oxybenzone,,,<LOD,ug/l
+25463527,maternal,pregnancy,,breast milk,Oxybenzone,4,visit 2 total concentration A,Oxybenzone,,,<LOD,ug/l
+25463527,maternal,pregnancy,,breast milk,Oxybenzone,4,visit 2 total concentration B,Oxybenzone,,,<LOD,ug/l
+25463527,maternal,pregnancy,,breast milk,Oxybenzone,5,visit 2 total concentration A,Oxybenzone,,,10.4,ug/l
+25463527,maternal,pregnancy,,breast milk,Oxybenzone,5,visit 2 total concentration B,Oxybenzone,,,10.2,ug/l
+25463527,maternal,pregnancy,,breast milk,Oxybenzone,6,visit 2 total concentration A,Oxybenzone,,,0.7,ug/l
+25463527,maternal,pregnancy,,breast milk,Oxybenzone,6,visit 2 total concentration B,Oxybenzone,,,<LOD,ug/l
+25463527,maternal,pregnancy,,breast milk,Oxybenzone,7,visit 2 total concentration A,Oxybenzone,,,<LOD,ug/l
+25463527,maternal,pregnancy,,breast milk,Oxybenzone,7,visit 2 total concentration B,Oxybenzone,,,<LOD,ug/l
+25463527,maternal,pregnancy,,breast milk,Oxybenzone,8,visit 2 total concentration A,Oxybenzone,,,1,ug/l
+25463527,maternal,pregnancy,,breast milk,Oxybenzone,8,visit 2 total concentration B,Oxybenzone,,,1,ug/l
+25463527,maternal,pregnancy,,breast milk,Oxybenzone,9,visit 2 total concentration A,Oxybenzone,,,<LOD,ug/l
+25463527,maternal,pregnancy,,breast milk,Oxybenzone,9,visit 2 total concentration B,Oxybenzone,,,0.5,ug/l
+25463527,maternal,pregnancy,,serum,Oxybenzone,1,visit 1 total concentration,Oxybenzone,,,4.6,ug/l
+25463527,maternal,pregnancy,,serum,Oxybenzone,1,visit 1 free concentration,Oxybenzone,,,1.4,ug/l
+25463527,maternal,pregnancy,,serum,Oxybenzone,1,visit 2 total Milk:Serum:Urine ratio,Oxybenzone,,,0.8,ug/l
+25463527,maternal,pregnancy,,serum,Oxybenzone,1,visit 2 free concentration,Oxybenzone,,,<LOD,
+25463527,maternal,pregnancy,,serum,Oxybenzone,2,visit 2 total concentration,Oxybenzone,,,6.9,ug/l
+25463527,maternal,pregnancy,,serum,Oxybenzone,2,visit 2 free concentration,Oxybenzone,,,3.2,ug/l
+25463527,maternal,pregnancy,,serum,Oxybenzone,3,visit 2 total concentration,Oxybenzone,,,<LOD,ug/l
+25463527,maternal,pregnancy,,serum,Oxybenzone,3,visit 2 free concentration,Oxybenzone,,,<LOD,ug/l
+25463527,maternal,pregnancy,,serum,Oxybenzone,4,visit 2 total concentration,Oxybenzone,,,<LOD,ug/l
+25463527,maternal,pregnancy,,serum,Oxybenzone,4,visit 2 free concentration,Oxybenzone,,,<LOD,ug/l
+25463527,maternal,pregnancy,,serum,Oxybenzone,5,visit 2 total concentration,Oxybenzone,,,59.2,ug/l
+25463527,maternal,pregnancy,,serum,Oxybenzone,5,visit 2 free concentration,Oxybenzone,,,47.7,ug/l
+25463527,maternal,pregnancy,,serum,Oxybenzone,6,visit 2 total concentration,Oxybenzone,,,1.4,ug/l
+25463527,maternal,pregnancy,,serum,Oxybenzone,6,visit 2 free concentration,Oxybenzone,,,<LOD,ug/l
+25463527,maternal,pregnancy,,serum,Oxybenzone,7,visit 2 total concentration,Oxybenzone,,,<LOD,ug/l
+25463527,maternal,pregnancy,,serum,Oxybenzone,7,visit 2 free concentration,Oxybenzone,,,<LOD,ug/l
+25463527,maternal,pregnancy,,serum,Oxybenzone,8,visit 2 total concentration,Oxybenzone,,,2.6,ug/l
+25463527,maternal,pregnancy,,serum,Oxybenzone,8,visit 2 free concentration,Oxybenzone,,,1,ug/l
+25463527,maternal,pregnancy,,serum,Oxybenzone,9,visit 2 total concentration,Oxybenzone,,,1.5,ug/l
+25463527,maternal,pregnancy,,serum,Oxybenzone,9,visit 2 free concentration,Oxybenzone,,,<LOD,ug/l
+25463527,maternal,pregnancy,,urine,Oxybenzone,1,visit 1 total concentration,Oxybenzone,,,108,ug/l
+25463527,maternal,pregnancy,,urine,Oxybenzone,1,visit 2 total concentration,Oxybenzone,,,26.1,ug/l
+25463527,maternal,pregnancy,,urine,Oxybenzone,2,visit 2 total concentration,Oxybenzone,,,2710,ug/l
+25463527,maternal,pregnancy,,urine,Oxybenzone,3,visit 2 total concentration,Oxybenzone,,,61.7,ug/l
+25463527,maternal,pregnancy,,urine,Oxybenzone,4,visit 2 total concentration,Oxybenzone,,,<LOD,ug/l
+25463527,maternal,pregnancy,,urine,Oxybenzone,5,visit 2 total concentration,Oxybenzone,,,1880,ug/l
+25463527,maternal,pregnancy,,urine,Oxybenzone,6,visit 2 total concentration,Oxybenzone,,,125,ug/l
+25463527,maternal,pregnancy,,urine,Oxybenzone,7,visit 2 total concentration,Oxybenzone,,,20.8,ug/l
+25463527,maternal,pregnancy,,urine,Oxybenzone,8,visit 2 total concentration,Oxybenzone,,,738,ug/l
+25463527,maternal,pregnancy,,urine,Oxybenzone,9,visit 2 total concentration,Oxybenzone,,,138,ug/l
+25463527,maternal,pregnancy,,breast milk/serum/urine,Oxybenzone,1,visit 1 total Milk:Serum:Urine ratio,Oxybenzone,,,1:2:57,
+25463527,maternal,pregnancy,,breast milk/serum/urine,Oxybenzone,1,visit 2 total Milk:Serum:Urine ratio,benzophenone,,,,
+25463527,maternal,pregnancy,,breast milk/serum/urine,Oxybenzone,2,visit 2 total Milk:Serum:Urine ratio,Oxybenzone,,,1:1:661,
+25463527,maternal,pregnancy,,breast milk/serum/urine,Oxybenzone,3,visit 2 total Milk:Serum:Urine ratio,Oxybenzone,,,,
+25463527,maternal,pregnancy,,breast milk/serum/urine,Oxybenzone,4,visit 2 total Milk:Serum:Urine ratio,Oxybenzone,,,,
+25463527,maternal,pregnancy,,breast milk/serum/urine,Oxybenzone,5,visit 2 total Milk:Serum:Urine ratio,Oxybenzone,,,1:6:184,
+25463527,maternal,pregnancy,,breast milk/serum/urine,Oxybenzone,6,visit 2 total Milk:Serum:Urine ratio,Oxybenzone,,,,
+25463527,maternal,pregnancy,,breast milk/serum/urine,Oxybenzone,7,visit 2 total Milk:Serum:Urine ratio,Oxybenzone,,,,
+25463527,maternal,pregnancy,,breast milk/serum/urine,Oxybenzone,8,visit 2 total Milk:Serum:Urine ratio,Oxybenzone,,,1:3:738,
+25463527,maternal,pregnancy,,breast milk/serum/urine,Oxybenzone,9,visit 2 total Milk:Serum:Urine ratio,Oxybenzone,,,1:3:276,

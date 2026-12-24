@@ -1,0 +1,16 @@
+Patient ID,Drug name,Analyte,Specimen,Population,Pregnancy stage,Pediatric/Gestational age,Parameter type,Parameter unit,Parameter value,Time value,Time unit
+1,Rac-amphetamine,Rac-amphetamine,plasma,maternal,lactation,,concentration,ng/ml,20.6,2,weeks
+1,Rac-amphetamine,Rac-amphetamine,plasma,maternal,lactation,,concentration,ng/ml,29.0,5,weeks
+1,Rac-amphetamine,Rac-amphetamine,plasma,maternal,lactation,,concentration,ng/ml,31.1,9,weeks
+1,Rac-amphetamine,Rac-amphetamine,breast milk,maternal,lactation,,concentration,ng/ml,74.0,2,weeks
+1,Rac-amphetamine,Rac-amphetamine,breast milk,maternal,lactation,,concentration,ng/ml,81.6,5,weeks
+1,Rac-amphetamine,Rac-amphetamine,breast milk,maternal,lactation,,concentration,ng/ml,82.3,9,weeks
+1,Rac-amphetamine,Rac-amphetamine,plasma,pediatric,,infant,concentration,ng/ml,3.1,2,weeks
+1,Rac-amphetamine,Rac-amphetamine,plasma,pediatric,,infant,concentration,ng/ml,2.0,5,weeks
+1,Rac-amphetamine,Rac-amphetamine,plasma,pediatric,,infant,concentration,ng/ml,1.4,9,weeks
+1,Rac-amphetamine,Rac-amphetamine,breast milk/plasma,maternal,lactation,,ratio of milk to plasma concentration,,3.59,2,weeks
+1,Rac-amphetamine,Rac-amphetamine,breast milk/plasma,maternal,lactation,,ratio of milk to plasma concentration,,2.81,5,weeks
+1,Rac-amphetamine,Rac-amphetamine,breast milk/plasma,maternal,lactation,,ratio of milk to plasma concentration,,2.65,9,weeks
+1,Rac-amphetamine,Rac-amphetamine,plasma,maternal/pediatric,lactation,infant,ratio of infant to maternal plasma concentration,,0.15,2,weeks
+1,Rac-amphetamine,Rac-amphetamine,plasma,maternal/pediatric,lactation,infant,ratio of infant to maternal plasma concentration,,0.07,5,weeks
+1,Rac-amphetamine,Rac-amphetamine,plasma,maternal/pediatric,lactation,infant,ratio of infant to maternal plasma concentration,,0.05,9,weeks

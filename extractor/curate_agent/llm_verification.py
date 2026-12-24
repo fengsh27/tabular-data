@@ -35,7 +35,7 @@ import json
 import logging
 
 from langchain_openai.chat_models.base import BaseChatOpenAI
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, model_validator
 
 from extractor.agents.agent_factory import get_agent_llm
 from extractor.agents.pk_pe_agents.pk_pe_common_step import PKPECommonStep
@@ -83,6 +83,7 @@ Your task is to carefully examine the **source paper title and tables**, and det
 * Verify that all values in the curated table exactly match or are correctly derived from the source table(s) in the paper.
 * Check that the table structure (rows, columns, units, and headers) is curated correctly from the source.
 * Identify any discrepancies in numerical values, missing data, wrong units, or incorrect associations (e.g., a value placed in the wrong row or column).
+* Drug name and Analyte (and Patient ID in a per-subject table) must be filled on every curated row. When the source table does not name the drug, the paper title or abstract does - a blank Drug name or Analyte is an error: one `error_rows` entry per blank cell, with `expected_value` = the drug the title/abstract names (or the metabolite the table names for that column).
 {completeness_rules}
 * Consider the context from the paper title if needed (e.g., study type, drug, population) to interpret ambiguous values.
 
@@ -425,6 +426,29 @@ class CurateAgentVerificationResult(BaseModel):
     extra_rows: list[int] = Field(default_factory=list, description="idx of fabricated curated rows with no source counterpart, to be removed")
     missing_rows: list[str] = Field(default_factory=list, description="One short description per source row missing from the curated table entirely")
     explanation: str = Field(description="Short (<=100 words) human-readable summary. 'All values match.' if correct.")
+
+    @model_validator(mode="before")
+    @classmethod
+    def _drop_incomplete_error_rows(cls, data):
+        """Keep the complete `error_rows` entries when the reply was cut off.
+
+        A local model listing one entry per wrong cell on a long table can run
+        past its output-token limit; the truncated tail comes back as an empty or
+        partial object (``{}``) and pydantic would reject the whole reply, so the
+        agent retried five times with the same truncated answer and the cascade
+        lost the paper (25463527 table 3, 2026-12-18). The complete entries are
+        still a usable verdict, so keep them and drop the rest with a warning.
+        """
+        if isinstance(data, dict) and isinstance(data.get("error_rows"), list):
+            required = set(ErrorEntry.model_fields)
+            kept = [e for e in data["error_rows"]
+                    if isinstance(e, ErrorEntry) or (isinstance(e, dict) and required <= set(e))]
+            dropped = len(data["error_rows"]) - len(kept)
+            if dropped:
+                logger.warning("CurateAgentVerificationResult: dropped %d incomplete error_rows entr%s "
+                               "(reply truncated?); kept %d", dropped, "y" if dropped == 1 else "ies", len(kept))
+                data = {**data, "error_rows": kept}
+        return data
 
 
 def _count_errors(res: CurateAgentVerificationResult, curated_table: str) -> tuple[int, int, str]:

@@ -244,3 +244,54 @@ def test_expensive_arm_placeholder_row_is_an_empty_table(tmp_path):
 
     real = pd.DataFrame([{c: "N/A" for c in cols} | {"Patient ID": "A", "Specimen": "meconium"}])
     assert len(arms.drop_placeholder_rows(pd.concat([placeholder, real]))) == 1
+
+
+def test_cheap_arm_puts_the_paper_context_into_the_prompt(tmp_path):
+    """The table never names the drug; the prompt must still see it (PMIDs 10417489 /
+    17380592, 2026-12-03: Drug name / Analyte blank on every row without this)."""
+    table_md = tmp_path / "00_markdown_table.md"
+    table_md.write_text("| Patient | Cmax |\n| --- | --- |\n| 1 | 112 |\n", encoding="utf-8")
+    seen = {}
+
+    def call_fn(prompt, **kw):
+        seen["prompt"] = prompt
+        return {"response": ",".join(PK_INDIVIDUAL_COLS) + "\n1,paroxetine,paroxetine,plasma,maternal,lactation,,Cmax,ug/L,112,,\n",
+                "prompt_eval_count": 1, "eval_count": 1}
+
+    arms.run_cheap_arm_table("10417489", "pk_individual", str(table_md), str(tmp_path / "out"),
+                             call_fn=call_fn, paper_title="Paroxetine in human milk",
+                             paper_abstract="Four women took paroxetine.")
+    assert "PAPER CONTEXT" in seen["prompt"]
+    assert "Title: Paroxetine in human milk" in seen["prompt"]
+    assert "Abstract: Four women took paroxetine." in seen["prompt"]
+    assert seen["prompt"].index("PAPER CONTEXT") < seen["prompt"].index("| 1 | 112 |")
+    assert "{CONTEXT}" not in seen["prompt"]
+
+
+def test_cheap_arm_reads_paper_context_file_next_to_source_tables(tmp_path):
+    src = tmp_path / "source_tables"
+    (src / "table_1").mkdir(parents=True)
+    table_md = src / "table_1" / "00_markdown_table.md"
+    table_md.write_text("| Patient | Cmax |\n| --- | --- |\n| 1 | 112 |\n", encoding="utf-8")
+    (src / "paper_context.md").write_text("PAPER CONTEXT - ...:\nTitle: Transfer of dexamphetamine into breast milk\n", encoding="utf-8")
+    seen = {}
+
+    def call_fn(prompt, **kw):
+        seen["prompt"] = prompt
+        return {"response": ",".join(PK_INDIVIDUAL_COLS) + "\n", "prompt_eval_count": 1, "eval_count": 1}
+
+    arms.run_cheap_arm_table("17380592", "pk_individual", str(table_md), str(tmp_path / "out"), call_fn=call_fn)
+    assert "Title: Transfer of dexamphetamine into breast milk" in seen["prompt"]
+
+
+def test_cheap_arm_without_context_leaves_no_placeholder(tmp_path):
+    table_md = tmp_path / "00_markdown_table.md"
+    table_md.write_text("| Patient | Cmax |\n| --- | --- |\n| 1 | 112 |\n", encoding="utf-8")
+    seen = {}
+
+    def call_fn(prompt, **kw):
+        seen["prompt"] = prompt
+        return {"response": ",".join(PK_INDIVIDUAL_COLS) + "\n", "prompt_eval_count": 1, "eval_count": 1}
+
+    arms.run_cheap_arm_table("1", "pk_individual", str(table_md), str(tmp_path / "out"), call_fn=call_fn)
+    assert "{CONTEXT}" not in seen["prompt"] and "Title:" not in seen["prompt"]

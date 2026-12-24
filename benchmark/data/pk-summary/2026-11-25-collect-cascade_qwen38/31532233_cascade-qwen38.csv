@@ -1,0 +1,11 @@
+Drug name,Analyte,Specimen,Population,Pregnancy stage,Subject N,Parameter type,Value,Unit,Summary statistics,Variation type,Variation value,Interval type,Lower limit,High limit,P value
+Rivaroxaban,Rivaroxaban,,maternal,lactation,2,AUC,1.9,μg·hour/mL,mean,SD,0.005,,,,
+Rivaroxaban,Rivaroxaban,,maternal,lactation,2,AUC,1.7,μg·hour/mL,mean,SD,0.37,,,,
+Rivaroxaban,Rivaroxaban,,maternal,lactation,2,Cavg,0.16,μg/mL,mean,SD,0.0004,,,,
+Rivaroxaban,Rivaroxaban,,maternal,lactation,2,Cavg,0.07,μg/mL,mean,SD,0.02,,,,
+Rivaroxaban,Rivaroxaban,,maternal,lactation,2,Cmax,0.3,μg/mL,mean,SD,0.02,,,,
+Rivaroxaban,Rivaroxaban,,maternal,lactation,2,Cmax,0.26,μg/mL,mean,SD,0.01,,,,
+Rivaroxaban,Rivaroxaban,,maternal,lactation,2,Tmax,1.0,hours,mean,,,,,,
+Rivaroxaban,Rivaroxaban,,maternal,lactation,2,Tmax,2.0,hours,mean,,,,,,
+Rivaroxaban,Rivaroxaban,,maternal,lactation,2,RID,5.0,%,mean,,,,,,
+Rivaroxaban,Rivaroxaban,,maternal,lactation,2,RID,4.0,%,mean,,,,,,

@@ -1,0 +1,30 @@
+Drug name,Analyte,Specimen,Population,Pregnancy stage,Pediatric/Gestational age,Subject N,Parameter type,Parameter unit,Parameter statistic,Parameter value,Variation type,Variation value,Interval type,Lower bound,Upper bound,P value,Time value,Time unit
+Bupropion,Bupropion,Maternal venous plasma,Adult,Delivery,Term,22,Maternal venous plasma bupropion concentration,ng/ml,Median,5.0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Bupropion,Bupropion,N/A,Adult,Delivery,Term,22,"Age, years",years,Median,28.5,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Bupropion,Bupropion,N/A,Adult,Delivery,Term,22,"GA, weeksdays",weeksdays,Median,384,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Bupropion,Bupropion,Umbilical cord venous plasma,Adult,Delivery,Term,22,Umbilical cord venous plasma bupropion concentration,ng/ml,Median,5.3,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Bupropion,Bupropion,Umbilical cord venous plasma,Adult,Delivery,Term,18,Umbilical cord venous plasma to maternal plasma ratio of bupropion,ratio,Median,0.53,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Bupropion,Bupropion,Umbilical cord venous plasma,Adult,Delivery,Term,18,Umbilical cord venous plasma to maternal plasma ratio of hydroxybupropion,ratio,Median,0.21,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Bupropion,Bupropion,Umbilical cord venous plasma,Adult,Delivery,Term,21,Umbilical cord venous plasma to maternal plasma ratio of threohydrobupropion,ratio,Median,0.61,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Bupropion,Hydroxybupropion,Maternal venous plasma,Adult,Delivery,Term,22,Maternal venous plasma hydroxybupropion concentration,ng/ml,Median,424.7,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Bupropion,Hydroxybupropion,Umbilical cord venous plasma,Adult,Delivery,Term,22,Umbilical cord venous plasma hydroxybupropion concentration,ng/ml,Median,103.6,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Bupropion,Threohydrobupropion,Maternal venous plasma,Adult,Delivery,Term,22,Maternal venous plasma threohydrobupropion concentration,ng/ml,Median,97.3,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Bupropion,Threohydrobupropion,Umbilical cord venous plasma,Adult,Delivery,Term,22,Umbilical cord venous plasma threohydrobupropion concentration,ng/ml,Median,59.6,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Bupropion,Bupropion,Amniotic fluid,Maternal,Delivery,N/A,9,IQR,ng/ml,N/A,14.8,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Bupropion,Bupropion,Amniotic fluid,Maternal,Delivery,N/A,9,Median,N/A,Median,10.9,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Bupropion,Bupropion,Maternal plasma,Maternal,Delivery,N/A,9,IQR,ng/ml,N/A,26.8,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,N/A,18,IQR,ng/ml,N/A,12.6,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Bupropion,Bupropion,Umbilical cord venous plasma,Maternal,Delivery,N/A,18,Median,ng/ml,Median,7.6,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Bupropion,OHBUP,Amniotic fluid,Maternal,Delivery,N/A,9,IQR,ng/ml,N/A,69.5,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Bupropion,OHBUP,Amniotic fluid,Maternal,Delivery,N/A,9,Median,ng/ml,Median,74.6,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Bupropion,OHBUP,Maternal plasma,Maternal,Delivery,N/A,18,IQR,ng/ml,N/A,544.1,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Bupropion,OHBUP,Maternal plasma,Maternal,Delivery,N/A,18,Median,ng/ml,Median,565.6,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Bupropion,OHBUP,Umbilical cord venous plasma,Maternal,Delivery,N/A,18,IQR,ng/ml,N/A,122.5,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Bupropion,OHBUP,Umbilical cord venous plasma,Maternal,Delivery,N/A,18,Median,ng/ml,Median,114.3,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Bupropion,TB,Amniotic fluid,Maternal,Delivery,N/A,9,IQR,ng/ml,N/A,227.4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Bupropion,TB,Amniotic fluid,Maternal,Delivery,N/A,9,Median,ng/ml,Median,112.5,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Bupropion,TB,Amniotic fluid: umbilical cord venous plasma ratio,Maternal,Delivery,N/A,9,Ratio,ratio,N/A,2.2,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Bupropion,TB,Maternal plasma,Maternal,Delivery,N/A,9,Median,ng/ml,Median,77.0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Bupropion,TB,Umbilical cord venous plasma,Maternal,Delivery,N/A,21,IQR,ng/ml,N/A,90.8,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Bupropion,TB,Umbilical cord venous plasma,Maternal,Delivery,N/A,21,Median,N/A,Median,45.0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Bupropion,TB,Maternal plasma,Maternal,Delivery,N/A,9,IQR,ng/ml,N/A,159.3,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A

@@ -279,3 +279,29 @@ def test_individual_headerless_trailing_empty_and_non_csv_reporting():
     dropped = []
     assert individual.parse_csv("prose, with commas, only\nand more, prose", pmid="1", dropped=dropped) == []
     assert len(dropped) == 2
+
+
+# --- pk_individual: a specimen word is never the analyte (PMID 10417489, 2026-12-03) ---
+
+# Arm A wrote 13 fields (one extra empty among the leading empties) and left Drug name
+# / Analyte blank because the table never names the drug. After the trailing empty is
+# popped the row has the right count, and _reshift used to park "plasma" in Analyte
+# because a blank Analyte costs -1 while a specimen word there cost nothing.
+ROW_10417489 = "1.1,,,,plasma,maternal,lactation,,AUC,ug l-1 h,2042,,"
+
+
+def test_specimen_word_is_not_shifted_into_analyte_on_the_10417489_row():
+    rows = individual.parse_csv(INDIVIDUAL_HEADER + "\n" + ROW_10417489)
+    assert len(rows) == 1
+    r = rows[0]
+    assert r["Specimen"] == "plasma"
+    assert r["Analyte"] == "" and r["Drug name"] == ""
+    assert (r["Parameter type"], r["Parameter unit"], r["Parameter value"]) == ("AUC", "ug l-1 h", "2042")
+    assert r["Population"] == "maternal" and r["Pregnancy stage"] == "lactation"
+
+
+def test_fits_scores_a_specimen_word_as_a_specimen_not_a_drug():
+    assert individual._fits("Analyte", "plasma") == -2
+    assert individual._fits("Drug name", "breast milk") == -2
+    assert individual._fits("Specimen", "umbilical cord plasma") == 2
+    assert individual._fits("Analyte", "paroxetine") == 0  # a real analyte is untouched
